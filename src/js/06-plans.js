@@ -29,9 +29,9 @@ function exoQcm(it, sens, nb) {
   return { t: 'qcm', sens, k: it.k, choix: melange([it.k].concat(l.map(x => x.k))) };
 }
 function leurresImage(it, nb) {
-  const D = cours(), vus = new Set([it.em]), r = [];
+  const D = cours(), vus = new Set([it.em]), r = [], c = E.langue, a = new Set([it.t].concat(it.alt).map(x => normer(x, c)));
   const cand = melange(D.lecons[it.l].items).concat(melange([].concat(...[5, 6, 8, 9, 13, 14, 17, 18, 27, 28].filter(n => n !== it.l).map(n => D.lecons[n].items))));
-  for (const x of cand) { if (r.length >= nb) break; if (x.em && !x.phrase && !vus.has(x.em) && normer(x.t, E.langue) !== normer(it.t, E.langue)) { vus.add(x.em); r.push(x); } }
+  for (const x of cand) { if (r.length >= nb) break; if (x.em && !x.phrase && !vus.has(x.em) && ![x.t].concat(x.alt).some(y => a.has(normer(y, c)))) { vus.add(x.em); r.push(x); } }
   return r;
 }
 function exoTrou(it) {

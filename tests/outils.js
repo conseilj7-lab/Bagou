@@ -26,7 +26,7 @@ const SIMULATION = `(() => {
   /* __entendre : fonction(langue) => textes, ou 'sourd', 'refus', 'rien' */
   window.__entendre = null; window.__ecoutes = 0;
   if (!window.__sansReco) {
-    class R { start(){ window.__ecoutes++; const x = window.__entendre ? window.__entendre(this.lang) : 'rien'; if(x==='sourd') return; if(x==='refus') return setTimeout(()=>{ this.onerror&&this.onerror({error:'not-allowed'}); this.onend&&this.onend({}); },10); if(x==='rien') return setTimeout(()=>{ this.onerror&&this.onerror({error:'no-speech'}); this.onend&&this.onend({}); },10);
+    class R { start(){ window.__ecoutes++; const x = window.__entendre ? window.__entendre(this.lang) : 'rien'; if(x==='sourd') return; if(x==='dictee') return setTimeout(()=>{ this.onerror&&this.onerror({error:'service-not-allowed'}); this.onend&&this.onend({}); },10); if(x==='refus') return setTimeout(()=>{ this.onerror&&this.onerror({error:'not-allowed'}); this.onend&&this.onend({}); },10); if(x==='rien') return setTimeout(()=>{ this.onerror&&this.onerror({error:'no-speech'}); this.onend&&this.onend({}); },10);
         const l=[].concat(x); const res=[Object.assign(l.map(t=>({transcript:t,confidence:.9})),{isFinal:true})]; setTimeout(()=>{ this.onresult&&this.onresult({results:res}); setTimeout(()=>this.onend&&this.onend({}),20); },15); } stop(){ this.onend&&this.onend({}); } abort(){ this.onend&&this.onend({}); } }
     window.webkitSpeechRecognition = R; delete window.SpeechRecognition; try { Object.defineProperty(window,'SpeechRecognition',{value:undefined,configurable:true}); } catch(e){}
   }

@@ -41,7 +41,7 @@ A.convMicro = async el => {
   if (Conv.occupe) return; Conv.occupe = true; el.classList.add('actif'); const z = $('#oral'), s = cours().scenes[Conv.id], tour = s.tours[Conv.i]; z.innerHTML = '<p class="entendu">Je t\'écoute…</p>';
   const r = await Micro.ecouter({ tag: Voix.accent(E.langue), max: 11000, partiel: t => { if (document.contains(z)) z.innerHTML = '<p class="entendu">' + cib(t, { nu: 1 }) + '</p>'; }, assez: v => meilleurOral(tour.r.map(x => x.t), v.filter(Boolean), E.langue).score >= .85 });
   if (!Conv) return; Conv.occupe = false; if (document.contains(el)) el.classList.remove('actif');
-  if (r.erreur) { if (r.erreur === 'refus') toast('Le micro est bloqué. Tu peux répondre par écrit.'); else if (r.erreur === 'rien') toast('Je n\'ai rien entendu. Réessaie, ou écris ta réponse.'); else { Micro.repli = true; toast('L\'iPhone n\'a rien transmis. Écris ta réponse, ou ouvre Bagou dans Safari pour parler.'); } return peindre(); }
+  if (r.erreur) { if (r.erreur === 'refus') toast('Le micro est bloqué. Tu peux répondre par écrit.'); else if (r.erreur === 'rien') toast('Je n\'ai rien entendu. Réessaie, ou écris ta réponse.'); else { Micro.repli = true; toast(r.erreur === 'dictee' ? 'Active la dictée dans Réglages, Général, Clavier. En attendant, écris ta réponse.' : 'L\'iPhone n\'a rien transmis. Écris ta réponse, ou ouvre Bagou dans Safari pour parler.'); } return peindre(); }
   convRepondre(r.textes, 'oral');
 };
 /* La réponse a-t-elle du sens ici ? Modèle reconnu, sinon mots utiles du thème */

@@ -10,7 +10,7 @@ document.addEventListener('keydown', ev => {
   if (ev.key === 'Enter') { if (ev.target.id === 'saisie') { ev.preventDefault(); A.verifierEcrit(); } else if (ev.target.id === 'saisie-conv') { ev.preventDefault(); A.convEnvoyer(); } else if (ev.target.id === 'd-nom') A.debutSuite(); }
 });
 window.addEventListener('hashchange', () => {
-  const h = location.hash; if ($('#cadre').hidden) return; Jeux.arreter(); if (h !== '#/seance') { fermerFeuille(); Voix.stop(); if (Lect) Lect.joue = false; if (Hist) Hist.lit = false; }
+  const h = location.hash; if ($('#cadre').hidden) return; Jeux.arreter(); if (h !== '#/seance') { fermerFeuille(); Voix.stop(); if (Lect) Lect.joue = false; if (Hist) Hist.lit = false; Eveil.laisser(); }
   if (h === '#/seance') { if (Seance.a) { Seance.montrer(); return; } return location.replace('#/apprendre'); }
   if (Seance.a) Seance.fermer(); $('#seance').hidden = true; if (!/^#\/scene/.test(h)) Conv = null; if (!/^#\/dialogues/.test(h)) Role = null; if (!/^#\/episode/.test(h)) Lect = null; if (!/^#\/mots/.test(h)) texteMots = ''; peindre();
 });

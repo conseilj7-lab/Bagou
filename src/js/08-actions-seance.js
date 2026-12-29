@@ -18,12 +18,16 @@ A.revoirErreurs = () => {
 };
 A.optionsSeance = () => {
   const a = Seance.a, il = (k, t, d, v) => '<button class="ligne-r" role="switch" aria-checked="' + v + '" data-a="' + k + '"><span><b>' + fr(t) + '</b><small>' + fr(d) + '</small></span><i class="inter"></i></button>';
-  feuille('<div class="groupe">' + il('basculeMicro', 'Je peux parler', 'Garder les exercices à voix haute', !a.sansMicro) + il('basculeSon', 'Je peux écouter', 'Garder les exercices d\'écoute et le son', !a.sansSon) + '</div><p class="doux">Vitesse des voix</p>' + segment('vitesse', [[.7, 'Lente'], [.85, 'Posée'], [1, 'Normale'], [1.15, 'Rapide']], E.reglages.vitesse), { titre: 'Options de la séance' });
+  feuille('<div class="groupe">' + il('basculeMicro', 'Je peux parler', 'Garder les exercices à voix haute', !a.sansMicro) + il('basculeSon', 'Je peux écouter', 'Garder les exercices d\'écoute et le son', !a.sansSon) + '</div><p class="doux">Vitesse des voix</p>' + segment('vitesse', [[.7, 'Lente'], [.85, 'Posée'], [1, 'Normale'], [1.15, 'Rapide']], E.reglages.vitesse) + (Seance.exo() && Seance.exo().k ? '<div class="pile"><button class="btn lien" data-a="signaler" data-k="' + Seance.exo().k + '">Signaler une erreur dans cette phrase</button></div>' : ''), { titre: 'Options de la séance' });
 };
 A.basculeMicro = el => { Seance.a.sansMicro = !Seance.a.sansMicro; el.setAttribute('aria-checked', !Seance.a.sansMicro); if (Seance.a.sansMicro && Seance.exo() && Seance.exo().t === 'oral') { fermerFeuille(); Seance.poser(); } };
 A.basculeSon = el => { Seance.a.sansSon = !Seance.a.sansSon; el.setAttribute('aria-checked', !Seance.a.sansSon); if (Seance.a.sansSon) Voix.stop(); };
 function segment(cle, opts, val) { return '<div class="segment" role="radiogroup">' + opts.map(o => '<button role="radio" aria-checked="' + (String(o[0]) === String(val)) + '" data-a="regler" data-c="' + cle + '" data-v="' + ech(o[0]) + '">' + fr(o[1]) + '</button>').join('') + '</div>'; }
 
+/* Phrases douteuses : notées sur le téléphone, à partager quand on veut les faire corriger */
+A.signaler = el => { const m = motDe(el.dataset.k); if (!m) return; E.signale = (E.signale || []).filter(x => x.k !== m.k || x.c !== E.langue).concat([{ c: E.langue, k: m.k, t: m.t, fr: m.fr, d: Date.now() }]).slice(-200); sauver(); fermerFeuille(); toast('C\'est noté. La liste est dans Moi, Aide.'); };
+A.partagerSignale = async () => { const t = 'Phrases à vérifier dans Bagou :\n' + (E.signale || []).map(x => '- ' + LANGUES[x.c].nom + ', leçon ' + x.k.split('.')[0] + ' : « ' + x.t + ' » pour « ' + x.fr + ' »').join('\n'); try { if (navigator.share) { await navigator.share({ text: t }); return; } } catch (e) { if (e.name === 'AbortError') return; } try { await navigator.clipboard.writeText(t); toast('Liste copiée.'); } catch (e) { toast('Copie impossible sur cet appareil.', 'ko'); } };
+A.viderSignale = () => { E.signale = []; sauver(); peindre(); };
 /* Choix multiples */
 function marquer(sel, bon, choisi) { $$(sel).forEach(b => { b.disabled = true; if (bon(b)) b.classList.add('juste'); else if (b === choisi) b.classList.add('faux'); else b.classList.add('pale'); }); }
 A.choisir = el => { const x = Seance.exo(); if (Seance.e.note) return; const it = motDe(x.k), ok = el.dataset.k === x.k; if (Seance.a.type !== 'test') marquer('[data-a="choisir"]', b => b.dataset.k === x.k, el); Seance.noter(ok, { dire: it.t, corps: ok && x.sens === 'fr' ? '' : corps(it) }); };

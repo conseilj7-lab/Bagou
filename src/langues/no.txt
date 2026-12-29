@@ -244,7 +244,7 @@ sol ~ sola ~ solen
 regn ~ regnet
 snø ~ snøen
 vind ~ vinden
-Hvordan er været? ~ Hvordan er det været?
+Hvordan er været? ~ Hva slags vær er det?
 Det er varmt.
 Det er kaldt.
 Det regner.

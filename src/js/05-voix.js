@@ -80,7 +80,7 @@ const Micro = {
         this.sourd = 0; if (o.partiel && vus[0]) o.partiel(vus[0]);
         clearTimeout(stable); stable = setTimeout(() => fin({ textes: vus.filter(Boolean) }), final ? 60 : (o.assez && o.assez(vus) ? 450 : 1700));
       };
-      r.onerror = e => { if (e.error === 'not-allowed' || e.error === 'service-not-allowed') fin({ erreur: 'refus' }); else if (e.error === 'no-speech') fin({ erreur: 'rien' }); else if (e.error === 'network' || e.error === 'language-not-supported' || e.error === 'audio-capture') fin({ erreur: e.error }); };
+      r.onerror = e => { if (e.error === 'service-not-allowed') fin({ erreur: 'dictee' }); else if (e.error === 'not-allowed') fin({ erreur: 'refus' }); else if (e.error === 'no-speech') fin({ erreur: 'rien' }); else if (e.error === 'network' || e.error === 'language-not-supported' || e.error === 'audio-capture') fin({ erreur: e.error }); };
       r.onend = () => { if (this.enCours === r) this.enCours = null; fin(vus.filter(Boolean).length ? { textes: vus.filter(Boolean) } : { erreur: 'rien' }); };
       this.arreter = () => { if (vus.filter(Boolean).length) fin({ textes: vus.filter(Boolean) }); else { try { r.stop(); } catch (e) { } setTimeout(() => fin({ erreur: 'rien' }), 700); } };
       chien = setTimeout(() => { if (vus.filter(Boolean).length) return fin({ textes: vus.filter(Boolean) }); this.sourd++; fin({ erreur: 'sourd' }); if (this.enCours === r) this.enCours = null; try { r.abort(); } catch (e) { } }, o.max || 9000);
@@ -98,6 +98,12 @@ const Micro = {
     r.start(); const max = setTimeout(() => { if (r.state !== 'inactive') r.stop(); }, 9000);
     return { stop: () => { clearTimeout(max); if (r.state !== 'inactive') r.stop(); }, fini };
   }
+};
+/* Garder l'écran allumé pendant une écoute sans les mains */
+const Eveil = {
+  verrou: null,
+  async garder() { try { if (navigator.wakeLock && !this.verrou) { this.verrou = await navigator.wakeLock.request('screen'); this.verrou.addEventListener('release', () => { this.verrou = null; }); } } catch (e) { } },
+  laisser() { try { if (this.verrou) this.verrou.release(); } catch (e) { } this.verrou = null; }
 };
 let lecteurVoix = null;
 function ecouterUrl(url) { return new Promise(res => { try { if (lecteurVoix) lecteurVoix.pause(); lecteurVoix = new Audio(url); lecteurVoix.onended = () => res(true); lecteurVoix.onerror = () => res(false); const p = lecteurVoix.play(); if (p && p.catch) p.catch(() => res(false)); } catch (e) { res(false); } }); }
