@@ -1,0 +1,5 @@
+{
+ "note": "Empreinte du code de départ (PBKDF2-SHA256, 120 000 tours). Le code lui-même n est pas écrit ici.",
+ "sel": "6fb3f12ccaa60dc5d5f584e7",
+ "empreinte": "fe9aeb0e8ff5f709145e470548ba745eec55e7f17138ae6c79e503bcf3c922cc"
+}
