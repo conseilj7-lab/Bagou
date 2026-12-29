@@ -17,7 +17,7 @@ Utilise ensuite toujours l'icône : la progression faite dans Safari et celle de
 
 | Partie | Contenu |
 |---|---|
-| Apprendre | 50 leçons par langue, du niveau A1 au B1, avec test de niveau |
+| Apprendre | 50 leçons par langue, des thèmes A1 aux thèmes B1 (environ 400 mots et phrases, un socle et non un niveau B1 complet), avec test de niveau |
 | Réviser | Révisions espacées sur 6 niveaux : cartes, écoute, oral, écriture ; vocabulaire personnel ; dictionnaire |
 | Parler | Conversations à réponses libres, dialogues à rejouer, prononciation corrigée mot par mot |
 | Explorer | Histoires, émissions audio, leçons sans les mains, jeux, grammaire, verbes, culture |
