@@ -20,14 +20,14 @@ const SIMULATION = `(() => {
   window.__dits = []; window.__muet = false; window.__duree = 5;
   class U { constructor(t){ this.text=t; this.lang=''; this.rate=1; this.pitch=1; this.volume=1; this.voice=null; } }
   const S = { speaking:false, pending:false, paused:false, getVoices:()=>V, _t:null,
-    speak(u){ if(window.__muet) return; if(u.volume!==0) window.__dits.push({ t:u.text, l:u.lang, v:u.voice&&u.voice.name, r:u.rate, p:u.pitch }); this.speaking=true; clearTimeout(this._t); setTimeout(()=>u.onstart&&u.onstart({}),1); this._u=u; this._t=setTimeout(()=>{ this.speaking=false; u.onend&&u.onend({}); }, window.__duree); },
+    speak(u){ if(window.__mic&&u.volume!==0) window.__melange=(window.__melange||0)+1; if(window.__muet) return; if(u.volume!==0) window.__dits.push({ t:u.text, l:u.lang, v:u.voice&&u.voice.name, r:u.rate, p:u.pitch }); this.speaking=true; clearTimeout(this._t); setTimeout(()=>u.onstart&&u.onstart({}),1); this._u=u; this._t=setTimeout(()=>{ this.speaking=false; u.onend&&u.onend({}); }, window.__duree); },
     cancel(){ clearTimeout(this._t); const u=this._u; if(this.speaking&&u&&u.onerror) u.onerror({error:'interrupted'}); this.speaking=false; }, resume(){}, pause(){} };
   Object.defineProperty(window,'speechSynthesis',{ value:S, configurable:true }); window.SpeechSynthesisUtterance=U;
   /* __entendre : fonction(langue) => textes, ou 'sourd', 'refus', 'rien' */
   window.__entendre = null; window.__ecoutes = 0;
   if (!window.__sansReco) {
-    class R { start(){ window.__ecoutes++; const x = window.__entendre ? window.__entendre(this.lang) : 'rien'; if(x==='sourd') return; if(x==='dictee') return setTimeout(()=>{ this.onerror&&this.onerror({error:'service-not-allowed'}); this.onend&&this.onend({}); },10); if(x==='refus') return setTimeout(()=>{ this.onerror&&this.onerror({error:'not-allowed'}); this.onend&&this.onend({}); },10); if(x==='rien') return setTimeout(()=>{ this.onerror&&this.onerror({error:'no-speech'}); this.onend&&this.onend({}); },10);
-        const l=[].concat(x); const res=[Object.assign(l.map(t=>({transcript:t,confidence:.9})),{isFinal:true})]; setTimeout(()=>{ this.onresult&&this.onresult({results:res}); setTimeout(()=>this.onend&&this.onend({}),20); },15); } stop(){ this.onend&&this.onend({}); } abort(){ this.onend&&this.onend({}); } }
+    class R { _fin(){ window.__mic = 0; this.onend&&this.onend({}); } start(){ window.__ecoutes++; window.__mic = 1; const x = window.__entendre ? window.__entendre(this.lang) : 'rien'; if(x==='sourd') return; if(x==='dictee') return setTimeout(()=>{ this.onerror&&this.onerror({error:'service-not-allowed'}); this._fin(); },10); if(x==='refus') return setTimeout(()=>{ this.onerror&&this.onerror({error:'not-allowed'}); this._fin(); },10); if(x==='rien') return setTimeout(()=>{ this.onerror&&this.onerror({error:'no-speech'}); this._fin(); },10);
+        const l=[].concat(x); const res=[Object.assign(l.map(t=>({transcript:t,confidence:.9})),{isFinal:true})]; setTimeout(()=>{ this.onresult&&this.onresult({results:res}); setTimeout(()=>this._fin(),20); },15); } stop(){ this._fin(); } abort(){ setTimeout(()=>{ this._fin(); },90); } }
     window.webkitSpeechRecognition = R; delete window.SpeechRecognition; try { Object.defineProperty(window,'SpeechRecognition',{value:undefined,configurable:true}); } catch(e){}
   }
 })();`;

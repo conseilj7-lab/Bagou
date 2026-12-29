@@ -15,7 +15,7 @@ window.addEventListener('hashchange', () => {
   if (Seance.a) Seance.fermer(); $('#seance').hidden = true; if (!/^#\/scene/.test(h)) Conv = null; if (!/^#\/dialogues/.test(h)) Role = null; if (!/^#\/episode/.test(h)) Lect = null; if (!/^#\/mots/.test(h)) texteMots = ''; peindre();
 });
 /* Garder le bouton « Vérifier » au-dessus du clavier de l'iPhone */
-if (window.visualViewport) { const v = window.visualViewport, m = () => { const r = document.documentElement.style; r.setProperty('--vh', v.height + 'px'); r.setProperty('--vt', v.offsetTop + 'px'); document.body.classList.toggle('clavier', window.innerHeight - v.height > 140); }; v.addEventListener('resize', m); v.addEventListener('scroll', m); m(); }
+if (window.visualViewport) { const v = window.visualViewport, m = () => { const r = document.documentElement.style, k = v.scale < 1.05 && window.innerHeight - v.height > 140; r.setProperty('--vh', k ? v.height + 'px' : '100%'); r.setProperty('--vt', k ? v.offsetTop + 'px' : '0px'); document.body.classList.toggle('clavier', k); document.body.classList.toggle('serre', k && v.height < 500); }; v.addEventListener('resize', m); v.addEventListener('scroll', m); m(); }
 if (window.matchMedia) { const q = matchMedia('(prefers-color-scheme: dark)'); (q.addEventListener ? q.addEventListener.bind(q, 'change') : q.addListener.bind(q))(() => habiller()); }
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) { Voix.stop(); if (Lect && Lect.joue) { Lect.joue = false; } if (prise) prise.stop(); if (Seance.a) Seance.chrono && !Seance.e.note && Seance.chrono(); }

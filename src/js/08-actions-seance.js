@@ -84,7 +84,7 @@ A.parler = async el => {
 };
 A.oralFin = el => { const it = motDe(Seance.exo().k), ok = el.dataset.v === '1'; Seance.noter(ok, { titre: ok ? 'Continue comme ça !' : 'On la retravaillera.', corps: '', dire: it.t }); };
 A.pasMicro = () => { Seance.a.sansMicro = true; toast('Exercices à voix haute mis de côté pour cette séance.'); Seance.poser(); };
-A.ecouterPrise = el => ecouterUrl(el.dataset.u);
+A.ecouterPrise = el => { Voix.stop(); ecouterUrl(el.dataset.u); };
 
 /* Cartes */
 A.retourner = () => { const it = motDe(Seance.exo().k); $('#c-dos').hidden = false; $('#carte').classList.add('dos'); if (E.reglages.autoSon && !Seance.a.sansSon) Voix.dire(it.t); Seance.pied('<div class="deux-btn"><button class="btn b-ko" data-a="jugeCarte" data-v="0">À revoir</button><button class="btn b-ok" data-a="jugeCarte" data-v="1">Je savais</button></div>'); };

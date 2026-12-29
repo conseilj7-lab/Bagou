@@ -52,7 +52,7 @@ let ctxAudio = null;
 function bip(genre) {
   if (!E.reglages.sons) return;
   try {
-    ctxAudio = ctxAudio || new (window.AudioContext || window.webkitAudioContext)(); if (ctxAudio.state === 'suspended') ctxAudio.resume();
+    ctxAudio = ctxAudio || new (window.AudioContext || window.webkitAudioContext)(); if (ctxAudio.state !== 'running') { const p = ctxAudio.resume(); if (p && p.catch) p.catch(() => { }); }
     const N = { bon: [[660, 0, .09], [990, .08, .16]], faux: [[240, 0, .16], [190, .12, .2]], fin: [[523, 0, .12], [659, .11, .12], [784, .22, .12], [1047, .33, .3]], tic: [[880, 0, .04]] }[genre] || [];
     const t0 = ctxAudio.currentTime + .01;
     N.forEach(([f, d, l]) => { const o = ctxAudio.createOscillator(), g = ctxAudio.createGain(); o.type = genre === 'faux' ? 'triangle' : 'sine'; o.frequency.value = f; g.gain.setValueAtTime(0, t0 + d); g.gain.linearRampToValueAtTime(.16, t0 + d + .012); g.gain.exponentialRampToValueAtTime(.0008, t0 + d + l); o.connect(g).connect(ctxAudio.destination); o.start(t0 + d); o.stop(t0 + d + l + .02); });
@@ -71,8 +71,10 @@ const Micro = {
     Voix.stop();
     if (this.enCours) { try { this.enCours.abort(); } catch (e) { } await pause(250); }
     return new Promise(res => {
-      let r, fini = false, vus = [], stable, chien, final = false;
-      const fin = (x) => { if (fini) return; fini = true; clearTimeout(stable); clearTimeout(chien); this.arreter = null; res(x); };
+      let r, fini = false, sortie = null, vus = [], stable, chien, final = false;
+      /* On rend la main une fois le micro vraiment coupé : sinon l'iPhone garde un son étouffé pour la voix qui suit */
+      const clos = () => { if (this.enCours === r) this.enCours = null; if (sortie) { const x = sortie; sortie = null; res(x); } };
+      const fin = x => { if (fini) return; fini = true; clearTimeout(stable); clearTimeout(chien); this.arreter = null; sortie = x; if (this.enCours !== r) return clos(); setTimeout(clos, 400); try { r.abort(); } catch (e) { clos(); } };
       try { r = new RecVocale(); } catch (e) { return res({ erreur: 'absent' }); }
       this.enCours = r; r.lang = o.tag; r.continuous = false; r.interimResults = true; r.maxAlternatives = 5;
       r.onresult = e => {
@@ -81,9 +83,9 @@ const Micro = {
         clearTimeout(stable); stable = setTimeout(() => fin({ textes: vus.filter(Boolean) }), final ? 60 : (o.assez && o.assez(vus) ? 450 : 1700));
       };
       r.onerror = e => { if (e.error === 'service-not-allowed') fin({ erreur: 'dictee' }); else if (e.error === 'not-allowed') fin({ erreur: 'refus' }); else if (e.error === 'no-speech') fin({ erreur: 'rien' }); else if (e.error === 'network' || e.error === 'language-not-supported' || e.error === 'audio-capture') fin({ erreur: e.error }); };
-      r.onend = () => { if (this.enCours === r) this.enCours = null; fin(vus.filter(Boolean).length ? { textes: vus.filter(Boolean) } : { erreur: 'rien' }); };
+      r.onend = () => { if (this.enCours === r) this.enCours = null; if (fini) clos(); else fin(vus.filter(Boolean).length ? { textes: vus.filter(Boolean) } : { erreur: 'rien' }); };
       this.arreter = () => { if (vus.filter(Boolean).length) fin({ textes: vus.filter(Boolean) }); else { try { r.stop(); } catch (e) { } setTimeout(() => fin({ erreur: 'rien' }), 700); } };
-      chien = setTimeout(() => { if (vus.filter(Boolean).length) return fin({ textes: vus.filter(Boolean) }); this.sourd++; fin({ erreur: 'sourd' }); if (this.enCours === r) this.enCours = null; try { r.abort(); } catch (e) { } }, o.max || 9000);
+      chien = setTimeout(() => { if (vus.filter(Boolean).length) return fin({ textes: vus.filter(Boolean) }); this.sourd++; fin({ erreur: 'sourd' }); }, o.max || 9000);
       try { r.start(); } catch (e) { this.enCours = null; fin({ erreur: 'refus' }); }
     });
   },

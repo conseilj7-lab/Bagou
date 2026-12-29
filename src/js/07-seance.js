@@ -36,7 +36,7 @@ const Seance = {
       '<div class="s-corps" id="s-corps"><h1 class="cons">' + (x.rev ? '<span class="encore">On y revient.</span> ' : '') + fr(v.cons) + '</h1>' + v.html + '</div><div class="s-pied" id="s-pied">' + (v.pied || '') + '</div>';
     soigner(s); $('#s-corps').scrollTop = 0; if (v.apres) v.apres(s);
   },
-  pied(h) { $('#s-pied').innerHTML = h; soigner($('#s-pied')); },
+  pied(h) { $('#s-pied').innerHTML = h; soigner($('#s-pied')); enVue($('#oral')); },
   chrono() { this.a.sec += Math.min(75, (Date.now() - this.t0) / 1000); this.t0 = Date.now(); },
   /* Réponse donnée : retour coloré, mémorisation, reprise des erreurs en fin de séance */
   noter(ok, o) {
@@ -87,7 +87,7 @@ const Seance = {
 const CLAVIER_RU = ['йцукенгшщзхъ', 'фывапролджэ', 'ячсмитьбюё'];
 function barreLettres() {
   const c = E.langue; if (c === 'ru') return !E.reglages.frClavier ? '' : '<div class="clavier-ru" aria-label="Clavier russe">' + CLAVIER_RU.map((r, i) => '<div>' + [...r].map(x => '<button data-a="lettre" data-t="' + x + '" tabindex="-1">' + x + '</button>').join('') + (i === 2 ? '<button class="large" data-a="lettre" data-t="⌫" aria-label="Effacer" tabindex="-1">⌫</button>' : '') + '</div>').join('') + '<div><button class="espace" data-a="lettre" data-t=" " tabindex="-1">espace</button></div></div>';
-  const L = cours().lettres; return L.length ? '<div class="lettres-sp">' + L.map(x => '<button data-a="lettre" data-t="' + x + '" tabindex="-1">' + x + '</button>').join('') + '</div>' : '';
+  const L = cours().lettres; return L.length ? '<div class="lettres-sp" style="--n:' + (L.length > 10 ? Math.ceil(L.length / 2) : L.length) + '">' + L.map(x => '<button data-a="lettre" data-t="' + x + '" tabindex="-1">' + x + '</button>').join('') + '</div>' : '';
 }
 function inserer(ch, el) {
   const z = el || $('#saisie'); if (!z) return; let a = z.selectionStart, b = z.selectionEnd; if (a == null) a = b = z.value.length;
@@ -195,6 +195,8 @@ function piedOral() {
   const comp = Micro.mode() === 'comparer';
   return '<button class="micro" data-a="parler" id="b-micro" aria-label="' + (comp ? 'Enregistrer ma voix' : 'Parler') + '">' + ic('micro') + '</button><p class="doux" id="aide-micro">' + (comp ? 'Touche, parle, puis touche encore' : 'Touche et parle') + '</p><button class="btn lien" data-a="pasMicro">Je ne peux pas parler maintenant</button>';
 }
+/* Le résultat d'un exercice oral doit rester visible au-dessus du bouton */
+function enVue(z) { if (z && z.textContent.trim()) try { z.scrollIntoView({ block: 'nearest' }); } catch (e) { } }
 /* Écoute ou enregistre, puis montre le résultat dans #oral. Renvoie {score} ou {auto} ou {erreur} */
 async function epreuveOrale(cibles, zone, bouton) {
   if (Micro.mode() === 'comparer') return epreuveComparer(cibles[0], zone, bouton);
@@ -202,12 +204,12 @@ async function epreuveOrale(cibles, zone, bouton) {
   const c = E.langue, r = await Micro.ecouter({ tag: Voix.accent(c), partiel: t => { if (document.contains(zone)) zone.innerHTML = '<p class="entendu">' + cib(t, { nu: 1 }) + '</p>'; }, assez: v => meilleurOral(cibles, v.filter(Boolean), c).score >= .8 });
   if (document.contains(bouton)) bouton.classList.remove('actif');
   if (r.erreur) {
-    const m = { dictee: 'La dictée de l\'iPhone est désactivée : active-la dans Réglages, Général, Clavier. En attendant, on passe à l\'enregistrement.', refus: 'Le micro est bloqué. Autorise-le dans les réglages de l\'iPhone, ou passe cet exercice.', rien: 'Je n\'ai rien entendu. Rapproche le téléphone et réessaie.', sourd: 'L\'iPhone n\'a rien transmis. On passe à l\'enregistrement : écoute-toi et compare.', network: 'La reconnaissance vocale demande une connexion. On passe à l\'enregistrement.', 'audio-capture': 'Aucun micro trouvé.', absent: 'La reconnaissance vocale n\'est pas disponible ici.' }[r.erreur] || 'La reconnaissance vocale n\'est pas disponible pour cette langue. On passe à l\'enregistrement.';
+    const m = { dictee: 'La reconnaissance vocale n\'est pas disponible. Vérifie que la dictée est active dans Réglages, Général, Clavier. En attendant, on passe à l\'enregistrement.', refus: 'Le micro est bloqué. Autorise-le dans les réglages de l\'iPhone, ou passe cet exercice.', rien: 'Je n\'ai rien entendu. Rapproche le téléphone et réessaie.', sourd: 'L\'iPhone n\'a rien transmis. On passe à l\'enregistrement : écoute-toi et compare.', network: 'La reconnaissance vocale demande une connexion. On passe à l\'enregistrement.', 'audio-capture': 'Aucun micro trouvé.', absent: 'La reconnaissance vocale n\'est pas disponible ici.' }[r.erreur] || 'La reconnaissance vocale n\'est pas disponible pour cette langue. On passe à l\'enregistrement.';
     if (!['refus', 'rien'].includes(r.erreur)) Micro.repli = true;
-    zone.innerHTML = '<p class="alerte">' + fr(m) + '</p>'; return { erreur: r.erreur };
+    zone.innerHTML = '<p class="alerte">' + fr(m) + '</p>'; enVue(zone); return { erreur: r.erreur };
   }
   const b = meilleurOral(cibles, r.textes, c);
-  zone.innerHTML = '<p class="mots-oraux">' + b.mots.map(m => '<span class="' + (m.ok ? 'bon' : 'rate') + '">' + cib(m.m, { nu: 1 }) + '</span>').join(' ') + '</p><p class="doux">Entendu : ' + cib(b.entendu, { nu: 1 }) + '</p>';
+  zone.innerHTML = '<p class="mots-oraux">' + b.mots.map(m => '<span class="' + (m.ok ? 'bon' : 'rate') + '">' + cib(m.m, { nu: 1 }) + '</span>').join(' ') + '</p><p class="doux">Entendu : ' + cib(b.entendu, { nu: 1 }) + '</p>'; enVue(zone);
   return { score: b.score, cible: b.cible };
 }
 let prise = null;
@@ -216,6 +218,6 @@ async function epreuveComparer(cible, zone, bouton) {
   const p = await Micro.enregistrer(); if (p.erreur) { zone.innerHTML = '<p class="alerte">' + fr(p.erreur === 'refus' ? 'Le micro est bloqué. Autorise-le dans les réglages de l\'iPhone, ou passe cet exercice.' : 'L\'enregistrement n\'est pas possible ici.') + '</p>'; return { erreur: p.erreur }; }
   prise = p; bouton.classList.add('actif'); zone.innerHTML = '<p class="entendu">J\'enregistre… touche encore pour arrêter.</p>';
   const r = await p.fini; prise = null; if (document.contains(bouton)) bouton.classList.remove('actif'); if (r.erreur) { zone.innerHTML = '<p class="alerte">Rien n\'a été enregistré. Réessaie.</p>'; return { erreur: 'rien' }; }
-  zone.innerHTML = '<div class="compare"><button class="btn petit" data-a="dire" data-t="' + ech(cible) + '">' + ic('son') + ' Le modèle</button><button class="btn petit" data-a="ecouterPrise" data-u="' + ech(r.url) + '">' + ic('son') + ' Ma voix</button></div>';
-  Voix.dire(cible).then(() => { if (document.contains(zone)) ecouterUrl(r.url); }); return { auto: true };
+  zone.innerHTML = '<div class="compare"><button class="btn petit" data-a="dire" data-t="' + ech(cible) + '">' + ic('son') + ' Le modèle</button><button class="btn petit" data-a="ecouterPrise" data-u="' + ech(r.url) + '">' + ic('son') + ' Ma voix</button></div>'; enVue(zone);
+  pause(300).then(() => { if (!document.contains(zone)) return; const p = Voix.dire(cible), moi = Voix.tour; p.then(() => { if (Voix.tour === moi && document.contains(zone)) ecouterUrl(r.url); }); }); return { auto: true };
 }
