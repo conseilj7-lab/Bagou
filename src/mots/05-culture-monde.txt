@@ -1,0 +1,510 @@
+@numerique|Numérique et médias|📱
+#94|L'ordinateur et Internet|💻
+le clavier|⌨️|the keyboard|el teclado|die Tastatur|o teclado
+la souris (d'ordinateur)|🖱️|the computer mouse ~ the mouse|el ratón del ordenador ~ el ratón ~ el mouse|die Computermaus ~ die Maus|o mouse ~ o rato do computador
+le fichier|📄|the file|el archivo ~ el fichero|die Datei|o arquivo ~ o ficheiro
+le logiciel||the software|el programa informático ~ el software ~ el programa|die Software ~ das Programm|o programa de computador ~ o software
+l'application|📱|the app ~ the application|la aplicación|die App ~ die Anwendung|o aplicativo ~ a aplicação ~ o app
+le site web|🌐|the website|el sitio web ~ la página web|die Website ~ die Webseite|o site ~ o sítio
+le lien|🔗|the link|el enlace ~ el vínculo|der Link|o link ~ a ligação
+Internet|🌐|the internet ~ the Internet|internet ~ el internet ~ la internet|das Internet|a internet
+le réseau||the network|la red|das Netzwerk ~ das Netz|a rede
+le wifi|📶|the wifi ~ the Wi-Fi|el wifi ~ la wifi|das WLAN ~ das WiFi|o wi-fi ~ o wifi
+la connexion||the internet connection ~ the connection|la conexión|die Verbindung|a conexão ~ a ligação à internet
+la clé USB||the USB stick ~ the flash drive ~ the memory stick|la memoria USB ~ el pendrive ~ el lápiz USB|der USB-Stick|o pen drive ~ a pen
+le disque dur||the hard drive ~ the hard disk|el disco duro|die Festplatte|o disco rígido ~ o disco duro
+la sauvegarde|💾|the backup|la copia de seguridad|die Sicherung ~ die Sicherungskopie ~ das Backup|o backup ~ a cópia de segurança
+la mise à jour|🔄|the update|la actualización|das Update ~ die Aktualisierung|a atualização
+la tablette|📱|the tablet|la tableta ~ la tablet|das Tablet|o tablet
+l'ordinateur portable|💻|the laptop|el portátil ~ el ordenador portátil ~ la laptop|der Laptop|o notebook ~ o laptop ~ o computador portátil
+la touche||the key|la tecla|die Taste|a tecla
+le dossier informatique|📂|the computer folder ~ the folder|la carpeta del ordenador ~ la carpeta|der Dateiordner ~ der Ordner|a pasta do computador ~ a pasta
+l'utilisateur|👤|the user|el usuario|der Benutzer ~ der Nutzer|o usuário ~ o utilizador
+=Le wifi ne fonctionne pas.|The wifi is not working.|El wifi no funciona.|Das WLAN funktioniert nicht.|O wi-fi não está funcionando.
+=J'ai installé la mise à jour sur mon ordinateur portable.|I installed the update on my laptop.|He instalado la actualización en mi portátil.|Ich habe das Update auf meinem Laptop installiert.|Instalei a atualização no meu notebook.
+#95|Gestes numériques|👆
+cliquer|🖱️|to click|hacer clic ~ clicar|klicken|clicar
+taper (au clavier)|⌨️|to type|teclear ~ escribir a máquina|tippen|digitar ~ teclar
+enregistrer (un fichier)|💾|to save the file ~ to save|guardar|speichern|salvar ~ guardar
+supprimer|🗑️|to delete|eliminar ~ borrar ~ suprimir|löschen|excluir ~ apagar ~ eliminar
+ouvrir|📂|to open|abrir|öffnen ~ aufmachen|abrir
+fermer|❎|to close ~ to shut|cerrar|schließen ~ zumachen|fechar
+envoyer|📤|to send|enviar ~ mandar|schicken ~ senden|enviar ~ mandar
+recevoir|📥|to receive ~ to get|recibir|bekommen ~ erhalten|receber
+se connecter|🔑|to log in ~ to sign in ~ to log on|iniciar sesión ~ conectarse|sich einloggen ~ sich anmelden|fazer login ~ entrar ~ conectar-se
+se déconnecter||to log out ~ to sign out ~ to log off|cerrar sesión ~ desconectarse|sich ausloggen ~ sich abmelden|fazer logout ~ sair ~ desconectar-se
+installer||to install|instalar|installieren|instalar
+partager|📤|to share|compartir|teilen|compartilhar ~ partilhar ~ dividir
+redémarrer|🔄|to restart ~ to reboot|reiniciar|neu starten|reiniciar
+charger (la batterie)|🔌|to charge|cargar|aufladen ~ laden|carregar
+mettre à jour|🔄|to update|actualizar|aktualisieren|atualizar
+en ligne|🟢|online|en línea|online|on-line ~ online
+hors ligne|🔴|offline|sin conexión ~ desconectado|offline|off-line ~ offline ~ sem conexão
+pirater|🏴‍☠️|to hack|piratear ~ hackear|hacken|hackear ~ piratear
+filmer|🎥|to film|grabar ~ filmar|filmen|filmar
+rechercher|🔍|to search|buscar en internet ~ buscar|suchen|pesquisar ~ procurar
+=Clique ici pour ouvrir le fichier.|Click here to open the file.|Haz clic aquí para abrir el archivo.|Klicke hier, um die Datei zu öffnen.|Clique aqui para abrir o arquivo.
+=Mon téléphone est en train de charger.|My phone is charging.|Mi teléfono se está cargando.|Mein Handy lädt gerade.|Meu celular está carregando.
+#96|Téléphone et réseaux|💬
+le portable (téléphone)|📱|the mobile phone ~ the cell phone ~ the mobile|el móvil ~ el celular|das Handy|o celular ~ o telemóvel
+le message|💬|the message ~ the text|el mensaje|die Nachricht|a mensagem
+le courriel|📧|the email ~ the e-mail|el correo electrónico ~ el email|die E-Mail|o e-mail ~ o email
+la pièce jointe|📎|the attachment|el archivo adjunto ~ el adjunto|der Anhang|o anexo
+l'appel|📞|the call ~ the phone call|la llamada|der Anruf|a ligação telefônica ~ a chamada ~ a ligação
+le numéro de téléphone|☎️|the phone number ~ the telephone number|el número de teléfono|die Telefonnummer|o número de telefone
+la messagerie vocale||the voicemail|el buzón de voz|die Mailbox ~ der Anrufbeantworter|a caixa postal ~ o correio de voz
+la sonnerie|🔔|the ringtone|el tono de llamada|der Klingelton|o toque do celular ~ o toque
+le chargeur|🔌|the charger|el cargador|das Ladegerät|o carregador
+la photo|📷|the photo ~ the picture|la foto|das Foto|a foto
+la vidéo|🎬|the video|el vídeo ~ el video|das Video|o vídeo
+le compte (en ligne)||the account|la cuenta de usuario ~ la cuenta|das Benutzerkonto ~ das Konto|a conta de usuário ~ a conta
+le profil|👤|the profile|el perfil|das Profil|o perfil
+l'abonné||the follower ~ the subscriber|el seguidor ~ el suscriptor|der Follower ~ der Abonnent|o seguidor ~ o assinante
+le réseau social|👥|the social network|la red social|das soziale Netzwerk|a rede social
+la publicité|📢|the advertising ~ the advert ~ the ad|la publicidad ~ el anuncio|die Werbung|a publicidade ~ a propaganda
+appeler|📞|to call ~ to phone|llamar|anrufen ~ rufen|ligar ~ telefonar ~ chamar
+raccrocher||to hang up|colgar|auflegen|desligar o telefone ~ desligar
+répondre|💬|to answer ~ to reply|responder ~ contestar|antworten|responder ~ atender
+le mode avion|✈️|the airplane mode ~ the flight mode|el modo avión|der Flugmodus|o modo avião ~ o modo de avião
+=Je t'envoie un message ce soir.|I will send you a message tonight.|Te mando un mensaje esta noche.|Ich schicke dir heute Abend eine Nachricht.|Eu te mando uma mensagem hoje à noite.
+=Quel est ton numéro de téléphone ?|What is your phone number?|¿Cuál es tu número de teléfono?|Wie ist deine Telefonnummer?|Qual é o seu número de telefone?
+#97|Télé et presse|📺
+la chaîne (de télé)|📺|the channel|el canal|der Sender ~ der Kanal|o canal
+l'émission||the programme ~ the show ~ the program|el programa|die Sendung|o programa
+la série|🍿|the series ~ the TV series|la serie|die Serie|a série ~ o seriado
+l'épisode||the episode|el episodio ~ el capítulo|die Episode ~ die Folge|o episódio
+le documentaire|🎞️|the documentary|el documental|der Dokumentarfilm ~ die Doku|o documentário
+le dessin animé|🐭|the cartoon|los dibujos animados ~ el dibujo animado|der Zeichentrickfilm ~ der Trickfilm|o desenho animado
+le magazine|📖|the magazine|la revista|die Zeitschrift ~ das Magazin|a revista
+l'article|📰|the article|el artículo|der Artikel|o artigo
+le reportage||the news report ~ the report|el reportaje|die Reportage|a reportagem
+l'interview|🎤|the interview|la entrevista|das Interview|a entrevista
+le présentateur||the presenter ~ the host|el presentador|der Moderator|o apresentador
+le public|👏|the audience ~ the public|el público|das Publikum|o público ~ a plateia
+la critique||the review ~ the criticism|la crítica|die Kritik|a crítica
+la célébrité|🌟|the celebrity|el famoso ~ la celebridad|der Prominente ~ die Berühmtheit|a celebridade
+la rumeur|🗣️|the rumour ~ the rumor|el rumor|das Gerücht|o boato ~ o rumor
+la presse|🗞️|the press|la prensa|die Presse|a imprensa
+diffuser|📡|to broadcast|emitir ~ transmitir|ausstrahlen ~ senden ~ übertragen|transmitir
+regarder la télé|📺|to watch TV ~ to watch television|ver la tele ~ ver la televisión|fernsehen|assistir televisão ~ ver televisão ~ assistir à televisão
+les sous-titres||the subtitles|los subtítulos|die Untertitel|as legendas
+en direct|🔴|live|en directo ~ en vivo|live|ao vivo ~ em direto
+=Cet épisode est en version originale avec des sous-titres.|This episode is in the original version with subtitles.|Este episodio está en versión original con subtítulos.|Diese Folge ist im Original mit Untertiteln.|Este episódio está em versão original com legendas.
+=Le présentateur pose des questions au public.|The presenter asks the audience questions.|El presentador hace preguntas al público.|Der Moderator stellt dem Publikum Fragen.|O apresentador faz perguntas ao público.
+@loisirs|Loisirs et sport|⚽
+#98|Les sports|🏅
+le sport|🏅|the sport|el deporte|der Sport|o esporte ~ o desporto
+le football|⚽|the football ~ the soccer|el fútbol|der Fußball|o futebol
+le basket|🏀|the basketball|el baloncesto ~ el básquetbol|der Basketball|o basquete ~ o basquetebol
+le tennis|🎾|the tennis|el tenis|das Tennis|o tênis ~ o ténis
+la natation|🏊|the swimming|la natación|das Schwimmen|a natação
+la course à pied|🏃|the running|la carrera a pie ~ el running ~ el footing|das Laufen ~ das Joggen|a corrida
+le ski|⛷️|the skiing|el esquí|das Skifahren ~ das Skilaufen|o esqui
+le cyclisme|🚴|the cycling|el ciclismo|der Radsport ~ das Radfahren|o ciclismo
+la boxe|🥊|the boxing|el boxeo|das Boxen|o boxe
+le judo|🥋|the judo|el judo ~ el yudo|das Judo|o judô ~ o judo
+la gymnastique|🤸|the gymnastics|la gimnasia|das Turnen ~ die Gymnastik|a ginástica
+l'équitation|🏇|the horse riding ~ the horseback riding|la equitación|das Reiten|a equitação ~ o hipismo
+le golf|⛳|the golf|el golf|das Golf|o golfe
+le volley|🏐|the volleyball|el voleibol ~ el vóleibol|der Volleyball|o vôlei ~ o voleibol
+le rugby|🏉|the rugby|el rugby|das Rugby|o rúgbi ~ o râguebi
+le patinage|⛸️|the skating ~ the ice skating|el patinaje|das Eislaufen ~ das Schlittschuhlaufen|a patinação ~ a patinagem
+l'escalade|🧗|the climbing ~ the rock climbing|la escalada|das Klettern|a escalada
+la danse|💃|the dance ~ the dancing|el baile ~ la danza|der Tanz|a dança
+le yoga|🧘|the yoga|el yoga|das Yoga|a ioga ~ o ioga ~ o yoga
+la musculation|🏋️|the weight training ~ the bodybuilding|la musculación ~ las pesas|das Krafttraining|a musculação
+=Le football est le sport le plus populaire.|Football is the most popular sport.|El fútbol es el deporte más popular.|Fußball ist der beliebteste Sport.|O futebol é o esporte mais popular.
+=Le yoga m'aide à me détendre.|Yoga helps me relax.|El yoga me ayuda a relajarme.|Yoga hilft mir beim Entspannen.|A ioga me ajuda a relaxar.
+#99|Le match|🏆
+le match|⚽|the match ~ the game|el partido|das Spiel|o jogo ~ a partida
+le joueur||the player|el jugador|der Spieler|o jogador
+l'entraîneur||the coach ~ the trainer|el entrenador|der Trainer|o treinador ~ o técnico
+l'arbitre||the referee|el árbitro|der Schiedsrichter|o árbitro ~ o juiz
+le ballon|⚽|the ball ~ the football|el balón ~ la pelota|der Ball|a bola
+la raquette|🎾|the racket ~ the racquet|la raqueta|der Schläger ~ der Tennisschläger|a raquete
+le but (au foot)|🥅|the goal|el gol|das Tor|o gol ~ o golo
+le terrain||the pitch ~ the field ~ the court|el campo ~ la cancha|das Spielfeld ~ der Platz|o campo ~ a quadra
+le score||the score|el marcador ~ el resultado|der Spielstand|o placar ~ o resultado
+la victoire|🏆|the victory ~ the win|la victoria|der Sieg|a vitória
+la défaite||the defeat ~ the loss|la derrota|die Niederlage|a derrota
+le champion|🏆|the champion|el campeón|der Meister ~ der Champion|o campeão
+la médaille|🥇|the medal|la medalla|die Medaille|a medalha
+la compétition||the competition|la competición ~ la competencia|der Wettkampf ~ der Wettbewerb|a competição
+le supporter|📣|the supporter ~ the fan|el hincha ~ el aficionado|der Fan|o torcedor ~ o adepto
+le vestiaire||the changing room ~ the locker room|el vestuario|die Umkleide ~ der Umkleideraum|o vestiário ~ o balneário
+gagner (un match)|🥇|to win|ganar|gewinnen|ganhar ~ vencer
+perdre||to lose|perder|verlieren|perder
+courir|🏃|to run|correr|rennen ~ laufen|correr
+sauter|🤾|to jump|saltar|springen|pular ~ saltar
+=Notre équipe a gagné le match deux à un.|Our team won the match two to one.|Nuestro equipo ganó el partido dos a uno.|Unsere Mannschaft hat das Spiel zwei zu eins gewonnen.|Nossa equipe ganhou o jogo por dois a um.
+=Le champion a reçu une médaille d'or.|The champion received a gold medal.|El campeón recibió una medalla de oro.|Der Meister hat eine Goldmedaille bekommen.|O campeão recebeu uma medalha de ouro.
+#100|Les loisirs|🎲
+le loisir||the hobby ~ the leisure activity|la afición ~ el pasatiempo ~ el hobby|das Hobby|o passatempo ~ o hobby ~ o lazer
+le jeu|🎲|the game|el juego|das Spiel|o jogo
+le jouet|🪀|the toy|el juguete|das Spielzeug|o brinquedo
+la poupée|🪆|the doll|la muñeca|die Puppe|a boneca
+les échecs|♟️|the chess|el ajedrez|das Schach|o xadrez
+les cartes (à jouer)|🃏|the cards ~ the playing cards|las cartas ~ la baraja|die Spielkarten ~ die Karten|o baralho ~ as cartas
+le puzzle|🧩|the puzzle ~ the jigsaw|el rompecabezas ~ el puzle|das Puzzle|o quebra-cabeça ~ o puzzle
+le dé|🎲|the dice ~ the die|el dado|der Würfel|o dado
+le jeu vidéo|🎮|the video game|el videojuego|das Videospiel|o videogame ~ o jogo de vídeo
+la pêche (activité)|🎣|the fishing|la pesca|das Angeln ~ die Fischerei|a pesca ~ a pescaria
+la chasse|🏹|the hunting|la caza|die Jagd|a caça
+le jardinage|🪴|the gardening|la jardinería|die Gartenarbeit|a jardinagem
+la lecture|📖|the reading|la lectura|das Lesen|a leitura
+le dessin|✏️|the drawing|el dibujo|die Zeichnung ~ das Zeichnen|o desenho
+la photographie|📸|the photography|la fotografía|die Fotografie|a fotografia
+la collection||the collection|la colección|die Sammlung|a coleção
+la promenade|🚶|the walk ~ the stroll|el paseo|der Spaziergang|o passeio ~ a caminhada
+jouer|🎮|to play|jugar|spielen|brincar ~ jogar
+s'amuser|🎉|to have fun ~ to enjoy oneself|divertirse|sich amüsieren ~ Spaß haben|divertir-se ~ se divertir
+collectionner||to collect|coleccionar|sammeln|colecionar
+=Les échecs et les cartes sont des jeux.|Chess and cards are games.|El ajedrez y las cartas son juegos.|Schach und Karten sind Spiele.|O xadrez e o baralho são jogos.
+=Le jardinage est mon loisir préféré.|Gardening is my favourite hobby.|La jardinería es mi pasatiempo favorito.|Gartenarbeit ist mein Lieblingshobby.|A jardinagem é meu passatempo preferido.
+#101|La musique|🎵
+la chanson|🎵|the song|la canción|das Lied|a canção ~ a música
+le concert|🎤|the concert ~ the gig|el concierto|das Konzert|o show ~ o concerto
+l'instrument|🎷|the instrument|el instrumento|das Instrument|o instrumento
+la guitare|🎸|the guitar|la guitarra|die Gitarre|o violão ~ a guitarra ~ a viola
+le piano|🎹|the piano|el piano|das Klavier|o piano
+le violon|🎻|the violin|el violín|die Geige ~ die Violine|o violino
+la batterie (musique)|🥁|the drums ~ the drum kit|la batería|das Schlagzeug|a bateria
+la flûte|🪈|the flute|la flauta|die Flöte|a flauta
+la trompette|🎺|the trumpet|la trompeta|die Trompete|o trompete ~ a trombeta
+le tambour|🪘|the drum|el tambor|die Trommel|o tambor
+l'orchestre||the orchestra|la orquesta|das Orchester|a orquestra
+la mélodie|🎶|the melody ~ the tune|la melodía|die Melodie|a melodia
+le rythme||the rhythm|el ritmo|der Rhythmus|o ritmo
+le refrain||the chorus ~ the refrain|el estribillo|der Refrain|o refrão
+les paroles (d'une chanson)|📝|the lyrics|la letra de la canción ~ la letra|der Liedtext ~ der Text|a letra da música ~ a letra
+les écouteurs|🎧|the earphones ~ the headphones ~ the earbuds|los auriculares ~ los audífonos ~ los cascos|die Kopfhörer|os fones de ouvido ~ os auriculares ~ o fone de ouvido
+le microphone|🎤|the microphone ~ the mic|el micrófono|das Mikrofon|o microfone
+chanter|🎤|to sing|cantar|singen|cantar
+danser|💃|to dance|bailar|tanzen|dançar
+écouter|👂|to listen ~ to listen to|escuchar|hören ~ zuhören|escutar ~ ouvir
+=Elle joue de la guitare et du piano.|She plays the guitar and the piano.|Toca la guitarra y el piano.|Sie spielt Gitarre und Klavier.|Ela toca violão e piano.
+=J'aime chanter sous la douche.|I like singing in the shower.|Me gusta cantar en la ducha.|Ich singe gern unter der Dusche.|Gosto de cantar no chuveiro.
+#102|Spectacles et beaux-arts|🎭
+le cinéma|🎦|the cinema ~ the movie theater ~ the movies|el cine|das Kino|o cinema
+la scène||the stage ~ the scene|el escenario ~ la escena|die Bühne ~ die Szene|o palco ~ a cena
+la pièce de théâtre|🎭|the play|la obra de teatro|das Theaterstück|a peça de teatro ~ a peça
+le spectacle||the show ~ the performance|el espectáculo|die Vorstellung ~ die Show|o espetáculo
+le rôle||the role ~ the part|el papel|die Rolle|o papel
+le réalisateur|🎬|the film director ~ the director|el director de cine ~ el director|der Regisseur|o diretor de cinema ~ o realizador ~ o cineasta
+l'opéra|🎼|the opera|la ópera|die Oper|a ópera
+le ballet|🩰|the ballet|el ballet|das Ballett|o balé ~ o ballet
+le cirque|🎪|the circus|el circo|der Zirkus|o circo
+le clown|🤡|the clown|el payaso|der Clown|o palhaço
+le magicien|🎩|the magician|el mago|der Zauberer|o mágico
+la peinture (art)|🖼️|the art of painting ~ the painting|la pintura|die Malerei|a pintura
+la sculpture|🗿|the sculpture|la escultura|die Skulptur ~ die Bildhauerei|a escultura
+la statue|🗽|the statue|la estatua|die Statue|a estátua
+la galerie|🖼️|the gallery ~ the art gallery|la galería|die Galerie ~ die Kunstgalerie|a galeria
+le chef-d'œuvre||the masterpiece|la obra maestra|das Meisterwerk|a obra-prima
+l'œuvre d'art||the work of art ~ the artwork|la obra de arte|das Kunstwerk|a obra de arte
+l'art|🎨|the art|el arte|die Kunst|a arte
+l'entracte||the interval ~ the intermission|el intermedio ~ el descanso|die Pause im Theater ~ die Pause|o intervalo
+applaudir|👏|to applaud ~ to clap|aplaudir|applaudieren ~ klatschen|aplaudir
+=Le public applaudit à la fin de la pièce.|The audience applauds at the end of the play.|El público aplaude al final de la obra.|Das Publikum klatscht am Ende des Stücks.|O público aplaude no fim da peça.
+=Ce tableau est un chef-d'œuvre.|This painting is a masterpiece.|Este cuadro es una obra maestra.|Dieses Bild ist ein Meisterwerk.|Este quadro é uma obra-prima.
+#103|Livres et récits|📚
+le roman|📕|the novel|la novela|der Roman|o romance
+le conte|🧚|the tale ~ the fairy tale|el cuento|das Märchen|o conto ~ o conto de fadas
+la poésie||the poetry|la poesía|die Poesie ~ die Dichtung|a poesia
+le poème|📜|the poem|el poema|das Gedicht|o poema
+la bande dessinée|💥|the comic book ~ the comic ~ the comic strip|el cómic ~ el tebeo ~ la historieta|der Comic|a história em quadrinhos ~ os quadrinhos ~ a banda desenhada
+l'auteur||the author|el autor|der Autor|o autor
+le lecteur||the reader|el lector|der Leser|o leitor
+le personnage||the character|el personaje|die Figur|o personagem ~ a personagem
+l'intrigue||the plot|la trama ~ el argumento|die Handlung|o enredo ~ a trama
+le héros|🦸|the hero|el héroe|der Held|o herói
+l'histoire (récit)||the story|la historia ~ el cuento|die Geschichte ~ die Erzählung|a história
+le château|🏰|the castle|el castillo|das Schloss ~ die Burg|o castelo
+la princesse|👸|the princess|la princesa|die Prinzessin|a princesa
+le prince|🤴|the prince|el príncipe|der Prinz|o príncipe
+le chevalier|⚔️|the knight|el caballero|der Ritter|o cavaleiro
+l'épée|🗡️|the sword|la espada|das Schwert|a espada
+la couronne|👑|the crown|la corona|die Krone|a coroa
+le trésor|💰|the treasure|el tesoro|der Schatz|o tesouro
+le dragon|🐉|the dragon|el dragón|der Drache|o dragão
+la sorcière|🧙‍♀️|the witch|la bruja|die Hexe|a bruxa
+=Le héros de ce roman est un enfant.|The hero of this novel is a child.|El héroe de esta novela es un niño.|Der Held dieses Romans ist ein Kind.|O herói deste romance é uma criança.
+=Le dragon garde le trésor du château.|The dragon guards the castle's treasure.|El dragón guarda el tesoro del castillo.|Der Drache bewacht den Schatz des Schlosses.|O dragão guarda o tesouro do castelo.
+#104|Fêtes et mystères|🎄
+Noël|🎄|Christmas|la Navidad ~ Navidad|Weihnachten|o Natal ~ Natal
+le Nouvel An|🎆|the New Year|el Año Nuevo ~ Año Nuevo|Neujahr ~ das Neujahr ~ Silvester|o Ano-Novo ~ o Ano Novo ~ o Réveillon
+Pâques|🐣|Easter|la Pascua ~ la Semana Santa|Ostern|a Páscoa ~ Páscoa
+le cadeau|🎁|the present ~ the gift|el regalo|das Geschenk|o presente ~ a prenda
+le feu d'artifice|🎆|the fireworks|los fuegos artificiales|das Feuerwerk|os fogos de artifício ~ o fogo de artifício
+le père Noël|🎅|Father Christmas ~ Santa Claus ~ Santa|Papá Noel|der Weihnachtsmann|o Papai Noel ~ o Pai Natal
+l'invitation|💌|the invitation|la invitación|die Einladung|o convite
+le jour férié||the public holiday ~ the bank holiday|el día festivo ~ el festivo ~ el feriado|der Feiertag|o feriado
+le carnaval|🎭|the carnival|el carnaval|der Karneval ~ der Fasching|o carnaval
+le déguisement|🥸|the costume ~ the fancy dress|el disfraz|das Kostüm ~ die Verkleidung|a fantasia ~ o disfarce
+le masque|😷|the mask|la máscara ~ la mascarilla|die Maske|a máscara
+le ballon (gonflable)|🎈|the balloon|el globo|der Luftballon ~ der Ballon|o balão ~ a bexiga
+féliciter|👏|to congratulate|felicitar|gratulieren ~ beglückwünschen|parabenizar ~ felicitar ~ dar os parabéns
+fêter|🥳|to celebrate|celebrar ~ festejar|feiern|comemorar ~ celebrar ~ festejar
+inviter|💌|to invite|invitar|einladen|convidar
+offrir|🎁|to give as a present ~ to offer|regalar|schenken|dar de presente ~ presentear ~ oferecer
+le fantôme|👻|the ghost|el fantasma|das Gespenst ~ der Geist|o fantasma
+le monstre|👾|the monster|el monstruo|das Monster|o monstro
+la fée|🧚|the fairy|el hada|die Fee|a fada
+la magie|✨|the magic|la magia|die Magie ~ die Zauberei|a magia
+=J'ai un cadeau pour toi.|I have a present for you.|Tengo un regalo para ti.|Ich habe ein Geschenk für dich.|Tenho um presente para você.
+=Nous fêtons Noël en famille.|We celebrate Christmas with the family.|Celebramos la Navidad en familia.|Wir feiern Weihnachten mit der Familie.|Comemoramos o Natal em família.
+@monde|Le monde et la société|🌍
+#105|Pays d'Europe|🇪🇺
+la France|🇫🇷|France|Francia|Frankreich|a França ~ França
+l'Angleterre|🏴󠁧󠁢󠁥󠁮󠁧󠁿|England|Inglaterra|England|a Inglaterra ~ Inglaterra
+le Royaume-Uni|🇬🇧|the United Kingdom ~ the UK|el Reino Unido ~ Reino Unido|das Vereinigte Königreich ~ Großbritannien|o Reino Unido ~ Reino Unido
+l'Espagne|🇪🇸|Spain|España|Spanien|a Espanha ~ Espanha
+l'Allemagne|🇩🇪|Germany|Alemania|Deutschland|a Alemanha ~ Alemanha
+l'Italie|🇮🇹|Italy|Italia|Italien|a Itália ~ Itália
+le Portugal|🇵🇹|Portugal|Portugal|Portugal|Portugal
+la Belgique|🇧🇪|Belgium|Bélgica|Belgien|a Bélgica ~ Bélgica
+la Suisse|🇨🇭|Switzerland|Suiza|die Schweiz|a Suíça ~ Suíça
+les Pays-Bas|🇳🇱|the Netherlands|los Países Bajos ~ Países Bajos|die Niederlande|os Países Baixos ~ a Holanda ~ Países Baixos
+la Grèce|🇬🇷|Greece|Grecia|Griechenland|a Grécia ~ Grécia
+la Pologne|🇵🇱|Poland|Polonia|Polen|a Polônia ~ a Polónia ~ Polônia
+la Russie|🇷🇺|Russia|Rusia|Russland|a Rússia ~ Rússia
+la Turquie|🇹🇷|Turkey|Turquía|die Türkei|a Turquia ~ Turquia
+la Suède|🇸🇪|Sweden|Suecia|Schweden|a Suécia ~ Suécia
+l'Irlande|🇮🇪|Ireland|Irlanda|Irland|a Irlanda ~ Irlanda
+l'Autriche|🇦🇹|Austria|Austria|Österreich|a Áustria ~ Áustria
+le Danemark|🇩🇰|Denmark|Dinamarca|Dänemark|a Dinamarca ~ Dinamarca
+la Norvège|🇳🇴|Norway|Noruega|Norwegen|a Noruega ~ Noruega
+l'Ukraine|🇺🇦|Ukraine|Ucrania|die Ukraine|a Ucrânia ~ Ucrânia
+=L'Espagne et le Portugal sont voisins.|Spain and Portugal are neighbours.|España y Portugal son vecinos.|Spanien und Portugal sind Nachbarn.|A Espanha e Portugal são vizinhos.
+=Je voudrais visiter la Suède.|I would like to visit Sweden.|Me gustaría visitar Suecia.|Ich möchte Schweden besuchen.|Eu gostaria de visitar a Suécia.
+#106|Pays du monde|🌎
+les États-Unis|🇺🇸|the United States ~ the USA|los Estados Unidos ~ Estados Unidos|die Vereinigten Staaten ~ die USA|os Estados Unidos ~ Estados Unidos
+le Canada|🇨🇦|Canada|Canadá|Kanada|o Canadá ~ Canadá
+le Mexique|🇲🇽|Mexico|México|Mexiko|o México ~ México
+le Brésil|🇧🇷|Brazil|Brasil|Brasilien|o Brasil ~ Brasil
+l'Argentine|🇦🇷|Argentina|Argentina|Argentinien|a Argentina ~ Argentina
+la Chine|🇨🇳|China|China|China|a China ~ China
+le Japon|🇯🇵|Japan|Japón|Japan|o Japão ~ Japão
+l'Inde|🇮🇳|India|la India ~ India|Indien|a Índia ~ Índia
+la Corée du Sud|🇰🇷|South Korea|Corea del Sur|Südkorea|a Coreia do Sul ~ Coreia do Sul
+l'Australie|🇦🇺|Australia|Australia|Australien|a Austrália ~ Austrália
+le Maroc|🇲🇦|Morocco|Marruecos|Marokko|o Marrocos ~ Marrocos
+l'Algérie|🇩🇿|Algeria|Argelia|Algerien|a Argélia ~ Argélia
+la Tunisie|🇹🇳|Tunisia|Túnez|Tunesien|a Tunísia ~ Tunísia
+le Mali|🇲🇱|Mali|Malí ~ Mali|Mali|o Mali ~ Mali
+le Sénégal|🇸🇳|Senegal|Senegal|der Senegal ~ Senegal|o Senegal ~ Senegal
+la Côte d'Ivoire|🇨🇮|Ivory Coast ~ the Ivory Coast ~ Côte d'Ivoire|Costa de Marfil|die Elfenbeinküste|a Costa do Marfim ~ Costa do Marfim
+l'Égypte|🇪🇬|Egypt|Egipto|Ägypten|o Egito ~ o Egipto ~ Egito
+l'Afrique du Sud|🇿🇦|South Africa|Sudáfrica|Südafrika|a África do Sul ~ África do Sul
+le Vietnam|🇻🇳|Vietnam|Vietnam|Vietnam|o Vietnã ~ o Vietname ~ Vietnã
+l'Indonésie|🇮🇩|Indonesia|Indonesia|Indonesien|a Indonésia ~ Indonésia
+=Le Canada est plus grand que le Mexique.|Canada is bigger than Mexico.|Canadá es más grande que México.|Kanada ist größer als Mexiko.|O Canadá é maior que o México.
+=Mes cousins habitent au Sénégal.|My cousins live in Senegal.|Mis primos viven en Senegal.|Meine Cousins leben im Senegal.|Meus primos moram no Senegal.
+#107|Continents et peuples|🗺️
+le monde|🌍|the world|el mundo|die Welt|o mundo
+le continent||the continent|el continente|der Kontinent ~ der Erdteil|o continente
+l'Europe|🌍|Europe|Europa|Europa|a Europa ~ Europa
+l'Afrique|🌍|Africa|África|Afrika|a África ~ África
+l'Asie|🌏|Asia|Asia|Asien|a Ásia ~ Ásia
+l'Amérique|🌎|America|América|Amerika|a América ~ América
+le pays|🗺️|the country|el país|das Land|o país
+la capitale||the capital|la capital|die Hauptstadt|a capital
+la région||the region|la región|die Region|a região
+le drapeau|🚩|the flag|la bandera|die Flagge ~ die Fahne|a bandeira
+la population||the population|la población|die Bevölkerung|a população
+le peuple||the people ~ the nation|el pueblo|das Volk|o povo
+l'habitant||the inhabitant ~ the resident|el habitante|der Einwohner ~ der Bewohner|o habitante ~ o morador
+la culture||the culture|la cultura|die Kultur|a cultura
+la tradition||the tradition|la tradición|die Tradition|a tradição
+la coutume||the custom|la costumbre|der Brauch ~ die Sitte|o costume
+la langue (parlée)|🗣️|the language|el idioma ~ la lengua|die Sprache|a língua ~ o idioma
+la langue maternelle||the mother tongue ~ the native language|la lengua materna|die Muttersprache|a língua materna
+le citoyen||the citizen|el ciudadano|der Bürger ~ der Staatsbürger|o cidadão
+l'immigré||the immigrant|el inmigrante|der Einwanderer ~ der Immigrant|o imigrante
+=Quelle est la capitale de ce pays ?|What is the capital of this country?|¿Cuál es la capital de este país?|Was ist die Hauptstadt dieses Landes?|Qual é a capital deste país?
+=Le français est ma langue maternelle.|French is my mother tongue.|El francés es mi lengua materna.|Französisch ist meine Muttersprache.|O francês é a minha língua materna.
+#108|Nationalités|🛂
+anglais|🏴󠁧󠁢󠁥󠁮󠁧󠁿|English|inglés|englisch|inglês
+espagnol|🇪🇸|Spanish|español|spanisch|espanhol
+allemand|🇩🇪|German|alemán|deutsch|alemão
+italien|🇮🇹|Italian|italiano|italienisch|italiano
+portugais|🇵🇹|Portuguese|portugués|portugiesisch|português
+américain|🇺🇸|American|estadounidense ~ americano ~ norteamericano|amerikanisch|americano ~ norte-americano
+brésilien|🇧🇷|Brazilian|brasileño|brasilianisch|brasileiro
+mexicain|🇲🇽|Mexican|mexicano|mexikanisch|mexicano
+chinois|🇨🇳|Chinese|chino|chinesisch|chinês
+japonais|🇯🇵|Japanese|japonés|japanisch|japonês
+russe|🇷🇺|Russian|ruso|russisch|russo
+africain|🌍|African|africano|afrikanisch|africano
+européen|🇪🇺|European|europeo|europäisch|europeu
+belge|🇧🇪|Belgian|belga|belgisch|belga
+suisse|🇨🇭|Swiss|suizo|schweizerisch|suíço
+canadien|🇨🇦|Canadian|canadiense|kanadisch|canadense ~ canadiano
+turc|🇹🇷|Turkish|turco|türkisch|turco
+grec|🇬🇷|Greek|griego|griechisch|grego
+indien|🇮🇳|Indian|indio|indisch|indiano
+arabe||Arabic ~ Arab|árabe|arabisch|árabe
+=J'adore la cuisine italienne.|I love Italian food.|Me encanta la cocina italiana.|Ich liebe die italienische Küche.|Adoro a cozinha italiana.
+=Son mari est turc et elle est grecque.|Her husband is Turkish and she is Greek.|Su marido es turco y ella es griega.|Ihr Mann ist Türke und sie ist Griechin.|O marido dela é turco e ela é grega.
+#109|La politique|🏛️
+le gouvernement|🏛️|the government|el gobierno|die Regierung|o governo
+le président||the president|el presidente|der Präsident|o presidente
+le ministre||the minister|el ministro|der Minister|o ministro
+le roi|🤴|the king|el rey|der König|o rei
+la reine|👸|the queen|la reina|die Königin|a rainha
+le parlement||the parliament|el parlamento|das Parlament|o parlamento ~ o congresso
+l'élection|🗳️|the election|las elecciones ~ la elección|die Wahl|a eleição
+le vote|🗳️|the vote|el voto ~ la votación|die Abstimmung ~ die Stimme|o voto
+le parti (politique)||the political party ~ the party|el partido político ~ el partido|die Partei|o partido político ~ o partido
+la démocratie||the democracy|la democracia|die Demokratie|a democracia
+la république||the republic|la república|die Republik|a república
+la liberté|🕊️|the freedom ~ the liberty|la libertad|die Freiheit|a liberdade
+l'égalité|🟰|the equality|la igualdad|die Gleichheit ~ die Gleichberechtigung|a igualdade
+la politique||the politics ~ the policy|la política|die Politik|a política
+le maire||the mayor|el alcalde|der Bürgermeister|o prefeito ~ o presidente da câmara
+le député||the member of parliament ~ the MP ~ the congressman|el diputado|der Abgeordnete|o deputado
+l'État||the state|el Estado|der Staat|o Estado
+voter|🗳️|to vote|votar|abstimmen ~ wählen|votar
+élire||to elect|elegir|wählen|eleger
+le pouvoir||the power|el poder|die Macht|o poder
+=Le peuple élit le président.|The people elect the president.|El pueblo elige al presidente.|Das Volk wählt den Präsidenten.|O povo elege o presidente.
+=La liberté est un droit.|Freedom is a right.|La libertad es un derecho.|Freiheit ist ein Recht.|A liberdade é um direito.
+#110|La société|🤝
+la société||the society|la sociedad|die Gesellschaft|a sociedade
+l'association||the association ~ the charity|la asociación|der Verein|a associação
+le bénévole|🙋|the volunteer|el voluntario|der Freiwillige ~ der Ehrenamtliche|o voluntário
+les droits de l'homme||the human rights|los derechos humanos|die Menschenrechte|os direitos humanos
+la manifestation|✊|the demonstration ~ the protest|la manifestación|die Demonstration|a manifestação ~ o protesto
+la réforme||the reform|la reforma|die Reform|a reforma
+le problème||the problem|el problema|das Problem|o problema
+la solution|💡|the solution|la solución|die Lösung|a solução
+la violence||the violence|la violencia|die Gewalt|a violência
+la guerre|⚔️|the war|la guerra|der Krieg|a guerra
+la paix|🕊️|the peace|la paz|der Frieden|a paz
+l'armée|🪖|the army|el ejército|die Armee|o exército
+l'arme|🔫|the weapon|el arma|die Waffe|a arma
+l'ennemi||the enemy|el enemigo|der Feind|o inimigo
+le réfugié||the refugee|el refugiado|der Flüchtling|o refugiado
+le racisme||the racism|el racismo|der Rassismus|o racismo
+le conflit||the conflict|el conflicto|der Konflikt|o conflito
+la crise||the crisis|la crisis|die Krise|a crise
+l'accord|🤝|the agreement|el acuerdo|die Vereinbarung ~ das Abkommen|o acordo
+le débat|🗣️|the debate|el debate|die Debatte|o debate
+=Nous cherchons une solution au problème.|We are looking for a solution to the problem.|Buscamos una solución al problema.|Wir suchen eine Lösung für das Problem.|Procuramos uma solução para o problema.
+=La paix est plus forte que la guerre.|Peace is stronger than war.|La paz es más fuerte que la guerra.|Frieden ist stärker als Krieg.|A paz é mais forte que a guerra.
+#111|Croyances|🕯️
+la religion||the religion|la religión|die Religion|a religião
+la foi||the faith|la fe|der Glaube|a fé
+Dieu||God|Dios|Gott|Deus
+la prière|🙏|the prayer|la oración ~ el rezo|das Gebet|a oração ~ a reza
+la mosquée|🕌|the mosque|la mezquita|die Moschee|a mesquita
+la synagogue|🕍|the synagogue|la sinagoga|die Synagoge|a sinagoga
+le temple|🛕|the temple|el templo|der Tempel|o templo
+la cathédrale|⛪|the cathedral|la catedral|der Dom ~ die Kathedrale|a catedral ~ a sé
+le prêtre||the priest|el sacerdote ~ el cura|der Priester ~ der Pfarrer|o padre ~ o sacerdote
+l'imam||the imam|el imán|der Imam|o imã ~ o imame
+la Bible|📖|the Bible|la Biblia|die Bibel|a Bíblia
+le Coran|📖|the Quran ~ the Koran|el Corán|der Koran|o Alcorão ~ o Corão
+l'ange|👼|the angel|el ángel|der Engel|o anjo
+le diable|😈|the devil|el diablo|der Teufel|o diabo
+le paradis|☁️|the paradise ~ the heaven|el paraíso ~ el cielo|das Paradies|o paraíso
+l'enfer|🔥|the hell|el infierno|die Hölle|o inferno
+l'âme||the soul|el alma|die Seele|a alma
+prier|🙏|to pray|rezar ~ orar|beten|rezar ~ orar
+jeûner||to fast|ayunar|fasten|jejuar
+croyant||religious ~ believing|creyente|gläubig|crente ~ religioso
+=La mosquée est près de la cathédrale.|The mosque is near the cathedral.|La mezquita está cerca de la catedral.|Die Moschee ist in der Nähe des Doms.|A mesquita fica perto da catedral.
+=Elle prie tous les soirs.|She prays every evening.|Reza todas las noches.|Sie betet jeden Abend.|Ela reza todas as noites.
+@sciences|Sciences et planète|🔬
+#112|L'espace|🚀
+l'espace|🌌|the space|el espacio|der Weltraum ~ das Weltall|o espaço
+l'univers|🌌|the universe|el universo|das Universum|o universo
+la planète|🪐|the planet|el planeta|der Planet|o planeta
+la Terre|🌍|the Earth|la Tierra|die Erde|a Terra
+la lune|🌙|the moon|la luna|der Mond|a lua
+l'étoile|⭐|the star|la estrella|der Stern|a estrela
+la galaxie|🌌|the galaxy|la galaxia|die Galaxie|a galáxia
+le satellite|🛰️|the satellite|el satélite|der Satellit|o satélite
+la fusée|🚀|the rocket|el cohete|die Rakete|o foguete ~ o foguetão
+l'astronaute|🧑‍🚀|the astronaut|el astronauta|der Astronaut|o astronauta
+le télescope|🔭|the telescope|el telescopio|das Teleskop|o telescópio
+l'horizon|🌅|the horizon|el horizonte|der Horizont|o horizonte
+l'atmosphère||the atmosphere|la atmósfera|die Atmosphäre|a atmosfera
+l'éclipse|🌘|the eclipse|el eclipse|die Finsternis ~ die Sonnenfinsternis|o eclipse
+la comète|☄️|the comet|el cometa|der Komet|o cometa
+la lumière|💡|the light|la luz|das Licht|a luz
+l'obscurité|🌑|the darkness ~ the dark|la oscuridad|die Dunkelheit|a escuridão
+la gravité||the gravity|la gravedad|die Schwerkraft|a gravidade
+le trou noir|🕳️|the black hole|el agujero negro|das schwarze Loch|o buraco negro
+la station spatiale|🛰️|the space station|la estación espacial|die Raumstation|a estação espacial
+=La lune tourne autour de la Terre.|The moon goes around the Earth.|La luna gira alrededor de la Tierra.|Der Mond dreht sich um die Erde.|A lua gira em torno da Terra.
+=L'astronaute voit la lumière des villes.|The astronaut sees the light of the cities.|El astronauta ve la luz de las ciudades.|Der Astronaut sieht das Licht der Städte.|O astronauta vê a luz das cidades.
+#113|Science et technique|🔬
+la science|🔬|the science|la ciencia|die Wissenschaft|a ciência
+la technologie||the technology|la tecnología|die Technologie ~ die Technik|a tecnologia
+l'invention|💡|the invention|el invento ~ la invención|die Erfindung|a invenção
+la découverte||the discovery|el descubrimiento|die Entdeckung|a descoberta
+l'inventeur|🧑‍🔬|the inventor|el inventor|der Erfinder|o inventor
+le microscope|🔬|the microscope|el microscopio|das Mikroskop|o microscópio
+l'atome|⚛️|the atom|el átomo|das Atom|o átomo
+la cellule|🧫|the cell|la célula|die Zelle|a célula
+l'oxygène||the oxygen|el oxígeno|der Sauerstoff|o oxigênio ~ o oxigénio
+la machine|⚙️|the machine|la máquina|die Maschine|a máquina
+le robot|🤖|the robot|el robot|der Roboter|o robô
+l'intelligence artificielle|🤖|the artificial intelligence ~ the AI|la inteligencia artificial|die künstliche Intelligenz|a inteligência artificial
+le système||the system|el sistema|das System|o sistema
+la méthode||the method|el método|die Methode|o método
+les données|📊|the data|los datos|die Daten|os dados
+la statistique|📊|the statistic ~ the statistics|la estadística|die Statistik|a estatística
+la formule||the formula|la fórmula|die Formel|a fórmula
+découvrir|🔎|to discover|descubrir|entdecken|descobrir
+inventer|💡|to invent|inventar|erfinden|inventar
+l'expérience (scientifique)|🧪|the experiment|el experimento|das Experiment ~ der Versuch|o experimento ~ a experiência
+=Le robot fonctionne avec une intelligence artificielle.|The robot works with artificial intelligence.|El robot funciona con inteligencia artificial.|Der Roboter arbeitet mit künstlicher Intelligenz.|O robô funciona com inteligência artificial.
+=Cette découverte a changé le monde.|This discovery changed the world.|Este descubrimiento cambió el mundo.|Diese Entdeckung hat die Welt verändert.|Esta descoberta mudou o mundo.
+#114|Les matières|🪵
+le bois|🪵|the wood|la madera|das Holz|a madeira
+le métal||the metal|el metal|das Metall|o metal
+le fer||the iron|el hierro|das Eisen|o ferro
+l'acier||the steel|el acero|der Stahl|o aço
+l'or|🥇|the gold|el oro|das Gold|o ouro
+l'argent (métal)|🥈|the silver|la plata|das Silber|a prata
+le cuivre||the copper|el cobre|das Kupfer|o cobre
+l'aluminium||the aluminium ~ the aluminum|el aluminio|das Aluminium|o alumínio
+le verre (matière)|🪟|the glass|el vidrio ~ el cristal|das Glas|o vidro
+le plastique|♻️|the plastic|el plástico|das Plastik ~ der Kunststoff|o plástico
+le béton||the concrete|el hormigón ~ el concreto|der Beton|o concreto ~ o betão
+la brique|🧱|the brick|el ladrillo|der Ziegel ~ der Ziegelstein ~ der Backstein|o tijolo
+le caoutchouc||the rubber|el caucho ~ la goma|das Gummi|a borracha
+le carton|📦|the cardboard|el cartón|die Pappe ~ der Karton|o papelão ~ o cartão
+le pétrole|🛢️|the oil ~ the petroleum|el petróleo|das Erdöl|o petróleo
+le charbon||the coal|el carbón|die Kohle|o carvão
+le diamant|💎|the diamond|el diamante|der Diamant|o diamante
+le marbre||the marble|el mármol|der Marmor|o mármore
+la cire||the wax|la cera|das Wachs|a cera
+la fumée|💨|the smoke|el humo|der Rauch|a fumaça ~ o fumo
+=La table est en bois et en verre.|The table is made of wood and glass.|La mesa es de madera y de vidrio.|Der Tisch ist aus Holz und Glas.|A mesa é de madeira e de vidro.
+=Ce sac n'est pas en plastique.|This bag is not made of plastic.|Esta bolsa no es de plástico.|Diese Tasche ist nicht aus Plastik.|Esta sacola não é de plástico.
+#115|L'écologie|♻️
+la pollution|🏭|the pollution|la contaminación|die Verschmutzung ~ die Umweltverschmutzung|a poluição
+l'effet de serre||the greenhouse effect|el efecto invernadero|der Treibhauseffekt|o efeito estufa ~ o efeito de estufa
+le panneau solaire|☀️|the solar panel|el panel solar ~ la placa solar|das Solarmodul ~ die Solaranlage|o painel solar
+l'éolienne|🌬️|the wind turbine|el aerogenerador ~ el molino de viento|das Windrad ~ die Windkraftanlage|a turbina eólica ~ a eólica
+l'énergie renouvelable||the renewable energy|la energía renovable|die erneuerbare Energie|a energia renovável
+le tri des déchets|♻️|the waste sorting ~ the recycling|la separación de residuos ~ el reciclaje|die Mülltrennung|a separação do lixo ~ a coleta seletiva ~ a triagem do lixo
+la déforestation|🪓|the deforestation|la deforestación|die Abholzung ~ die Entwaldung|o desmatamento ~ a desflorestação
+l'espèce||the species|la especie|die Spezies ~ die Art|a espécie
+la ressource||the resource|el recurso|die Ressource|o recurso
+le développement durable|🌱|the sustainable development|el desarrollo sostenible|die nachhaltige Entwicklung|o desenvolvimento sustentável
+durable||sustainable ~ lasting|sostenible ~ duradero|nachhaltig ~ dauerhaft|sustentável ~ duradouro
+toxique|☠️|toxic ~ poisonous|tóxico|giftig|tóxico
+le poison|☠️|the poison|el veneno|das Gift|o veneno
+polluer||to pollute|contaminar|verschmutzen|poluir
+gaspiller||to waste|desperdiciar ~ derrochar|verschwenden|desperdiçar
+réutiliser|🔁|to reuse|reutilizar|wiederverwenden|reutilizar
+jeter|🚮|to throw away ~ to throw|tirar ~ botar|wegwerfen ~ werfen|jogar fora ~ jogar ~ deitar fora
+le réchauffement|🌡️|the warming ~ the global warming|el calentamiento ~ el calentamiento global|die Erwärmung ~ die Erderwärmung|o aquecimento ~ o aquecimento global
+le compost|🪱|the compost|el compost|der Kompost|o composto ~ a compostagem
+l'écologiste|💚|the environmentalist|el ecologista|der Umweltschützer|o ambientalista ~ o ecologista
+=Il ne faut pas gaspiller l'eau.|We must not waste water.|No hay que desperdiciar el agua.|Man soll kein Wasser verschwenden.|Não devemos desperdiçar água.
+=Cette maison a des panneaux solaires.|This house has solar panels.|Esta casa tiene paneles solares.|Dieses Haus hat Solarmodule.|Esta casa tem painéis solares.

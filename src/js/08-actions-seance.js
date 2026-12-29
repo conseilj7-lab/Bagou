@@ -6,7 +6,7 @@ A.suivant = () => Seance.suivant();
 A.vuMot = () => { Seance.chrono(); Seance.e.note = true; Seance.suivant(); };
 A.quitterSeance = async () => {
   const a = Seance.a; if (!a) { $('#seance').hidden = true; return; }
-  if (a.type === 'lecon' && a.i > 0 && !a.fini) { if (!await confirmer('Quitter la leçon ?', 'Ta place est gardée : tu pourras reprendre au même endroit.', 'Quitter')) return; }
+  if ((a.type === 'lecon' || a.type === 'serie') && a.i > 0 && !a.fini) { if (!await confirmer(a.type === 'lecon' ? 'Quitter la leçon ?' : 'Quitter la série ?', 'Ta place est gardée : tu pourras reprendre au même endroit.', 'Quitter')) return; }
   else if (a.i > 0 && !a.fini && !await confirmer('Quitter la séance ?', a.type === 'revision' ? 'Les mots déjà révisés sont enregistrés.' : 'Cette séance ne sera pas gardée.', 'Quitter')) return;
   sortirSeance();
 };
@@ -26,7 +26,7 @@ function segment(cle, opts, val) { return '<div class="segment" role="radiogroup
 
 /* Phrases douteuses : notées sur le téléphone, à partager quand on veut les faire corriger */
 A.signaler = el => { const m = motDe(el.dataset.k); if (!m) return; E.signale = (E.signale || []).filter(x => x.k !== m.k || x.c !== E.langue).concat([{ c: E.langue, k: m.k, t: m.t, fr: m.fr, d: Date.now() }]).slice(-200); sauver(); fermerFeuille(); toast('C\'est noté. La liste est dans Moi, Aide.'); };
-A.partagerSignale = async () => { const t = 'Phrases à vérifier dans Bagou :\n' + (E.signale || []).map(x => '- ' + LANGUES[x.c].nom + ', leçon ' + x.k.split('.')[0] + ' : « ' + x.t + ' » pour « ' + x.fr + ' »').join('\n'); try { if (navigator.share) { await navigator.share({ text: t }); return; } } catch (e) { if (e.name === 'AbortError') return; } try { await navigator.clipboard.writeText(t); toast('Liste copiée.'); } catch (e) { toast('Copie impossible sur cet appareil.', 'ko'); } };
+A.partagerSignale = async () => { const t = 'Phrases à vérifier dans Bagou :\n' + (E.signale || []).map(x => '- ' + LANGUES[x.c].nom + ', ' + bas1(nomUnite(+x.k.split('.')[0])) + ' : « ' + x.t + ' » pour « ' + x.fr + ' »').join('\n'); try { if (navigator.share) { await navigator.share({ text: t }); return; } } catch (e) { if (e.name === 'AbortError') return; } try { await navigator.clipboard.writeText(t); toast('Liste copiée.'); } catch (e) { toast('Copie impossible sur cet appareil.', 'ko'); } };
 A.viderSignale = () => { E.signale = []; sauver(); peindre(); };
 /* Choix multiples */
 function marquer(sel, bon, choisi) { $$(sel).forEach(b => { b.disabled = true; if (bon(b)) b.classList.add('juste'); else if (b === choisi) b.classList.add('faux'); else b.classList.add('pale'); }); }
@@ -97,5 +97,16 @@ A.trouDialogue = el => { const x = Seance.exo(), e = Seance.e, tr = x.trous.find
 A.lecon = el => { const n = +el.dataset.n; if (el.dataset.direct || !$('#seance').hidden) return lancerLecon(n); ficheLecon(n); };
 function lancerLecon(n) { fermerFeuille(); const l = SQ.lecons[n]; Seance.lancer({ type: 'lecon', lecon: n, titre: l.titre, exos: planLecon(n) }); }
 A.jouerLecon = el => lancerLecon(+el.dataset.n);
+/* Séries de mots */
+const nomUnite = n => n > 1000 ? themeMots(SM.series[n].theme).titre + ', ' + bas1(SM.series[n].titre) : 'Leçon ' + n + ', ' + bas1(SQ.lecons[n].titre);
+function lancerSerie(n, moitie) {
+  fermerFeuille(); const s = etatSerie(n), q = s.parts[moitie !== undefined ? moitie : Math.max(0, s.suite)], p = Seance.a, h = location.hash, th = SM.series[n].theme;
+  /* On enchaîne dans le thème ouvert par l'utilisateur, ou dans l'ordre conseillé s'il vient de l'accueil */
+  const enchaine = h === '#/seance' && p && p.type === 'serie', voie = enchaine ? p.voie : (/^#\/vocab\/./.test(h) ? 'theme' : 'conseil');
+  T().encserie = null; Seance.lancer({ type: 'serie', serie: n, voie, cles: q.map(x => x.k), titre: SM.series[n].titre, exos: planSerie(q), retour: voie === 'theme' ? '#/vocab/' + th : (enchaine ? p.retour : (h === '#/vocab' ? h : '#/apprendre')) });
+}
+A.jouerSerie = el => lancerSerie(+el.dataset.n, el.dataset.p === undefined ? undefined : +el.dataset.p);
+A.serie = el => ficheSerie(+el.dataset.n);
+A.reprendreSerie = () => { const r = T().encserie; if (!r) return; fermerFeuille(); T().encserie = null; r.secNote = r.sec; Seance.lancer(r); };
 A.reprendre = () => { const r = T().encours; if (!r) return; fermerFeuille(); T().encours = null; r.secNote = r.sec; Seance.lancer(r); };
 A.reviser = el => { const mode = el.dataset.m || 'melange', d = motsDus(); let k = d.slice(0, E.reglages.tailleRev), avance = false; if (!k.length) { avance = true; const t = T(); k = motsActifs().sort((a, b) => t.mots[a].n - t.mots[b].n || t.mots[a].du - t.mots[b].du).slice(0, E.reglages.tailleRev); } if (!k.length) return toast('Termine une première leçon : ses mots arriveront ici.'); if (mode === 'oral' && Micro.mode() === 'non') return toast('Le mode oral a besoin du micro. Active-le dans les réglages.'); fermerFeuille(); if (avance) toast('Rien à revoir aujourd\'hui : on s\'entraîne un peu en avance.'); Seance.lancer({ type: 'revision', mode, titre: 'Révision', exos: planRevision(melange(k), mode), retour: '#/reviser' }); };

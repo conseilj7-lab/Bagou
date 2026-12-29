@@ -1,5 +1,5 @@
 /* Bagou hors ligne. Fichier produit par outils/construire.py */
-const CACHE = 'bagou-21d7e6744a22';
+const CACHE = 'bagou-30d6b0f7c5f5';
 const FICHIERS = ['./', 'index.html', 'manifest.webmanifest', 'icons/icone-180.png', 'icons/icone-192.png', 'icons/icone-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS.map(f => new Request(f, { cache: 'reload' })))).then(() => { if (!self.registration.active) return self.skipWaiting(); }));

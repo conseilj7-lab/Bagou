@@ -1,0 +1,465 @@
+@corps|Le corps|🧍
+#1|Le visage|👃
+le visage||the face|la cara ~ el rostro|das Gesicht|o rosto ~ a cara
+les cheveux||the hair|el pelo ~ el cabello|das Haar ~ die Haare|o cabelo ~ os cabelos
+le front||the forehead|la frente|die Stirn|a testa
+le sourcil||the eyebrow|la ceja|die Augenbraue|a sobrancelha
+le cil||the eyelash|la pestaña|die Wimper|o cílio ~ a pestana
+le nez|👃|the nose|la nariz|die Nase|o nariz
+la joue||the cheek|la mejilla|die Wange ~ die Backe|a bochecha
+la bouche|👄|the mouth|la boca|der Mund|a boca
+la lèvre||the lip|el labio|die Lippe|o lábio
+la dent|🦷|the tooth|el diente|der Zahn|o dente
+la langue (dans la bouche)|👅|the tongue|la lengua|die Zunge|a língua
+le menton||the chin|la barbilla ~ el mentón|das Kinn|o queixo
+la mâchoire||the jaw|la mandíbula|der Kiefer|a mandíbula ~ o maxilar
+le cou||the neck|el cuello|der Hals|o pescoço
+la gorge||the throat|la garganta|die Kehle ~ der Rachen|a garganta
+la barbe|🧔|the beard|la barba|der Bart|a barba
+la moustache||the moustache ~ the mustache|el bigote|der Schnurrbart|o bigode
+la peau||the skin|la piel|die Haut|a pele
+la ride||the wrinkle|la arruga|die Falte|a ruga
+le sourire|😊|the smile|la sonrisa|das Lächeln|o sorriso
+=Elle a un joli nez et les cheveux longs.|She has a pretty nose and long hair.|Tiene una nariz bonita y el pelo largo.|Sie hat eine hübsche Nase und lange Haare.|Ela tem um nariz bonito e o cabelo comprido.
+=Il a une barbe et un grand sourire.|He has a beard and a big smile.|Tiene barba y una gran sonrisa.|Er hat einen Bart und ein breites Lächeln.|Ele tem barba e um grande sorriso.
+#2|Des épaules aux pieds|💪
+le corps|🧍|the body|el cuerpo|der Körper|o corpo
+l'épaule||the shoulder|el hombro|die Schulter|o ombro
+le coude||the elbow|el codo|der Ellbogen ~ der Ellenbogen|o cotovelo
+le poignet||the wrist|la muñeca|das Handgelenk|o pulso ~ o punho
+le doigt|☝️|the finger|el dedo|der Finger|o dedo
+le pouce|👍|the thumb|el pulgar|der Daumen|o polegar
+l'ongle|💅|the nail ~ the fingernail|la uña|der Nagel ~ der Fingernagel|a unha
+le poing|✊|the fist|el puño|die Faust|o punho cerrado ~ o punho
+la poitrine||the chest|el pecho|die Brust|o peito
+le dos||the back|la espalda|der Rücken|as costas
+le ventre||the belly ~ the stomach ~ the tummy|la barriga ~ el vientre|der Bauch|a barriga
+la taille (du corps)||the waist|la cintura|die Taille|a cintura
+la hanche||the hip|la cadera|die Hüfte|o quadril ~ a anca
+la fesse||the buttock|la nalga|die Pobacke ~ die Gesäßbacke|a nádega
+la cuisse||the thigh|el muslo|der Oberschenkel|a coxa
+le genou||the knee|la rodilla|das Knie|o joelho
+le mollet||the calf|la pantorrilla|die Wade|a panturrilha ~ a barriga da perna
+la cheville||the ankle|el tobillo|der Knöchel ~ das Fußgelenk|o tornozelo
+l'orteil||the toe|el dedo del pie|die Zehe ~ der Zeh|o dedo do pé
+le talon||the heel|el talón|die Ferse|o calcanhar
+=J'ai mal au dos et à l'épaule.|My back and shoulder hurt.|Me duelen la espalda y el hombro.|Mir tun der Rücken und die Schulter weh.|Estou com dor nas costas e no ombro.
+=Je suis tombé sur le genou.|I fell on my knee.|Me caí sobre la rodilla.|Ich bin aufs Knie gefallen.|Eu caí em cima do joelho.
+#3|À l'intérieur du corps|🫀
+le cœur|❤️|the heart|el corazón|das Herz|o coração
+le sang|🩸|the blood|la sangre|das Blut|o sangue
+le cerveau|🧠|the brain|el cerebro|das Gehirn|o cérebro
+le poumon|🫁|the lung|el pulmón|die Lunge|o pulmão
+l'estomac||the stomach|el estómago|der Magen|o estômago
+le foie||the liver|el hígado|die Leber|o fígado
+le rein||the kidney|el riñón|die Niere|o rim
+l'intestin||the intestine ~ the bowel ~ the gut|el intestino|der Darm|o intestino
+l'os|🦴|the bone|el hueso|der Knochen|o osso
+le squelette|💀|the skeleton|el esqueleto|das Skelett|o esqueleto
+le muscle|💪|the muscle|el músculo|der Muskel|o músculo
+le nerf||the nerve|el nervio|der Nerv|o nervo
+la veine||the vein|la vena|die Vene ~ die Ader|a veia
+la côte (os)||the rib|la costilla|die Rippe|a costela
+la colonne vertébrale||the spine|la columna vertebral|die Wirbelsäule|a coluna vertebral
+le crâne||the skull|el cráneo|der Schädel|o crânio
+l'articulation||the joint|la articulación|das Gelenk|a articulação
+le pouls||the pulse|el pulso|der Puls|a pulsação
+la respiration||the breathing|la respiración|die Atmung|a respiração
+le souffle||the breath|el aliento|der Atem|o fôlego
+=Le cœur envoie le sang dans tout le corps.|The heart sends blood through the whole body.|El corazón envía la sangre a todo el cuerpo.|Das Herz pumpt das Blut durch den ganzen Körper.|O coração envia o sangue para o corpo todo.
+=Le muscle est relié à l'os.|The muscle is attached to the bone.|El músculo está unido al hueso.|Der Muskel ist mit dem Knochen verbunden.|O músculo está ligado ao osso.
+#4|Sensations|😴
+la faim||the hunger|el hambre|der Hunger|a fome
+la soif||the thirst|la sed|der Durst|a sede
+le sommeil|😴|the sleep|el sueño|der Schlaf|o sono
+la fatigue||the tiredness ~ the fatigue|el cansancio|die Müdigkeit|o cansaço
+la sueur|💦|the sweat|el sudor|der Schweiß|o suor
+la larme|😢|the tear|la lágrima|die Träne|a lágrima
+la voix||the voice|la voz|die Stimme|a voz
+la vue (le sens)||the sight ~ the eyesight|la vista|das Sehvermögen ~ das Sehen|a visão
+l'ouïe||the hearing|el oído|das Gehör|a audição
+l'odorat||the sense of smell|el olfato|der Geruchssinn|o olfato
+le goût||the taste|el gusto ~ el sabor|der Geschmack|o gosto ~ o paladar
+le toucher||the touch|el tacto|der Tastsinn|o tato
+respirer||to breathe|respirar|atmen|respirar
+transpirer||to sweat|sudar|schwitzen|suar ~ transpirar
+bâiller|🥱|to yawn|bostezar|gähnen|bocejar
+éternuer|🤧|to sneeze|estornudar|niesen|espirrar
+tousser||to cough|toser|husten|tossir
+ronfler||to snore|roncar|schnarchen|roncar
+avaler||to swallow|tragar|schlucken|engolir
+mâcher||to chew|masticar|kauen|mastigar
+=J'ai faim et j'ai soif.|I am hungry and thirsty.|Tengo hambre y sed.|Ich habe Hunger und Durst.|Estou com fome e com sede.
+=Mon père ronfle toute la nuit.|My father snores all night.|Mi padre ronca toda la noche.|Mein Vater schnarcht die ganze Nacht.|Meu pai ronca a noite toda.
+@sante|La santé|🩺
+#5|Maladies et symptômes|🤒
+la maladie||the illness ~ the disease|la enfermedad|die Krankheit|a doença
+la douleur||the pain|el dolor|der Schmerz|a dor
+la fièvre|🤒|the fever ~ the temperature|la fiebre|das Fieber|a febre
+le rhume|🤧|the cold|el resfriado ~ el catarro|die Erkältung ~ der Schnupfen|o resfriado ~ a constipação
+la toux||the cough|la tos|der Husten|a tosse
+la grippe||the flu|la gripe|die Grippe|a gripe
+le mal de tête|🤕|the headache|el dolor de cabeza|die Kopfschmerzen|a dor de cabeça
+le mal de gorge||the sore throat|el dolor de garganta|die Halsschmerzen|a dor de garganta
+la migraine||the migraine|la migraña|die Migräne|a enxaqueca
+la nausée|🤢|the nausea|la náusea ~ las náuseas|die Übelkeit|a náusea ~ o enjoo
+le vertige||the dizziness|el mareo|der Schwindel|a tontura
+l'allergie||the allergy|la alergia|die Allergie|a alergia
+l'infection||the infection|la infección|die Infektion ~ die Entzündung|a infecção
+la blessure||the injury ~ the wound|la herida|die Verletzung ~ die Wunde|o ferimento ~ a ferida
+la brûlure||the burn|la quemadura|die Verbrennung|a queimadura
+la coupure||the cut|el corte|der Schnitt ~ die Schnittwunde|o corte
+la fracture||the fracture|la fractura|der Knochenbruch ~ der Bruch|a fratura
+la cicatrice||the scar|la cicatriz|die Narbe|a cicatriz
+le virus|🦠|the virus|el virus|das Virus ~ der Virus|o vírus
+la bactérie||the bacterium ~ the bacteria|la bacteria|die Bakterie ~ das Bakterium|a bactéria
+=J'ai de la fièvre et mal à la gorge.|I have a fever and a sore throat.|Tengo fiebre y dolor de garganta.|Ich habe Fieber und Halsschmerzen.|Estou com febre e dor de garganta.
+=J'ai une allergie aux cacahuètes.|I have a peanut allergy.|Tengo alergia a los cacahuetes.|Ich habe eine Erdnussallergie.|Tenho alergia a amendoim.
+#6|Chez le médecin|👩‍⚕️
+le patient||the patient|el paciente|der Patient|o paciente
+l'infirmière|👩‍⚕️|the nurse|la enfermera|die Krankenschwester ~ die Pflegerin|a enfermeira
+le dentiste||the dentist|el dentista|der Zahnarzt|o dentista
+le chirurgien||the surgeon|el cirujano|der Chirurg|o cirurgião
+le pharmacien||the pharmacist|el farmacéutico|der Apotheker|o farmacêutico
+la consultation||the consultation|la consulta|die Sprechstunde ~ die Untersuchung|a consulta
+la salle d'attente||the waiting room|la sala de espera|das Wartezimmer|a sala de espera
+le diagnostic||the diagnosis|el diagnóstico|die Diagnose|o diagnóstico
+l'analyse de sang||the blood test|el análisis de sangre|die Blutuntersuchung ~ der Bluttest|o exame de sangue ~ a análise de sangue
+la radiographie|🩻|the X-ray|la radiografía|das Röntgenbild|a radiografia ~ o raio X
+la tension artérielle||the blood pressure|la tensión arterial ~ la presión arterial|der Blutdruck|a pressão arterial
+le traitement||the treatment|el tratamiento|die Behandlung|o tratamento
+l'opération||the operation ~ the surgery|la operación|die Operation|a cirurgia ~ a operação
+la piqûre|💉|the injection ~ the shot ~ the jab|la inyección|die Spritze|a injeção
+le vaccin||the vaccine|la vacuna|der Impfstoff ~ die Impfung|a vacina
+l'ambulance|🚑|the ambulance|la ambulancia|der Krankenwagen|a ambulância
+les urgences||the emergency room ~ the A&E|las urgencias|die Notaufnahme|o pronto-socorro ~ as urgências
+l'assurance maladie||the health insurance|el seguro médico ~ el seguro de salud|die Krankenversicherung ~ die Krankenkasse|o seguro de saúde ~ o plano de saúde
+la guérison||the recovery|la recuperación|die Genesung|a recuperação ~ a cura
+le malade||the sick person|el enfermo|der Kranke|o doente
+=Le patient est dans la salle d'attente.|The patient is in the waiting room.|El paciente está en la sala de espera.|Der Patient sitzt im Wartezimmer.|O paciente está na sala de espera.
+=L'ambulance arrive aux urgences.|The ambulance is arriving at the emergency room.|La ambulancia llega a urgencias.|Der Krankenwagen fährt zur Notaufnahme.|A ambulância chega ao pronto-socorro.
+#7|La trousse de soins|💊
+le comprimé|💊|the tablet ~ the pill|la pastilla ~ el comprimido|die Tablette|o comprimido
+le sirop||the syrup|el jarabe|der Hustensaft ~ der Sirup|o xarope
+la pommade||the ointment|la pomada|die Salbe|a pomada
+les gouttes||the drops|las gotas|die Tropfen|as gotas
+le pansement|🩹|the plaster ~ the band-aid|la tirita ~ la curita|das Pflaster|o curativo ~ o penso
+le bandage||the bandage|el vendaje ~ la venda|der Verband|a atadura ~ a ligadura
+le thermomètre|🌡️|the thermometer|el termómetro|das Thermometer|o termômetro ~ o termómetro
+le désinfectant||the disinfectant|el desinfectante|das Desinfektionsmittel|o desinfetante
+l'antibiotique||the antibiotic|el antibiótico|das Antibiotikum|o antibiótico
+l'antidouleur||the painkiller|el analgésico|das Schmerzmittel|o analgésico
+la vitamine||the vitamin|la vitamina|das Vitamin|a vitamina
+la dose||the dose|la dosis|die Dosis|a dose
+l'effet secondaire||the side effect|el efecto secundario|die Nebenwirkung|o efeito colateral ~ o efeito secundário
+la notice (d'un médicament)||the leaflet|el prospecto|der Beipackzettel|a bula
+le plâtre||the plaster cast ~ the cast|la escayola ~ el yeso|der Gips|o gesso
+la béquille|🩼|the crutch|la muleta|die Krücke|a muleta
+le fauteuil roulant|🦽|the wheelchair|la silla de ruedas|der Rollstuhl|a cadeira de rodas
+guérir||to recover ~ to heal|curarse ~ sanar|gesund werden ~ heilen|curar-se ~ sarar
+soigner||to treat ~ to look after|curar ~ cuidar|behandeln ~ pflegen|tratar ~ cuidar
+les premiers secours||the first aid|los primeros auxilios|die Erste Hilfe ~ Erste Hilfe|os primeiros socorros
+=Prenez un comprimé avec un verre d'eau.|Take one tablet with a glass of water.|Tome una pastilla con un vaso de agua.|Nehmen Sie eine Tablette mit einem Glas Wasser.|Tome um comprimido com um copo de água.
+=Lis la notice avant de prendre ce médicament.|Read the leaflet before taking this medicine.|Lee el prospecto antes de tomar este medicamento.|Lies den Beipackzettel vor der Einnahme.|Leia a bula antes de tomar este remédio.
+#8|L'hygiène|🧼
+le savon|🧼|the soap|el jabón|die Seife|o sabonete ~ o sabão
+le shampooing|🧴|the shampoo|el champú|das Shampoo|o xampu ~ o champô
+le dentifrice||the toothpaste|la pasta de dientes ~ el dentífrico|die Zahnpasta|a pasta de dente ~ a pasta de dentes
+la brosse à dents|🪥|the toothbrush|el cepillo de dientes|die Zahnbürste|a escova de dentes
+le peigne||the comb|el peine|der Kamm|o pente
+la brosse à cheveux||the hairbrush|el cepillo del pelo ~ el cepillo de pelo|die Haarbürste|a escova de cabelo
+la serviette (de toilette)||the towel|la toalla|das Handtuch|a toalha
+le rasoir|🪒|the razor|la maquinilla de afeitar ~ la navaja ~ la afeitadora|der Rasierer|a lâmina de barbear ~ o barbeador
+le déodorant||the deodorant|el desodorante|das Deo ~ das Deodorant|o desodorante ~ o desodorizante
+le parfum||the perfume|el perfume|das Parfüm|o perfume
+la crème solaire|🧴|the sun cream ~ the sunscreen|la crema solar ~ el protector solar|die Sonnencreme|o protetor solar
+le papier toilette|🧻|the toilet paper|el papel higiénico|das Toilettenpapier ~ das Klopapier|o papel higiênico ~ o papel higiénico
+le mouchoir|🤧|the tissue ~ the handkerchief|el pañuelo|das Taschentuch|o lenço
+le sèche-cheveux||the hairdryer|el secador ~ el secador de pelo|der Föhn ~ der Haartrockner|o secador de cabelo ~ o secador
+le coton-tige||the cotton bud ~ the cotton swab|el bastoncillo|das Wattestäbchen|o cotonete
+se laver||to wash ~ to wash oneself|lavarse|sich waschen|lavar-se ~ se lavar
+se doucher|🚿|to shower ~ to have a shower ~ to take a shower|ducharse|duschen ~ sich duschen|tomar banho ~ tomar uma ducha
+se raser||to shave|afeitarse|sich rasieren|barbear-se ~ fazer a barba
+se brosser les dents|🪥|to brush one's teeth|cepillarse los dientes ~ lavarse los dientes|sich die Zähne putzen ~ Zähne putzen|escovar os dentes
+l'hygiène||the hygiene|la higiene|die Hygiene|a higiene
+=Où sont le savon et la serviette ?|Where are the soap and the towel?|¿Dónde están el jabón y la toalla?|Wo sind die Seife und das Handtuch?|Onde estão o sabonete e a toalha?
+=Je me brosse les dents deux fois par jour.|I brush my teeth twice a day.|Me cepillo los dientes dos veces al día.|Ich putze mir zweimal am Tag die Zähne.|Eu escovo os dentes duas vezes por dia.
+#9|Problèmes de santé|🏥
+le cancer||the cancer|el cáncer|der Krebs|o câncer ~ o cancro
+le diabète||the diabetes|la diabetes|der Diabetes|o diabetes ~ a diabetes
+l'asthme||the asthma|el asma|das Asthma|a asma
+l'insomnie||the insomnia|el insomnio|die Schlaflosigkeit|a insônia ~ a insónia
+la dépression||the depression|la depresión|die Depression|a depressão
+la crise cardiaque||the heart attack|el infarto ~ el ataque al corazón|der Herzinfarkt|o ataque cardíaco ~ o infarto
+l'épidémie||the epidemic|la epidemia|die Epidemie|a epidemia
+le handicap||the disability|la discapacidad|die Behinderung|a deficiência
+la grossesse|🤰|the pregnancy|el embarazo|die Schwangerschaft|a gravidez
+l'accouchement||the childbirth ~ the birth|el parto|die Entbindung|o parto
+le régime||the diet|la dieta ~ el régimen|die Diät|a dieta ~ o regime
+le poids||the weight|el peso|das Gewicht|o peso
+le stress||the stress|el estrés|der Stress|o estresse ~ o stress
+la santé||the health|la salud|die Gesundheit|a saúde
+saigner||to bleed|sangrar|bluten|sangrar
+vomir|🤮|to vomit ~ to throw up ~ to be sick|vomitar|sich übergeben ~ erbrechen|vomitar
+s'évanouir|😵|to faint ~ to pass out|desmayarse|ohnmächtig werden ~ in Ohnmacht fallen|desmaiar
+se sentir||to feel|sentirse|sich fühlen|sentir-se ~ se sentir
+prendre du poids||to put on weight ~ to gain weight|engordar ~ subir de peso|zunehmen|engordar ~ ganhar peso
+perdre du poids||to lose weight|adelgazar ~ bajar de peso|abnehmen|emagrecer ~ perder peso
+=Le stress est mauvais pour la santé.|Stress is bad for your health.|El estrés es malo para la salud.|Stress ist schlecht für die Gesundheit.|O estresse faz mal à saúde.
+=Je me sens mieux aujourd'hui.|I feel better today.|Hoy me siento mejor.|Heute fühle ich mich besser.|Hoje eu me sinto melhor.
+@famille|La famille et les gens|👪
+#10|La famille|👨‍👩‍👧
+la famille|👨‍👩‍👧|the family|la familia|die Familie|a família
+les parents||the parents|los padres|die Eltern|os pais
+le mari||the husband|el marido ~ el esposo|der Ehemann ~ der Mann|o marido ~ o esposo
+l'épouse||the wife|la esposa ~ la mujer|die Ehefrau ~ die Frau|a esposa ~ a mulher
+l'enfant|🧒|the child|el niño ~ la niña ~ el hijo|das Kind|a criança ~ o filho
+le bébé|👶|the baby|el bebé|das Baby|o bebê ~ o bebé
+le grand-père|👴|the grandfather|el abuelo|der Großvater ~ der Opa|o avô
+la grand-mère|👵|the grandmother|la abuela|die Großmutter ~ die Oma|a avó
+les grands-parents||the grandparents|los abuelos|die Großeltern|os avós
+le petit-fils||the grandson|el nieto|der Enkel ~ der Enkelsohn|o neto
+la petite-fille||the granddaughter|la nieta|die Enkelin ~ die Enkeltochter|a neta
+l'oncle||the uncle|el tío|der Onkel|o tio
+la tante||the aunt|la tía|die Tante|a tia
+le cousin||the cousin|el primo|der Cousin ~ der Vetter|o primo
+le neveu||the nephew|el sobrino|der Neffe|o sobrinho
+la nièce||the niece|la sobrina|die Nichte|a sobrinha
+le beau-père||the father-in-law|el suegro|der Schwiegervater|o sogro
+la belle-mère||the mother-in-law|la suegra|die Schwiegermutter|a sogra
+le beau-frère||the brother-in-law|el cuñado|der Schwager|o cunhado
+la belle-sœur||the sister-in-law|la cuñada|die Schwägerin|a cunhada
+=Mes grands-parents ont quatre petits-enfants.|My grandparents have four grandchildren.|Mis abuelos tienen cuatro nietos.|Meine Großeltern haben vier Enkelkinder.|Meus avós têm quatro netos.
+=Ma tante et mon oncle habitent ici.|My aunt and uncle live here.|Mi tía y mi tío viven aquí.|Meine Tante und mein Onkel wohnen hier.|Minha tia e meu tio moram aqui.
+#11|Les âges de la vie|🎂
+la naissance||the birth|el nacimiento|die Geburt|o nascimento
+l'enfance||the childhood|la infancia ~ la niñez|die Kindheit|a infância
+l'adolescent||the teenager ~ the adolescent|el adolescente|der Jugendliche ~ der Teenager|o adolescente
+la jeunesse||the youth|la juventud|die Jugend|a juventude
+l'âge||the age|la edad|das Alter|a idade
+l'anniversaire|🎂|the birthday|el cumpleaños|der Geburtstag|o aniversário
+l'adulte||the adult ~ the grown-up|el adulto|der Erwachsene|o adulto
+la vieillesse||the old age|la vejez|das hohe Alter|a velhice
+le mariage|💒|the wedding ~ the marriage|la boda ~ el matrimonio|die Hochzeit ~ die Ehe|o casamento
+le divorce||the divorce|el divorcio|die Scheidung|o divórcio
+la mort||the death|la muerte|der Tod|a morte
+l'enterrement|⚰️|the funeral ~ the burial|el entierro ~ el funeral|die Beerdigung ~ das Begräbnis|o enterro ~ o funeral
+le couple|💑|the couple|la pareja|das Paar|o casal
+célibataire||single|soltero|ledig ~ single|solteiro
+marié|💍|married|casado|verheiratet|casado
+divorcé||divorced|divorciado|geschieden|divorciado
+le jumeau|👯|the twin|el gemelo ~ el mellizo|der Zwilling|o gêmeo ~ o gémeo
+l'orphelin||the orphan|el huérfano|das Waisenkind ~ die Waise|o órfão
+naître||to be born|nacer|geboren werden ~ zur Welt kommen|nascer
+mourir||to die|morir ~ fallecer|sterben|morrer ~ falecer
+=Mon anniversaire est en juin.|My birthday is in June.|Mi cumpleaños es en junio.|Mein Geburtstag ist im Juni.|Meu aniversário é em junho.
+=Il est marié et il a deux enfants.|He is married and has two children.|Está casado y tiene dos hijos.|Er ist verheiratet und hat zwei Kinder.|Ele é casado e tem dois filhos.
+#12|Les gens|🧑‍🤝‍🧑
+l'homme|👨|the man|el hombre|der Mann|o homem
+la femme|👩|the woman|la mujer|die Frau|a mulher
+le garçon|👦|the boy|el chico ~ el niño ~ el muchacho|der Junge|o menino ~ o rapaz ~ o garoto
+la fille (enfant)|👧|the girl|la niña ~ la chica ~ la muchacha|das Mädchen|a menina ~ a garota ~ a rapariga
+le monsieur|🤵|the gentleman|el señor|der Herr|o senhor
+la dame||the lady|la señora|die Dame|a senhora
+le voisin||the neighbour ~ the neighbor|el vecino|der Nachbar|o vizinho
+l'invité||the guest|el invitado|der Gast|o convidado
+l'inconnu||the stranger|el desconocido|der Unbekannte ~ der Fremde|o desconhecido
+la personne||the person|la persona|die Person|a pessoa
+les gens|👥|the people|la gente|die Leute ~ die Menschen|as pessoas ~ a gente
+la foule||the crowd|la multitud ~ la muchedumbre|die Menschenmenge ~ die Menge|a multidão
+le groupe||the group|el grupo|die Gruppe|o grupo
+l'amitié||the friendship|la amistad|die Freundschaft|a amizade
+le petit ami||the boyfriend|el novio|der feste Freund ~ der Freund|o namorado
+la petite amie||the girlfriend|la novia|die feste Freundin ~ die Freundin|a namorada
+le meilleur ami||the best friend|el mejor amigo|der beste Freund|o melhor amigo
+le prénom||the first name|el nombre ~ el nombre de pila|der Vorname|o nome ~ o primeiro nome
+le nom de famille||the surname ~ the last name ~ the family name|el apellido|der Nachname ~ der Familienname|o sobrenome ~ o apelido
+le surnom||the nickname|el apodo ~ el mote|der Spitzname|o apelido ~ a alcunha
+=Le garçon et la fille jouent dans le jardin.|The boy and the girl are playing in the garden.|El niño y la niña juegan en el jardín.|Der Junge und das Mädchen spielen im Garten.|O menino e a menina brincam no jardim.
+=Quel est votre nom de famille ?|What is your surname?|¿Cuál es su apellido?|Wie ist Ihr Nachname?|Qual é o seu sobrenome?
+#13|Bébés et enfants|🍼
+le biberon|🍼|the baby bottle ~ the bottle|el biberón|die Babyflasche ~ das Fläschchen|a mamadeira ~ o biberão
+la couche (de bébé)||the nappy ~ the diaper|el pañal|die Windel|a fralda
+la poussette||the pushchair ~ the stroller ~ the buggy|el cochecito ~ el carrito|der Kinderwagen ~ der Buggy|o carrinho de bebê ~ o carrinho
+la tétine||the dummy ~ the pacifier|el chupete|der Schnuller|a chupeta
+le berceau||the cradle ~ the cot ~ the crib|la cuna|die Wiege|o berço
+la chaise haute||the high chair|la trona ~ la silla alta|der Hochstuhl ~ der Kinderstuhl|a cadeira de bebê ~ o cadeirão
+le doudou||the comforter ~ the cuddly toy|el peluche|das Kuscheltier|o bichinho de pelúcia ~ a pelúcia ~ o peluche
+l'ours en peluche|🧸|the teddy bear ~ the teddy|el osito de peluche ~ el oso de peluche|der Teddybär ~ der Teddy|o ursinho de pelúcia ~ o urso de pelúcia ~ o ursinho de peluche
+la balançoire||the swing|el columpio|die Schaukel|o balanço ~ o baloiço
+le toboggan|🛝|the slide|el tobogán|die Rutsche|o escorregador ~ o escorrega
+le bac à sable||the sandpit ~ the sandbox|el arenero ~ el cajón de arena|der Sandkasten|a caixa de areia
+la nounou||the nanny ~ the childminder ~ the babysitter|la niñera ~ la canguro|die Tagesmutter ~ das Kindermädchen ~ der Babysitter|a babá ~ a ama
+l'aire de jeux||the playground|el parque infantil|der Spielplatz|o parquinho ~ o parque infantil
+la bêtise||the silly thing ~ the mischief|la travesura|der Unfug ~ die Dummheit|a travessura ~ a bobagem
+la berceuse||the lullaby|la nana ~ la canción de cuna|das Wiegenlied ~ das Schlaflied|a canção de ninar ~ a canção de embalar
+sage (enfant)||well-behaved ~ good|obediente ~ bueno|brav ~ artig|comportado ~ bem-comportado
+gâté||spoilt ~ spoiled|mimado ~ consentido|verwöhnt|mimado
+élever (un enfant)||to bring up ~ to raise|criar ~ educar|großziehen ~ erziehen|criar ~ educar
+ramper||to crawl|gatear|krabbeln ~ kriechen|engatinhar ~ gatinhar
+garder (un enfant)||to look after ~ to babysit|cuidar|aufpassen ~ babysitten|cuidar ~ tomar conta
+=Le bébé dort avec son ours en peluche.|The baby sleeps with his teddy bear.|El bebé duerme con su osito de peluche.|Das Baby schläft mit seinem Teddybären.|O bebê dorme com o ursinho de pelúcia.
+=Les enfants jouent sur l'aire de jeux.|The children are playing in the playground.|Los niños juegan en el parque infantil.|Die Kinder spielen auf dem Spielplatz.|As crianças brincam no parquinho.
+@caractere|Caractère et apparence|🎭
+#14|L'apparence|🪞
+beau|😍|beautiful ~ handsome ~ good-looking|guapo ~ hermoso ~ bello|schön ~ gut aussehend|bonito ~ belo ~ lindo
+laid||ugly|feo|hässlich|feio
+mince||slim ~ thin|delgado|schlank|magro
+gros||fat|gordo|dick|gordo
+petit (de taille)||short|bajo ~ bajito|klein|baixo
+fort|💪|strong|fuerte|stark|forte
+faible||weak|débil|schwach|fraco
+musclé||muscular|musculoso|muskulös|musculoso
+blond|👱|blond ~ fair|rubio|blond|loiro
+brun||dark-haired|moreno|dunkelhaarig ~ brünett|moreno
+roux|👩‍🦰|red-haired ~ ginger|pelirrojo|rothaarig|ruivo
+chauve|👨‍🦲|bald|calvo|kahl ~ glatzköpfig|careca
+frisé||curly|rizado|lockig|encaracolado ~ cacheado
+bronzé||tanned|bronceado ~ moreno|braun gebrannt ~ gebräunt|bronzeado
+pâle||pale|pálido|blass|pálido
+élégant|👗|elegant|elegante|elegant|elegante
+mignon|🥰|cute|mono ~ lindo|süß ~ niedlich|fofo ~ bonitinho ~ giro
+âgé||elderly|anciano|betagt|idoso
+souriant||smiling ~ cheerful|sonriente ~ risueño|lächelnd ~ freundlich|sorridente
+en bonne santé||healthy ~ in good health|sano ~ saludable|gesund|saudável
+=Il est petit, fort et musclé.|He is short, strong and muscular.|Es bajo, fuerte y musculoso.|Er ist klein, stark und muskulös.|Ele é baixo, forte e musculoso.
+=Sa sœur est rousse et très élégante.|His sister is red-haired and very elegant.|Su hermana es pelirroja y muy elegante.|Seine Schwester ist rothaarig und sehr elegant.|A irmã dele é ruiva e muito elegante.
+#15|Les qualités|🌟
+intelligent|🧠|intelligent ~ clever ~ smart|inteligente ~ listo|intelligent ~ klug ~ schlau|inteligente ~ esperto
+courageux|🦸|brave ~ courageous|valiente|mutig ~ tapfer|corajoso ~ valente
+honnête||honest|honesto ~ honrado|ehrlich|honesto
+généreux||generous|generoso|großzügig|generoso
+poli||polite|educado ~ cortés|höflich|educado
+patient (adjectif)||patient|paciente|geduldig|paciente
+sincère||sincere|sincero|aufrichtig|sincero
+fidèle||faithful ~ loyal|fiel ~ leal|treu|fiel
+sérieux||serious|serio|ernst ~ seriös|sério
+travailleur||hard-working|trabajador|fleißig|trabalhador
+calme|😌|calm ~ quiet|tranquilo ~ calmado|ruhig|calmo ~ tranquilo
+sociable||sociable ~ outgoing|sociable|gesellig ~ kontaktfreudig|sociável
+modeste||modest ~ humble|modesto ~ humilde|bescheiden|modesto ~ humilde
+responsable||responsible|responsable|verantwortungsvoll ~ verantwortungsbewusst|responsável
+créatif|🎨|creative|creativo|kreativ|criativo
+curieux|🧐|curious|curioso|neugierig|curioso
+optimiste||optimistic|optimista|optimistisch|otimista
+sage (réfléchi)||wise|sabio|weise|sábio
+sensible||sensitive|sensible|sensibel ~ empfindlich|sensível
+prudent||careful ~ cautious|prudente ~ cauteloso|vorsichtig|prudente ~ cauteloso
+=Mon collègue est honnête et travailleur.|My colleague is honest and hard-working.|Mi compañero es honesto y trabajador.|Mein Kollege ist ehrlich und fleißig.|Meu colega é honesto e trabalhador.
+=Sois prudent sur la route.|Be careful on the road.|Ten cuidado en la carretera.|Sei vorsichtig auf der Straße.|Tenha cuidado na estrada.
+#16|Les défauts|😠
+paresseux|🦥|lazy|perezoso ~ vago|faul|preguiçoso
+menteur||dishonest ~ lying|mentiroso|verlogen|mentiroso
+égoïste||selfish|egoísta|egoistisch ~ selbstsüchtig|egoísta
+impoli||rude ~ impolite|maleducado ~ grosero|unhöflich|mal-educado ~ grosseiro
+méchant|😈|mean ~ nasty|malo ~ cruel|böse ~ gemein|mau ~ maldoso
+jaloux||jealous|celoso|eifersüchtig|ciumento
+têtu||stubborn|terco ~ testarudo ~ cabezota|stur ~ dickköpfig|teimoso
+arrogant||arrogant|arrogante|arrogant ~ überheblich|arrogante
+bavard|🗣️|talkative ~ chatty|hablador ~ charlatán|gesprächig ~ geschwätzig|tagarela ~ falador
+timide|🫣|shy|tímido|schüchtern|tímido
+nerveux||nervous|nervioso|nervös|nervoso
+impatient||impatient|impaciente|ungeduldig|impaciente
+avare||stingy ~ mean ~ miserly|tacaño ~ avaro|geizig|avarento ~ pão-duro ~ sovina
+maladroit||clumsy|torpe ~ patoso|ungeschickt ~ tollpatschig|desajeitado
+distrait||absent-minded ~ distracted|distraído ~ despistado|zerstreut|distraído
+stupide||stupid|estúpido ~ tonto|dumm ~ blöd|estúpido ~ burro
+fou|🤪|crazy ~ mad|loco|verrückt|louco ~ maluco
+cruel||cruel|cruel|grausam|cruel
+agressif||aggressive|agresivo|aggressiv|agressivo
+pessimiste||pessimistic|pesimista|pessimistisch|pessimista
+=Mon petit frère est paresseux et têtu.|My little brother is lazy and stubborn.|Mi hermano pequeño es perezoso y terco.|Mein kleiner Bruder ist faul und stur.|Meu irmão mais novo é preguiçoso e teimoso.
+=Ne sois pas si impatient !|Don't be so impatient!|¡No seas tan impaciente!|Sei nicht so ungeduldig!|Não seja tão impaciente!
+@emotions|Émotions et pensées|💭
+#17|Les sentiments|❤️
+le sentiment||the feeling|el sentimiento|das Gefühl|o sentimento
+l'amour|❤️|the love|el amor|die Liebe|o amor
+la haine||the hatred ~ the hate|el odio|der Hass|o ódio
+la joie|😄|the joy|la alegría|die Freude|a alegria
+la tristesse|😢|the sadness|la tristeza|die Traurigkeit|a tristeza
+la peur|😱|the fear|el miedo|die Angst|o medo
+la colère|😡|the anger|la ira ~ el enfado ~ la rabia|die Wut ~ der Zorn|a raiva
+la surprise|😮|the surprise|la sorpresa|die Überraschung|a surpresa
+la honte||the shame|la vergüenza|die Scham ~ die Schande|a vergonha
+la fierté||the pride|el orgullo|der Stolz|o orgulho
+la jalousie||the jealousy|los celos|die Eifersucht|o ciúme ~ os ciúmes
+l'espoir|🤞|the hope|la esperanza|die Hoffnung|a esperança
+le désespoir||the despair|la desesperación|die Verzweiflung|o desespero
+l'ennui||the boredom|el aburrimiento|die Langeweile|o tédio
+la confiance||the trust ~ the confidence|la confianza|das Vertrauen|a confiança
+la gratitude||the gratitude|la gratitud|die Dankbarkeit|a gratidão
+la solitude||the loneliness ~ the solitude|la soledad|die Einsamkeit|a solidão
+le bonheur||the happiness|la felicidad|das Glück|a felicidade
+la déception||the disappointment|la decepción|die Enttäuschung|a decepção ~ a desilusão
+la nostalgie||the nostalgia|la nostalgia|die Nostalgie|a nostalgia ~ a saudade
+=La peur et la colère sont des sentiments normaux.|Fear and anger are normal feelings.|El miedo y la ira son sentimientos normales.|Angst und Wut sind normale Gefühle.|O medo e a raiva são sentimentos normais.
+=Il ne faut pas perdre espoir.|We must not lose hope.|No hay que perder la esperanza.|Man darf die Hoffnung nicht verlieren.|Não devemos perder a esperança.
+#18|Ce que je ressens|😊
+surpris|😲|surprised|sorprendido|überrascht|surpreso ~ surpreendido
+déçu|😞|disappointed|decepcionado|enttäuscht|decepcionado ~ desapontado
+fier||proud|orgulloso|stolz|orgulhoso
+amoureux|😍|in love|enamorado|verliebt|apaixonado
+effrayé|😨|scared ~ afraid ~ frightened|asustado|erschrocken ~ verängstigt|assustado
+stressé|😫|stressed|estresado|gestresst|estressado ~ stressado
+détendu||relaxed|relajado|entspannt|relaxado ~ descontraído
+seul||alone ~ lonely|solo|allein ~ einsam|sozinho ~ só
+reconnaissant||grateful ~ thankful|agradecido|dankbar|grato ~ agradecido
+enthousiaste|🤩|enthusiastic ~ excited|entusiasmado|begeistert|entusiasmado ~ animado
+gêné|😳|embarrassed|avergonzado|verlegen|envergonhado ~ constrangido
+confus|😕|confused|confundido ~ confuso|verwirrt|confuso
+satisfait||satisfied ~ pleased|satisfecho|zufrieden|satisfeito
+choqué||shocked|impactado ~ escandalizado|schockiert ~ geschockt|chocado
+aimer|❤️|to love ~ to like|amar ~ querer|lieben ~ mögen|amar ~ gostar
+détester||to hate ~ to detest|odiar ~ detestar|hassen ~ verabscheuen|odiar ~ detestar
+espérer||to hope|esperar|hoffen|esperar
+rire|😂|to laugh|reír ~ reírse|lachen|rir
+pleurer|😭|to cry ~ to weep|llorar|weinen|chorar
+sourire (verbe)|🙂|to smile|sonreír|lächeln|sorrir
+=Je suis fier de toi.|I am proud of you.|Estoy orgulloso de ti.|Ich bin stolz auf dich.|Tenho orgulho de você.
+=Le bébé pleure et sa sœur rit.|The baby is crying and his sister is laughing.|El bebé llora y su hermana se ríe.|Das Baby weint und seine Schwester lacht.|O bebê chora e a irmã dele ri.
+#19|Dans ma tête|💡
+la pensée||the thought|el pensamiento|der Gedanke|o pensamento
+l'idée|💡|the idea|la idea|die Idee|a ideia
+l'opinion||the opinion|la opinión|die Meinung|a opinião
+le souvenir||the memory ~ the recollection|el recuerdo|die Erinnerung|a lembrança ~ a recordação
+la mémoire||the memory|la memoria|das Gedächtnis|a memória
+le rêve|💭|the dream|el sueño|der Traum|o sonho
+le cauchemar||the nightmare|la pesadilla|der Albtraum ~ der Alptraum|o pesadelo
+le doute||the doubt|la duda|der Zweifel|a dúvida
+la raison||the reason|la razón|die Vernunft ~ der Grund|a razão
+la vérité||the truth|la verdad|die Wahrheit|a verdade
+le mensonge|🤥|the lie|la mentira|die Lüge|a mentira
+l'imagination||the imagination|la imaginación|die Fantasie|a imaginação
+l'esprit||the mind|la mente|der Geist ~ der Verstand|a mente
+la connaissance||the knowledge|el conocimiento|das Wissen ~ die Kenntnis|o conhecimento
+la décision||the decision|la decisión|die Entscheidung|a decisão
+le choix||the choice|la elección|die Wahl ~ die Auswahl|a escolha
+la volonté||the will|la voluntad|der Wille|a vontade
+l'intention||the intention|la intención|die Absicht|a intenção
+le but (objectif)||the aim ~ the goal ~ the objective|el objetivo ~ la meta|das Ziel|o objetivo ~ a meta
+la curiosité||the curiosity|la curiosidad|die Neugier|a curiosidade
+=J'ai une bonne idée.|I have a good idea.|Tengo una buena idea.|Ich habe eine gute Idee.|Tenho uma boa ideia.
+=C'est une décision difficile.|It's a difficult decision.|Es una decisión difícil.|Das ist eine schwierige Entscheidung.|É uma decisão difícil.
+#20|Réfléchir|🤔
+penser|🤔|to think|pensar|denken|pensar
+croire||to believe|creer|glauben|acreditar ~ crer
+savoir||to know|saber|wissen|saber
+connaître||to know|conocer|kennen|conhecer
+comprendre||to understand|entender ~ comprender|verstehen|entender ~ compreender
+se souvenir||to remember|recordar ~ acordarse|sich erinnern|lembrar ~ lembrar-se ~ recordar
+oublier||to forget|olvidar|vergessen|esquecer
+imaginer||to imagine|imaginar ~ imaginarse|sich vorstellen|imaginar
+rêver||to dream|soñar|träumen|sonhar
+douter||to doubt|dudar|zweifeln ~ bezweifeln|duvidar
+décider||to decide|decidir|entscheiden|decidir
+choisir||to choose|elegir ~ escoger|wählen ~ auswählen ~ aussuchen|escolher
+réfléchir||to reflect ~ to think it over|reflexionar|nachdenken ~ überlegen|refletir
+deviner||to guess|adivinar|raten ~ erraten|adivinhar
+supposer||to suppose ~ to assume|suponer|annehmen ~ vermuten|supor
+comparer||to compare|comparar|vergleichen|comparar
+reconnaître||to recognize ~ to recognise|reconocer|erkennen|reconhecer
+préférer||to prefer|preferir|bevorzugen ~ vorziehen|preferir
+se tromper||to be wrong ~ to make a mistake|equivocarse|sich irren ~ sich täuschen|enganar-se ~ errar ~ se enganar
+se concentrer||to concentrate ~ to focus|concentrarse|sich konzentrieren|concentrar-se ~ se concentrar
+=Je ne comprends pas cette phrase.|I don't understand this sentence.|No entiendo esta frase.|Ich verstehe diesen Satz nicht.|Não entendo esta frase.
+=Tu préfères le thé ou le café ?|Do you prefer tea or coffee?|¿Prefieres té o café?|Magst du lieber Tee oder Kaffee?|Você prefere chá ou café?

@@ -13,6 +13,11 @@ const ordonnable = it => { const n = jetons(it.t).length; return n >= 3 && n <= 
 const trouable = it => it.phrase && jetons(it.t).length >= 3 && indicesTrou(it).length > 0;
 function indicesTrou(it) { return jetons(it.t).map((x, i) => ({ i, m: nettoie(x) })).filter(x => x.m.length >= 3 && !/^(Lena|Alex|Max|Paris|París|Parigi|Paryżu|Париже|Parijs|merci|M)$/i.test(x.m) && !/^\d+$/.test(x.m)).map(x => x.i); }
 
+/* Où chercher d'autres mots : même leçon ou série, puis voisines, puis plus loin */
+function voisins(b) {
+  if (b <= 1000) return [[b], [b - 1, b + 1, b - 2, b + 2], [b - 3, b + 3, b - 4, b + 4, b - 5, b + 5, 1, 2, 3, 5, 6, 8]];
+  return [[b], melange(themeMots(SM.series[b].theme).series.filter(n => n !== b)), melange(ORDRE_SERIES.filter(n => n !== b)).slice(0, 12)];
+}
 /* Mauvaises réponses crédibles : même type, même leçon ou leçons voisines, sans doublon de sens */
 function leurres(it, nb, ch, c) {
   c = c || E.langue; const D = langue(c), vus = new Set([normer(it[ch], ch === 't' ? c : 'fr')]), pris = [];
@@ -20,8 +25,7 @@ function leurres(it, nb, ch, c) {
     if (x.k === it.k || x.phrase !== it.phrase) return false; const n = normer(x[ch], ch === 't' ? c : 'fr');
     if (vus.has(n) || alt.has(normer(x.t, c)) || normer(x.fr, 'fr') === normer(it.fr, 'fr') || x.alt.some(a => alt.has(normer(a, c)))) return false; vus.add(n); return true;
   };
-  const base = it.l || 5, zones = [[base], [base - 1, base + 1, base - 2, base + 2], [base - 3, base + 3, base - 4, base + 4, base - 5, base + 5, 1, 2, 3, 5, 6, 8]];
-  for (const z of zones) { const cand = []; z.forEach(n => { if (n > 0 && n < 50 && D.lecons[n]) cand.push(...D.lecons[n].items); }); for (const x of melange(cand)) { if (pris.length >= nb) break; if (ok(x)) pris.push(x); } if (pris.length >= nb) break; }
+  for (const z of voisins(it.l || 5)) { const cand = []; z.forEach(n => { if (n > 0 && n !== 50 && unite(D, n)) cand.push(...unite(D, n).items); }); for (const x of melange(cand)) { if (pris.length >= nb) break; if (ok(x)) pris.push(x); } if (pris.length >= nb) break; }
   return pris;
 }
 function exoQcm(it, sens, nb) {
@@ -30,7 +34,7 @@ function exoQcm(it, sens, nb) {
 }
 function leurresImage(it, nb) {
   const D = cours(), vus = new Set([it.em]), r = [], c = E.langue, a = new Set([it.t].concat(it.alt).map(x => normer(x, c)));
-  const cand = melange(D.lecons[it.l].items).concat(melange([].concat(...[5, 6, 8, 9, 13, 14, 17, 18, 27, 28].filter(n => n !== it.l).map(n => D.lecons[n].items))));
+  const cand = melange(unite(D, it.l).items).concat(melange([].concat(...[5, 6, 8, 9, 13, 14, 17, 18, 27, 28].filter(n => n !== it.l).map(n => D.lecons[n].items))));
   for (const x of cand) { if (r.length >= nb) break; if (x.em && !x.phrase && !vus.has(x.em) && ![x.t].concat(x.alt).some(y => a.has(normer(y, c)))) { vus.add(x.em); r.push(x); } }
   return r;
 }
@@ -38,7 +42,7 @@ function exoTrou(it) {
   const c = E.langue, J = jetons(it.t), I = indicesTrou(it), i = I.reduce((a, b) => { const w = x => nettoie(J[x]).length + (x === 0 ? -3 : 0) + Math.random() * 3; return w(b) > w(a) ? b : a; });
   const bon = nettoie(J[i]), maj = /^\p{Lu}/u.test(bon), vus = new Set([normer(bon, c)]), autres = [];
   it.alt.forEach(a => jetons(a).forEach(x => vus.add(normer(nettoie(x), c))));
-  const D = langue(c), src = melange([].concat(...[it.l, it.l - 1, it.l + 1, it.l - 2, it.l + 2, 3, 8, 13, 19].filter(n => n > 0 && n < 50).map(n => D.lecons[n].items)));
+  const D = langue(c), src = melange([].concat(...(it.l > 1000 ? [it.l].concat(voisins(it.l)[1].slice(0, 4)) : [it.l, it.l - 1, it.l + 1, it.l - 2, it.l + 2, 3, 8, 13, 19].filter(n => n > 0 && n < 50)).map(n => unite(D, n).items)));
   for (const x of src) for (const y of jetons(x.t)) { const m = nettoie(y), n = normer(m, c); if (autres.length < 2 && m.length >= 3 && Math.abs(m.length - bon.length) <= 4 && !vus.has(n) && /^\p{Lu}/u.test(m) === maj) { vus.add(n); autres.push(m); } }
   let k = 0; const secours = [...D.mots].filter(m => m.length > 3); while (autres.length < 2 && k++ < 200) { const m = auHasard(secours); if (!vus.has(m)) { vus.add(m); autres.push(maj ? m[0].toUpperCase() + m.slice(1) : m); } }
   return { t: 'trou', k: it.k, i, bon, choix: melange([bon].concat(autres)) };
@@ -91,6 +95,26 @@ function planLecon(n) {
   prendre(parler, 1).forEach(x => F.push({ t: 'oral', k: x.k }));
   F.push(exoPaires(melange(it)));
   if (D.lecons[n].dial.length) F.push(exoDialogue(n));
+  return F;
+}
+/* Une série : dix mots par paquets de quatre, puis on écrit, on écoute, on parle, et une phrase pour finir */
+function planSerie(its) {
+  const c = E.langue, mots = its.filter(x => !x.phrase), ph = its.filter(x => x.phrase), F = [], paq = [], vu = {};
+  const prendre = (l, nb) => { const r = melange(l).sort((a, b) => (vu[a.k] || 0) - (vu[b.k] || 0)).slice(0, nb); r.forEach(x => { vu[x.k] = (vu[x.k] || 0) + 1; }); return r; }, court = mots.filter(x => x.nb <= 4);
+  for (let i = 0; i < mots.length; i += 4) paq.push(mots.slice(i, i + 4)); if (paq.length > 1 && paq[paq.length - 1].length === 1) paq[paq.length - 2].push(paq.pop()[0]);
+  paq.forEach((g, gi) => {
+    g.forEach(x => F.push({ t: 'decouvre', k: x.k }));
+    prendre(g, 2).forEach((x, j) => F.push(j === 0 && x.em && leurresImage(x, 3).length === 3 ? exoQcm(x, 'image') : exoQcm(x, ['fr', 'cible', 'ecoute'][gi % 3])));
+    if (gi === 1) F.push(exoPaires(melange(paq[0].concat(g))));
+  });
+  prendre(mots.filter(x => epelable(x, c)), 2).forEach(x => F.push(exoLettres(x)));
+  prendre(mots, 2).forEach((x, j) => F.push(exoQcm(x, j ? 'ecoute' : 'cible')));
+  F.push(exoPaires(prendre(mots, 5).concat(melange(mots))));
+  prendre(court, 2).forEach(x => F.push({ t: 'ecrire', k: x.k }));
+  ph.forEach(x => { F.push({ t: 'decouvre', k: x.k }); F.push(ordonnable(x) ? exoOrdre(x) : (trouable(x) ? exoTrou(x) : exoQcm(x, 'cible'))); });
+  prendre(mots, 1).forEach(x => F.push({ t: 'oral', k: x.k }));
+  if (court.length) { F.push({ t: 'dictee', k: prendre(court, 1)[0].k }); F.push({ t: 'ecrire', k: prendre(court, 1)[0].k }); }
+  ph.forEach(x => F.push({ t: 'oral', k: x.k }));
   return F;
 }
 /* Exercice de révision selon la compétence choisie et la solidité du mot */

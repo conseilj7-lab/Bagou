@@ -15,6 +15,27 @@ def bloc(ident, t):
 donnees = [bloc('d-fr', lire('src/fr.txt')), bloc('d-frplus', lire('src/fr.plus.txt'))]
 for c in codes:
     donnees += [bloc('d-' + c, lire('src/langues/%s.txt' % c)), bloc('d-' + c + 'plus', lire('src/langues/%s.plus.txt' % c))]
+# Vocabulaire par thème (src/mots/*.txt) : français, image, puis une colonne par langue
+LMOTS = ['en', 'es', 'de', 'pt']; mfr = []; mlg = {c: [] for c in LMOTS}; numeros = []
+for p in sorted(glob.glob(R + 'src/mots/*.txt')):
+    for nl, l in enumerate(open(p, encoding='utf8').read().split('\n'), 1):
+        l = l.rstrip()
+        if not l: continue
+        ou = '%s:%d' % (os.path.basename(p), nl)
+        if l[0] in '@#':
+            assert l.count('|') == 2, ou; mfr.append(l)
+            if l[0] == '#':
+                numeros.append(int(l[1:].split('|')[0]))
+                for c in LMOTS: mlg[c].append('#%d' % numeros[-1])
+        elif l[0] == '=':
+            a = l[1:].split('|'); assert len(a) == 1 + len(LMOTS), ou; mfr.append('=' + a[0])
+            for c, x in zip(LMOTS, a[1:]): mlg[c].append(x)
+        else:
+            a = l.split('|'); assert len(a) == 2 + len(LMOTS), ou; mfr.append(a[0] + ('|' + a[1] if a[1] else ''))
+            for c, x in zip(LMOTS, a[2:]): mlg[c].append(x)
+assert numeros == list(range(1, len(numeros) + 1)), 'numéros de séries'
+donnees.append(bloc('m-fr', '\n'.join(mfr)))
+donnees += [bloc('m-' + c, '\n'.join(mlg[c])) for c in LMOTS]
 acces = json.loads(lire('src/acces.json'))
 style = lire('src/style.css').replace('__POLICE__', base64.b64encode(open(R + 'src/police/bitter.woff2', 'rb').read()).decode())
 code = '\n'.join(lire(p[len(R):]) for p in sorted(glob.glob(R + 'src/js/*.js')))

@@ -28,7 +28,7 @@ function sauver() {
   try { localStorage.setItem(CLE_ETAT, JSON.stringify(E)); alerteSauv = false; return true; }
   catch (e) { if (!alerteSauv) { alerteSauv = true; toast('Le téléphone refuse d\'enregistrer ta progression. Libère de la place ou quitte la navigation privée.', 'ko'); } return false; }
 }
-function langueNeuve() { return { depart: 1, lecons: {}, mots: {}, perso: [], notes: {}, histoires: {}, episodes: {}, scenes: {}, jeux: {}, accent: null, voix: null, encours: null, test: null, sec: 0 }; }
+function langueNeuve() { return { depart: 1, lecons: {}, mots: {}, perso: [], notes: {}, histoires: {}, episodes: {}, scenes: {}, jeux: {}, accent: null, voix: null, encours: null, encserie: null, test: null, sec: 0 }; }
 const T = () => E.langues[E.langue];                 /* parcours de la langue active */
 const cours = () => langue(E.langue);
 function choisirLangue(c) { if (!E.langues[c]) E.langues[c] = langueNeuve(); E.langue = c; sauver(); peindre(); }
@@ -61,6 +61,20 @@ function prochaineLecon(c) {
   for (let n = 1; n < d; n++) if (!t.lecons[n]) return n;
   return null;
 }
+
+/* ── Séries de mots : deux séances de dix mots, chacune avec une phrase ── */
+function etatSerie(n, c) {
+  const t = E.langues[c || E.langue], it = langue(c || E.langue).series[n].items, m = it.filter(x => !x.phrase), p = it.filter(x => x.phrase), h = Math.ceil(m.length / 2);
+  const parts = [m.slice(0, h).concat(p.slice(0, 1)), m.slice(h).concat(p.slice(1))], su = m.filter(x => t.mots[x.k]).length;
+  return { parts, su, total: m.length, suite: parts.findIndex(q => q.some(x => !x.phrase && !t.mots[x.k])) };
+}
+/* Série à proposer : celle qui est commencée, sinon la suivante, dans le thème choisi ou dans l'ordre conseillé */
+function prochaineSerie(theme) {
+  let r = null; for (const n of (theme ? themeMots(theme).series : ORDRE_SERIES)) { const s = etatSerie(n); if (s.suite < 0) continue; if (s.su > 0) return n; r = r || n; }
+  return r || (theme ? prochaineSerie() : null);
+}
+const nbSuite = n => { const s = etatSerie(n); return s.suite < 0 ? 0 : s.parts[s.suite].filter(x => !x.phrase).length; };
+const nbMotsSus = c => { const t = E.langues[c || E.langue], s = new Set(); Object.keys(t.mots).forEach(k => { const m = k[0] !== 'p' && motDe(k, c); if (m && !m.phrase && m.l !== 50) s.add(normer(m.t, c || E.langue)); }); return s.size; };
 
 /* ── Activité, série et jokers ── */
 function jourActif(k) { const j = E.jours[k]; return !!j && ((j.l || 0) + (j.r || 0) + (j.a || 0) > 0 || (j.s || 0) >= 180); }
@@ -113,6 +127,9 @@ const BADGES = [
   ['s30', 'Un mois sans faute', 'Pratiquer 30 jours de suite', '🌕', () => record() >= 30],
   ['m50', 'Cinquante mots', 'Apprendre 50 mots ou phrases', '🧺', () => nbMotsTous() >= 50],
   ['m200', 'Deux cents mots', 'Apprendre 200 mots ou phrases', '📚', () => nbMotsTous() >= 200],
+  ['m500', 'Cinq cents mots', 'Apprendre 500 mots ou phrases', '🧠', () => nbMotsTous() >= 500],
+  ['m1000', 'Mille mots', 'Apprendre 1 000 mots ou phrases', '🗝️', () => nbMotsTous() >= 1000],
+  ['m3000', 'Trois mille mots', 'Apprendre 3 000 mots ou phrases', '👑', () => nbMotsTous() >= 3000],
   ['ancre', 'Mémoire longue', 'Amener un mot au dernier niveau', '⚓', () => CODES.some(c => E.langues[c] && Object.values(E.langues[c].mots).some(m => m.n >= 6))],
   ['parfait', 'Sans faute', 'Finir une leçon sans erreur', '💎', () => CODES.some(c => E.langues[c] && Object.values(E.langues[c].lecons).some(l => l.s >= 100))],
   ['poly', 'Polyglotte', 'Commencer 3 langues', '🌍', () => CODES.filter(c => E.langues[c] && Object.keys(E.langues[c].lecons).length).length >= 3],

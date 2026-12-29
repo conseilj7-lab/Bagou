@@ -54,13 +54,34 @@ const SQP = (() => {
   return P;
 })();
 
+/* Vocabulaire par thème : pour quelques langues, des séries de 20 mots mènent à 3 000 mots.
+   Une série porte un numéro supérieur à 1000, pour ne jamais se confondre avec une leçon. */
+const SM = (() => {
+  const S = { themes: [], series: {} }; let th, s;
+  for (const l of brut('m-fr').split('\n')) {
+    if (!l) continue; const a = l.slice(1).split('|');
+    if (l[0] === '@') { th = { id: a[0], titre: a[1], em: a[2], series: [] }; S.themes.push(th); }
+    else if (l[0] === '#') { s = { n: 1000 + +a[0], titre: a[1], em: a[2], theme: th.id, items: [] }; S.series[s.n] = s; th.series.push(s.n); }
+    else if (l[0] === '=') s.items.push({ fr: l.slice(1), em: '', phrase: true });
+    else { const b = l.split('|'); s.items.push({ fr: b[0], em: b[1] || '', phrase: false }); }
+  }
+  return S;
+})();
+const themeMots = id => SM.themes.find(t => t.id === id);
+const aDesSeries = c => !!document.getElementById('m-' + (c || E.langue));
+/* Ordre conseillé : d'abord ce qui sert tous les jours */
+const ORDRE_SERIES = [134, 135, 139, 116, 124, 123, 73, 70, 128, 136, 137, 117, 119, 10, 12, 127, 69, 68, 74, 49, 34, 29, 30, 31, 35, 38, 48, 45, 46, 47, 21, 22, 40, 1, 2, 5, 8, 71, 72, 77, 50, 53, 54, 55, 56, 18, 14, 15, 129, 118, 121, 120, 20, 100, 98, 101, 96, 83, 80, 88, 78, 32, 33, 36, 37, 41, 43, 26, 28, 23, 24, 27, 52, 51, 57, 58, 59, 62, 67, 6, 7, 11, 105, 106, 108, 107, 82, 94, 95, 97, 99, 104, 122, 125, 130, 131, 133, 138, 142, 144, 143, 75, 76, 87, 85, 86, 84, 89, 90, 91, 93, 16, 19, 17, 4, 13, 9, 39, 44, 60, 61, 63, 64, 65, 66, 79, 81, 102, 103, 126, 140, 141, 145, 132, 109, 110, 111, 92, 112, 113, 114, 115, 42, 25, 3].map(n => 1000 + n);
+/* Leçon ou série : même forme, même usage */
+const unite = (D, n) => n > 1000 ? D.series[n] : D.lecons[n];
+const infoUnite = n => n > 1000 ? SM.series[n] : SQ.lecons[n];
+
 const ARTICLES = { en: ['the', 'a', 'an', 'to'], es: ['el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas'], it: ['il', 'lo', 'la', 'i', 'gli', 'le', 'un', 'uno', 'una', "l'", "un'"], de: ['der', 'die', 'das', 'den', 'dem', 'ein', 'eine', 'einen'], pt: ['o', 'a', 'os', 'as', 'um', 'uma'], nl: ['de', 'het', 'een'], sv: ['en', 'ett', 'att'], no: ['en', 'ei', 'et', 'å'], da: ['en', 'et', 'at'], pl: [], ru: [], tr: [], id: [] };
 
 const LG = {};
 /* Analyse les cours d'une langue, une seule fois */
 function langue(c) {
   if (LG[c]) return LG[c];
-  const D = LG[c] = { c, lecons: {}, notes: [], verbes: null, scenes: [], histoires: [], episodes: [], culture: [], lettres: [], index: {}, mots: new Set() };
+  const D = LG[c] = { c, lecons: {}, series: {}, notes: [], verbes: null, scenes: [], histoires: [], episodes: [], culture: [], lettres: [], index: {}, mots: new Set() };
   const nomL = LANGUES[c].bas; let n = 0, part, i, d;
   const L = s => s.replace(/\{L\}/g, nomL);
   for (const l of brut('d-' + c).split('\n')) {
@@ -78,6 +99,14 @@ function langue(c) {
       const a = l.split('|');
       X.dial.push({ q: d % 2 ? 'B' : 'A', t: a[0], fr: n === 50 ? a[1] : L(S.dial[d]) }); d++;
     }
+  }
+  let ser = null, rang = 0;
+  for (const l of brut('m-' + c).split('\n')) {
+    if (!l) continue;
+    if (l[0] === '#') { ser = SM.series[1000 + +l.slice(1)]; rang = 0; D.series[ser.n] = { n: ser.n, items: [], dial: [] }; continue; }
+    const q = ser.items[rang], i = rang++; if (l === '-') continue;
+    const a = l.split(' ~ '), it = { k: ser.n + '.' + i, l: ser.n, t: a[0], alt: a.slice(1), fr: q.fr, em: q.em, lit: '', nb: a[0].split(' ').length, phrase: q.phrase };
+    D.series[ser.n].items.push(it); D.index[it.k] = it;
   }
   let sec, cur;
   for (const l of brut('d-' + c + 'plus').split('\n')) {
@@ -109,6 +138,7 @@ function langue(c) {
   /* Vocabulaire connu de la langue : sert à distinguer une faute de frappe d'un autre mot */
   const ajoute = t => normer(t, c).split(' ').forEach(m => { if (m) D.mots.add(m); });
   for (const k in D.lecons) { D.lecons[k].items.forEach(x => { ajoute(x.t); x.alt.forEach(ajoute); }); D.lecons[k].dial.forEach(x => ajoute(x.t)); }
+  for (const k in D.series) D.series[k].items.forEach(x => { ajoute(x.t); x.alt.forEach(ajoute); });
   D.notes.forEach(x => x.q.forEach(q => { ajoute(q.bon); q.faux.forEach(ajoute); }));
   if (D.verbes) D.verbes.liste.forEach(v => v.f.forEach(ajoute));
   /* Nombres en toutes lettres : la dictée vocale écrit souvent des chiffres */
@@ -118,6 +148,9 @@ function langue(c) {
   D.nombres.sort((x, y) => y[0].length - x[0].length);
   return D;
 }
+/* Mots différents d'une langue, sans compter les phrases */
+const motsDe = c => { const D = langue(c); return D.diff || (D.diff = new Set(Object.values(D.index).filter(x => !x.phrase && x.l !== 50).map(x => normer(x.t, c)))); };
+const milliers = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202F');
 /* Phrase qui résume une leçon (affichée dans le fil) */
 function phraseCle(c, n) {
   const it = langue(c).lecons[n].items, p = it.filter(x => x.phrase && x.nb >= 2);

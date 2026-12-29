@@ -1,0 +1,534 @@
+@ville|En ville et achats|🏙️
+#45|Lieux de la ville|🏛️
+la ville|🏙️|the city ~ the town|la ciudad|die Stadt|a cidade
+le village|🏘️|the village|el pueblo ~ la aldea|das Dorf|a aldeia ~ o povoado ~ o vilarejo
+le centre-ville||the city centre ~ the town centre ~ downtown|el centro ~ el centro de la ciudad|die Innenstadt ~ das Stadtzentrum|o centro ~ o centro da cidade
+le quartier||the neighbourhood ~ the district ~ the neighborhood|el barrio|der Stadtteil ~ das Viertel|o bairro
+la banlieue||the suburbs ~ the suburb|las afueras ~ el suburbio|der Vorort|o subúrbio ~ a periferia ~ os subúrbios
+la mairie||the town hall ~ the city hall|el ayuntamiento ~ la alcaldía|das Rathaus|a prefeitura ~ a câmara municipal
+la poste|🏤|the post office|la oficina de correos ~ correos|die Post ~ das Postamt|o correio ~ os correios
+la bibliothèque|📚|the library|la biblioteca|die Bibliothek ~ die Bücherei|a biblioteca
+l'église|⛪|the church|la iglesia|die Kirche|a igreja
+le musée|🏛️|the museum|el museo|das Museum|o museu
+le parc|🏞️|the park|el parque|der Park|o parque
+la piscine|🏊|the swimming pool ~ the pool|la piscina ~ la alberca|das Schwimmbad ~ der Pool|a piscina
+le stade|🏟️|the stadium|el estadio|das Stadion|o estádio
+le commissariat|🚓|the police station|la comisaría|die Polizeiwache ~ das Polizeirevier|a delegacia ~ a esquadra
+la prison||the prison ~ the jail|la cárcel ~ la prisión|das Gefängnis|a prisão ~ a cadeia
+le cimetière|🪦|the cemetery ~ the graveyard|el cementerio|der Friedhof|o cemitério
+la fontaine|⛲|the fountain|la fuente|der Brunnen|a fonte ~ o chafariz
+le monument|🗽|the monument|el monumento|das Denkmal|o monumento
+la tour|🗼|the tower|la torre|der Turm|a torre
+le gratte-ciel|🏙️|the skyscraper|el rascacielos|der Wolkenkratzer|o arranha-céu
+=La mairie est au centre-ville.|The town hall is in the city centre.|El ayuntamiento está en el centro.|Das Rathaus ist in der Innenstadt.|A prefeitura fica no centro.
+=Le musée est fermé le lundi.|The museum is closed on Mondays.|El museo está cerrado los lunes.|Das Museum ist montags geschlossen.|O museu fecha às segundas-feiras.
+#46|Dans la rue|🚦
+le trottoir||the pavement ~ the sidewalk|la acera ~ la vereda ~ la banqueta|der Gehweg ~ der Bürgersteig|a calçada ~ o passeio
+le passage piéton||the pedestrian crossing ~ the zebra crossing ~ the crosswalk|el paso de peatones|der Zebrastreifen|a faixa de pedestres ~ a passadeira
+le feu (de circulation)|🚦|the traffic light ~ the traffic lights|el semáforo|die Ampel|o semáforo ~ o sinal
+le carrefour||the crossroads ~ the intersection|el cruce|die Kreuzung|o cruzamento
+le rond-point||the roundabout|la rotonda ~ la glorieta|der Kreisverkehr|a rotatória ~ a rotunda
+le panneau|🪧|the sign|la señal ~ el letrero|das Schild|a placa ~ o sinal
+l'avenue||the avenue|la avenida|die Allee|a avenida
+la ruelle||the alley ~ the lane|el callejón|die Gasse|o beco ~ a viela
+le coin (de la rue)||the corner|la esquina|die Ecke|a esquina
+le banc||the bench|el banco|die Bank ~ die Parkbank|o banco
+le lampadaire||the street lamp ~ the street light ~ the lamppost|la farola|die Straßenlaterne ~ die Laterne|o poste de luz ~ o candeeiro de rua
+le parking|🅿️|the car park ~ the parking lot|el aparcamiento ~ el estacionamiento|der Parkplatz|o estacionamento ~ o parque de estacionamento
+le piéton|🚶|the pedestrian|el peatón|der Fußgänger|o pedestre ~ o peão
+l'embouteillage||the traffic jam|el atasco ~ el embotellamiento|der Stau|o engarrafamento ~ o congestionamento
+l'arrêt de bus|🚏|the bus stop|la parada de autobús ~ la parada del autobús|die Bushaltestelle|o ponto de ônibus ~ a paragem de autocarro
+la station de métro|🚇|the underground station ~ the subway station ~ the tube station|la estación de metro|die U-Bahn-Station|a estação de metrô ~ a estação de metro
+le kiosque|📰|the newsstand ~ the kiosk|el quiosco ~ el kiosco|der Kiosk|a banca de jornal ~ o quiosque
+la piste cyclable||the cycle path ~ the bike lane ~ the cycle lane|el carril bici|der Radweg|a ciclovia
+le chantier|🚧|the building site ~ the construction site|la obra ~ las obras|die Baustelle|a obra ~ o canteiro de obras
+la circulation||the traffic|el tráfico ~ el tránsito|der Verkehr|o trânsito ~ o tráfego
+=Tournez à droite au feu.|Turn right at the traffic light.|Gire a la derecha en el semáforo.|Biegen Sie an der Ampel rechts ab.|Vire à direita no semáforo.
+=L'arrêt de bus est en face du parking.|The bus stop is opposite the car park.|La parada de autobús está enfrente del aparcamiento.|Die Bushaltestelle ist gegenüber vom Parkplatz.|O ponto de ônibus fica em frente ao estacionamento.
+#47|Les commerces|🏪
+la boulangerie|🥖|the bakery ~ the baker's|la panadería|die Bäckerei|a padaria
+la boucherie|🥩|the butcher's ~ the butcher shop|la carnicería|die Metzgerei ~ die Fleischerei|o açougue ~ o talho
+la poissonnerie|🐟|the fishmonger's ~ the fish shop|la pescadería|das Fischgeschäft|a peixaria
+l'épicerie||the grocery shop ~ the grocer's ~ the grocery store|la tienda de comestibles ~ el ultramarinos ~ la tienda de alimentación|das Lebensmittelgeschäft|a mercearia
+la librairie|📚|the bookshop ~ the bookstore|la librería|die Buchhandlung|a livraria
+le fleuriste|💐|the florist ~ the florist's ~ the flower shop|la floristería ~ el florista|der Blumenladen ~ der Florist|a floricultura ~ o florista ~ a florista
+la bijouterie|💍|the jeweller's ~ the jewellery shop ~ the jewelry store|la joyería|das Juweliergeschäft ~ der Juwelier|a joalheria ~ a ourivesaria
+la pâtisserie|🍰|the cake shop ~ the pastry shop|la pastelería|die Konditorei|a confeitaria ~ a pastelaria
+la papeterie|✏️|the stationery shop ~ the stationer's ~ the stationery store|la papelería|das Schreibwarengeschäft ~ der Schreibwarenladen|a papelaria
+la quincaillerie|🔨|the hardware store ~ the hardware shop|la ferretería|der Baumarkt ~ das Eisenwarengeschäft|a loja de ferragens
+le centre commercial|🛍️|the shopping centre ~ the shopping mall ~ the mall|el centro comercial|das Einkaufszentrum|o shopping ~ o centro comercial
+le grand magasin|🏬|the department store|los grandes almacenes ~ los almacenes|das Kaufhaus|a loja de departamentos ~ o grande armazém
+le pressing||the dry cleaner's ~ the dry cleaners|la tintorería|die Reinigung|a lavanderia ~ a tinturaria
+la station-service|⛽|the petrol station ~ the gas station ~ the service station|la gasolinera|die Tankstelle|o posto de gasolina ~ a bomba de gasolina
+la caisse||the checkout ~ the till ~ the cash desk|la caja|die Kasse|o caixa ~ a caixa
+le caddie|🛒|the trolley ~ the shopping cart ~ the shopping trolley|el carrito ~ el carro de la compra|der Einkaufswagen|o carrinho de compras ~ o carrinho
+le panier|🧺|the basket|la cesta ~ el cesto|der Korb|a cesta ~ o cesto
+la vitrine||the shop window ~ the window|el escaparate ~ la vitrina|das Schaufenster|a vitrine ~ a montra
+le rayon (d'un magasin)||the department ~ the aisle|la sección|die Abteilung|a seção ~ a secção
+le marché||the market|el mercado|der Markt|a feira ~ o mercado
+=La boulangerie ouvre à sept heures.|The bakery opens at seven o'clock.|La panadería abre a las siete.|Die Bäckerei öffnet um sieben Uhr.|A padaria abre às sete horas.
+=On paie à la caisse.|You pay at the checkout.|Se paga en la caja.|Man bezahlt an der Kasse.|A gente paga no caixa.
+#48|Acheter et vendre|🏷️
+l'achat|🛍️|the purchase|la compra|der Kauf ~ der Einkauf|a compra
+la vente||the sale|la venta|der Verkauf|a venda
+le prix|🏷️|the price|el precio|der Preis|o preço
+la réduction||the discount|el descuento|der Rabatt ~ die Ermäßigung|o desconto
+les soldes||the sales ~ the sale|las rebajas|der Schlussverkauf ~ der Ausverkauf|a liquidação ~ os saldos
+l'offre||the offer|la oferta|das Angebot|a oferta
+gratuit|🆓|free|gratis ~ gratuito|kostenlos ~ gratis ~ umsonst|grátis ~ gratuito ~ de graça
+cher|💸|expensive|caro|teuer|caro
+bon marché||cheap ~ inexpensive|barato|billig ~ günstig ~ preiswert|barato
+la garantie||the guarantee ~ the warranty|la garantía|die Garantie|a garantia
+le remboursement||the refund|el reembolso ~ la devolución|die Rückerstattung ~ die Erstattung|o reembolso
+la monnaie (rendue)||the change|el cambio ~ la vuelta|das Wechselgeld ~ das Kleingeld|o troco
+le billet (de banque)|💶|the banknote ~ the note ~ the bill|el billete de banco ~ el billete|der Geldschein ~ der Schein|a nota
+la pièce (de monnaie)|🪙|the coin|la moneda|die Münze|a moeda
+payer|💳|to pay|pagar|bezahlen ~ zahlen|pagar
+acheter|🛒|to buy|comprar|kaufen|comprar
+vendre||to sell|vender|verkaufen|vender
+dépenser||to spend|gastar|ausgeben|gastar
+faire la queue||to queue ~ to stand in line|hacer cola|Schlange stehen ~ anstehen|fazer fila ~ esperar na fila
+faire les courses|🛒|to go shopping ~ to do the shopping|hacer la compra ~ ir de compras|einkaufen ~ einkaufen gehen|fazer compras ~ fazer as compras
+=Il y a une réduction sur ce prix.|There is a discount on this price.|Hay un descuento en este precio.|Auf diesen Preis gibt es Rabatt.|Há um desconto neste preço.
+=Je voudrais payer par carte.|I would like to pay by card.|Quisiera pagar con tarjeta.|Ich möchte mit Karte zahlen.|Eu queria pagar com cartão.
+#49|S'orienter|🧭
+ici|📍|here|aquí ~ acá|hier|aqui ~ cá
+là-bas||over there ~ there|allí ~ allá ~ ahí|dort ~ da drüben ~ dort drüben|lá ~ ali ~ acolá
+loin||far ~ far away|lejos|weit ~ weit weg|longe
+près||near ~ nearby ~ close|cerca|nah ~ in der Nähe|perto
+en face (de)||opposite ~ across from|enfrente ~ enfrente de|gegenüber|em frente ~ em frente a ~ em frente de
+à côté (de)||next to ~ beside|al lado ~ al lado de|neben|ao lado ~ ao lado de
+derrière||behind|detrás ~ detrás de|hinter|atrás ~ atrás de
+devant||in front of|delante ~ delante de|vor|na frente ~ na frente de ~ à frente
+le nord|⬆️|the north|el norte|der Norden|o norte
+le sud|⬇️|the south|el sur|der Süden|o sul
+l'est|➡️|the east|el este|der Osten|o leste ~ o este
+l'ouest|⬅️|the west|el oeste|der Westen|o oeste
+le plan (de la ville)|🗺️|the city map ~ the street map ~ the map|el plano ~ el mapa de la ciudad|der Stadtplan|o mapa da cidade ~ a planta da cidade
+la direction||the direction|la dirección|die Richtung|a direção
+tourner||to turn|girar ~ doblar|abbiegen|virar ~ dobrar
+traverser||to cross|cruzar ~ atravesar|überqueren|atravessar
+suivre||to follow|seguir|folgen|seguir
+se perdre|😵‍💫|to get lost|perderse|sich verlaufen ~ sich verirren|perder-se ~ se perder
+le chemin|🛤️|the way ~ the path|el camino|der Weg|o caminho
+la distance||the distance|la distancia|die Entfernung ~ die Distanz|a distância
+=C'est loin d'ici ?|Is it far from here?|¿Está lejos de aquí?|Ist es weit von hier?|É longe daqui?
+=Traversez la rue et suivez ce chemin.|Cross the street and follow this path.|Cruce la calle y siga este camino.|Überqueren Sie die Straße und folgen Sie diesem Weg.|Atravesse a rua e siga este caminho.
+@transports|Les transports|🚗
+#50|Les véhicules|🚚
+le véhicule||the vehicle|el vehículo|das Fahrzeug|o veículo
+le camion|🚚|the lorry ~ the truck|el camión|der Lastwagen ~ der LKW|o caminhão ~ o camião
+la moto|🏍️|the motorbike ~ the motorcycle|la moto ~ la motocicleta|das Motorrad|a moto ~ a motocicleta
+le scooter|🛵|the scooter ~ the moped|el escúter ~ el scooter|der Roller ~ der Motorroller|a lambreta ~ a scooter
+le taxi|🚕|the taxi ~ the cab|el taxi|das Taxi|o táxi
+le métro|🚇|the underground ~ the subway ~ the tube|el metro|die U-Bahn|o metrô ~ o metro
+le tramway|🚊|the tram ~ the streetcar|el tranvía|die Straßenbahn ~ die Tram|o bonde ~ o elétrico
+le bateau|🚢|the boat ~ the ship|el barco|das Schiff ~ das Boot|o barco ~ o navio
+le ferry|⛴️|the ferry|el ferry ~ el transbordador|die Fähre|a balsa ~ o ferry
+l'hélicoptère|🚁|the helicopter|el helicóptero|der Hubschrauber|o helicóptero
+la trottinette|🛴|the kick scooter ~ the scooter|el patinete ~ el monopatín|der Tretroller ~ der Roller|o patinete ~ a trotinete
+la camionnette|🚐|the van|la furgoneta ~ la camioneta|der Lieferwagen ~ der Transporter|a van ~ a caminhonete ~ a carrinha
+le tracteur|🚜|the tractor|el tractor|der Traktor|o trator
+la caravane||the caravan ~ the trailer|la caravana|der Wohnwagen|o trailer ~ a caravana ~ a roulotte
+le voilier|⛵|the sailing boat ~ the sailboat|el velero|das Segelboot|o veleiro ~ o barco à vela
+la navette|🚌|the shuttle ~ the shuttle bus|el autobús lanzadera ~ la lanzadera|der Shuttlebus ~ der Shuttle|o ônibus de traslado ~ o traslado ~ o vaivém
+la remorque||the trailer|el remolque|der Anhänger|o reboque
+le trajet||the journey ~ the trip ~ the ride|el trayecto|die Fahrt ~ die Strecke|o trajeto ~ o percurso
+le transport||the transport ~ the transportation|el transporte|der Transport|o transporte
+les transports en commun||the public transport ~ the public transportation|el transporte público|die öffentlichen Verkehrsmittel|o transporte público ~ os transportes públicos
+=Le métro est plus rapide que le taxi.|The underground is faster than the taxi.|El metro es más rápido que el taxi.|Die U-Bahn ist schneller als das Taxi.|O metrô é mais rápido que o táxi.
+=Le voilier est plus petit que le ferry.|The sailing boat is smaller than the ferry.|El velero es más pequeño que el ferry.|Das Segelboot ist kleiner als die Fähre.|O veleiro é menor que a balsa.
+#51|La voiture|🚗
+le volant||the steering wheel|el volante|das Lenkrad|o volante
+le siège|💺|the seat|el asiento|der Sitz|o banco do carro ~ o assento
+la ceinture de sécurité||the seat belt|el cinturón de seguridad|der Sicherheitsgurt ~ der Gurt|o cinto de segurança
+le frein||the brake|el freno|die Bremse|o freio ~ o travão
+l'accélérateur||the accelerator ~ the gas pedal|el acelerador|das Gaspedal|o acelerador
+le moteur||the engine ~ the motor|el motor|der Motor|o motor
+la roue|🛞|the wheel|la rueda|das Rad|a roda
+le pneu|🛞|the tyre ~ the tire|el neumático ~ la llanta|der Reifen|o pneu
+le phare (de voiture)|🔦|the headlight|el faro delantero ~ el faro|der Scheinwerfer|o farol
+le pare-brise||the windscreen ~ the windshield|el parabrisas|die Windschutzscheibe|o para-brisa ~ o para-brisas
+le rétroviseur||the rear-view mirror ~ the wing mirror|el retrovisor|der Rückspiegel|o retrovisor
+le coffre||the boot ~ the trunk|el maletero ~ la cajuela ~ el baúl|der Kofferraum|o porta-malas ~ a mala do carro
+la plaque d'immatriculation||the number plate ~ the license plate|la matrícula ~ la placa|das Nummernschild ~ das Kennzeichen|a placa do carro ~ a matrícula
+le réservoir||the fuel tank ~ the tank|el depósito de gasolina ~ el tanque|der Tank|o tanque ~ o depósito
+l'essence|⛽|the petrol ~ the gas ~ the gasoline|la gasolina ~ la nafta|das Benzin|a gasolina
+le gazole||the diesel|el gasóleo ~ el diésel|der Diesel|o diesel ~ o gasóleo
+la batterie (de voiture)|🔋|the car battery ~ the battery|la batería|die Autobatterie ~ die Batterie|a bateria
+le clignotant||the indicator ~ the turn signal|el intermitente|der Blinker|a seta ~ o pisca-pisca ~ o pisca
+le klaxon|📢|the horn|el claxon ~ la bocina|die Hupe|a buzina
+le garagiste|🧑‍🔧|the garage owner ~ the car mechanic|el mecánico de coches ~ el mecánico|der Kfz-Mechaniker ~ der Automechaniker|o mecânico de automóveis ~ o mecânico
+=Le moteur fait un bruit bizarre.|The engine is making a strange noise.|El motor hace un ruido raro.|Der Motor macht ein komisches Geräusch.|O motor está fazendo um barulho estranho.
+=Les valises sont dans le coffre.|The suitcases are in the boot.|Las maletas están en el maletero.|Die Koffer sind im Kofferraum.|As malas estão no porta-malas.
+#52|Sur la route|🛣️
+le conducteur||the driver|el conductor|der Fahrer|o motorista ~ o condutor
+le passager||the passenger|el pasajero|der Passagier ~ der Fahrgast ~ der Beifahrer|o passageiro
+le permis de conduire|🪪|the driving licence ~ the driver's license|el carné de conducir ~ el permiso de conducir ~ la licencia de conducir|der Führerschein|a carteira de motorista ~ a carta de condução
+la vitesse||the speed|la velocidad|die Geschwindigkeit|a velocidade
+l'amende||the fine|la multa|das Bußgeld ~ die Geldstrafe ~ der Strafzettel|a multa
+l'accident|💥|the accident|el accidente|der Unfall|o acidente
+la panne||the breakdown|la avería|die Panne|a pane ~ a avaria
+l'autoroute|🛣️|the motorway ~ the highway ~ the freeway|la autopista|die Autobahn|a autoestrada ~ a rodovia
+la route||the road|la carretera|die Landstraße ~ die Straße|a estrada
+le virage|↪️|the bend ~ the curve ~ the turn|la curva|die Kurve|a curva
+le péage||the toll|el peaje|die Maut ~ die Mautstelle|o pedágio ~ a portagem
+la déviation||the diversion ~ the detour|el desvío|die Umleitung|o desvio
+conduire|🚗|to drive|conducir ~ manejar|fahren ~ Auto fahren|dirigir ~ conduzir
+freiner||to brake|frenar|bremsen|frear ~ travar
+accélérer||to accelerate ~ to speed up|acelerar|beschleunigen ~ Gas geben|acelerar
+doubler (une voiture)||to overtake ~ to pass|adelantar|überholen|ultrapassar
+se garer|🅿️|to park|aparcar ~ estacionar|parken ~ einparken|estacionar
+démarrer||to start ~ to start up|arrancar|losfahren ~ starten|dar a partida ~ arrancar
+tomber en panne||to break down|averiarse ~ quedarse tirado|eine Panne haben ~ liegen bleiben|enguiçar ~ avariar
+faire le plein|⛽|to fill up ~ to fill up the tank|llenar el depósito ~ echar gasolina|volltanken ~ tanken|encher o tanque ~ encher o depósito
+=Montrez-moi votre permis de conduire.|Show me your driving licence.|Muéstreme su carné de conducir.|Zeigen Sie mir Ihren Führerschein.|Mostre-me a sua carteira de motorista.
+=Il est interdit de se garer ici.|It is forbidden to park here.|Está prohibido aparcar aquí.|Hier ist Parken verboten.|É proibido estacionar aqui.
+#53|Train et métro|🚉
+le quai|🚉|the platform|el andén|der Bahnsteig|a plataforma ~ o cais
+la voie|🛤️|the track|la vía|das Gleis|a via ~ os trilhos ~ a linha férrea
+le wagon|🚃|the carriage ~ the car ~ the coach|el vagón|der Waggon ~ der Wagen|o vagão ~ a carruagem
+la ligne (de métro)||the line|la línea|die Linie|a linha
+la correspondance||the connection ~ the change|el transbordo ~ la conexión ~ el enlace|der Anschluss ~ das Umsteigen|a conexão ~ a baldeação ~ a ligação
+le retard||the delay|el retraso|die Verspätung|o atraso
+l'horaire|🕐|the timetable ~ the schedule|el horario|der Fahrplan|o horário
+le départ|🛫|the departure|la salida ~ la partida|die Abfahrt ~ die Abreise|a partida
+l'arrivée|🛬|the arrival|la llegada|die Ankunft|a chegada
+l'aller simple||the single ticket ~ the single ~ the one-way ticket|el billete de ida ~ el billete sencillo|die einfache Fahrt ~ die Hinfahrt|a passagem só de ida ~ o bilhete de ida ~ só ida
+l'aller-retour||the return ticket ~ the return ~ the round-trip ticket|el billete de ida y vuelta ~ ida y vuelta|die Hin- und Rückfahrt ~ die Rückfahrkarte|a passagem de ida e volta ~ o bilhete de ida e volta ~ ida e volta
+le guichet|🎟️|the ticket office ~ the ticket counter|la taquilla ~ la ventanilla ~ la boletería|der Schalter ~ der Fahrkartenschalter|a bilheteria ~ a bilheteira ~ o guichê
+le contrôleur||the ticket inspector ~ the conductor|el revisor|der Schaffner ~ der Kontrolleur|o fiscal ~ o cobrador ~ o revisor
+la place (assise)|💺|the seat|el asiento ~ la plaza|der Sitzplatz ~ der Platz|o lugar ~ o assento
+la première classe||the first class|la primera clase|die erste Klasse|a primeira classe
+monter (dans un train)||to get on ~ to board|subir ~ subirse|einsteigen|embarcar ~ subir ~ entrar
+descendre (d'un train)||to get off|bajar ~ bajarse|aussteigen|descer ~ sair
+changer (de train)||to change ~ to change trains|hacer transbordo ~ cambiar|umsteigen|fazer baldeação ~ trocar de trem ~ mudar de comboio
+manquer (le train)||to miss|perder|verpassen|perder ~ perder o trem
+composter (un billet)||to validate ~ to stamp|validar ~ picar|entwerten ~ stempeln|validar ~ picar
+=Le train a dix minutes de retard.|The train is ten minutes late.|El tren lleva diez minutos de retraso.|Der Zug hat zehn Minuten Verspätung.|O trem está dez minutos atrasado.
+=Un aller-retour, s'il vous plaît.|A return ticket, please.|Un billete de ida y vuelta, por favor.|Eine Hin- und Rückfahrt, bitte.|Uma passagem de ida e volta, por favor.
+#54|L'avion|✈️
+l'aéroport|🛫|the airport|el aeropuerto|der Flughafen|o aeroporto
+la compagnie aérienne||the airline|la aerolínea ~ la compañía aérea|die Fluggesellschaft ~ die Airline|a companhia aérea
+la porte d'embarquement||the boarding gate ~ the gate|la puerta de embarque|das Gate ~ der Flugsteig|o portão de embarque ~ a porta de embarque
+la carte d'embarquement|🎫|the boarding pass ~ the boarding card|la tarjeta de embarque ~ el pase de abordar|die Bordkarte|o cartão de embarque
+le bagage|🧳|the luggage ~ the baggage|el equipaje|das Gepäck|a bagagem
+le bagage à main|💼|the hand luggage ~ the carry-on|el equipaje de mano|das Handgepäck|a bagagem de mão
+la douane|🛃|the customs|la aduana|der Zoll|a alfândega
+la sécurité||the security ~ the safety|la seguridad|die Sicherheit|a segurança
+le contrôle||the check ~ the inspection|el control|die Kontrolle|o controle ~ o controlo
+le pilote|🧑‍✈️|the pilot|el piloto|der Pilot|o piloto
+l'hôtesse de l'air||the flight attendant ~ the air hostess|la azafata ~ la auxiliar de vuelo|die Flugbegleiterin ~ die Stewardess|a aeromoça ~ a comissária de bordo ~ a hospedeira
+l'équipage||the crew|la tripulación|die Besatzung ~ die Crew|a tripulação
+le hublot||the porthole ~ the window|la ventanilla|das Bullauge ~ das Fenster|a janelinha ~ a janela
+la piste||the runway|la pista|die Landebahn ~ die Startbahn|a pista
+le décollage|🛫|the take-off ~ the takeoff|el despegue|der Start ~ der Abflug|a decolagem ~ a descolagem
+l'atterrissage|🛬|the landing|el aterrizaje|die Landung|a aterrissagem ~ o pouso ~ a aterragem
+l'escale||the stopover ~ the layover|la escala|der Zwischenstopp ~ die Zwischenlandung|a escala
+décoller|🛫|to take off|despegar|starten ~ abheben ~ abfliegen|decolar ~ descolar
+atterrir|🛬|to land|aterrizar|landen|pousar ~ aterrissar ~ aterrar
+enregistrer (un bagage)||to check in|facturar ~ registrar|einchecken ~ aufgeben|despachar ~ fazer o check-in
+=Voici mon passeport et ma carte d'embarquement.|Here are my passport and my boarding pass.|Aquí están mi pasaporte y mi tarjeta de embarque.|Hier sind mein Reisepass und meine Bordkarte.|Aqui estão o meu passaporte e o cartão de embarque.
+=L'avion décolle dans une heure.|The plane takes off in an hour.|El avión despega en una hora.|Das Flugzeug startet in einer Stunde.|O avião decola em uma hora.
+@voyage|Vacances et plein air|🧳
+#55|Partir en voyage|🗺️
+le voyage|🧳|the trip ~ the journey ~ the travel|el viaje|die Reise|a viagem
+les vacances|🏖️|the holidays ~ the holiday ~ the vacation|las vacaciones|der Urlaub ~ die Ferien|as férias
+le voyageur||the traveller ~ the traveler|el viajero|der Reisende|o viajante
+le touriste|📸|the tourist|el turista|der Tourist|o turista
+le tourisme||the tourism|el turismo|der Tourismus|o turismo
+la destination|📍|the destination|el destino|das Reiseziel ~ das Ziel|o destino
+l'agence de voyages||the travel agency|la agencia de viajes|das Reisebüro|a agência de viagens
+le guide (personne)||the guide ~ the tour guide|el guía|der Reiseführer ~ der Reiseleiter|o guia
+le visa||the visa|el visado ~ la visa|das Visum|o visto
+l'ambassade||the embassy|la embajada|die Botschaft|a embaixada
+la frontière||the border|la frontera|die Grenze|a fronteira
+à l'étranger|🌍|abroad|en el extranjero ~ al extranjero|im Ausland ~ ins Ausland|no exterior ~ no estrangeiro
+le sac à dos|🎒|the backpack ~ the rucksack|la mochila|der Rucksack|a mochila
+la carte (géographique)|🗺️|the map|el mapa|die Landkarte ~ die Karte|o mapa
+l'itinéraire||the route ~ the itinerary|el itinerario ~ la ruta|die Route ~ die Reiseroute|o itinerário ~ o roteiro
+la visite||the visit ~ the tour|la visita|der Besuch ~ die Besichtigung|a visita
+l'excursion||the excursion ~ the day trip|la excursión|der Ausflug|a excursão ~ o passeio
+le souvenir (objet)|🎁|the souvenir|el recuerdo ~ el souvenir|das Souvenir ~ das Andenken|a lembrança ~ a recordação
+la carte postale|🏞️|the postcard|la postal ~ la tarjeta postal|die Postkarte ~ die Ansichtskarte|o cartão-postal ~ o postal
+l'aventure||the adventure|la aventura|das Abenteuer|a aventura
+=Le voyageur cherche une agence de voyages.|The traveller is looking for a travel agency.|El viajero busca una agencia de viajes.|Der Reisende sucht ein Reisebüro.|O viajante procura uma agência de viagens.
+=J'envoie une carte postale à mes parents.|I am sending a postcard to my parents.|Envío una postal a mis padres.|Ich schicke meinen Eltern eine Postkarte.|Eu mando um cartão-postal para os meus pais.
+#56|L'hébergement|🛎️
+l'auberge de jeunesse||the youth hostel ~ the hostel|el albergue juvenil ~ el hostal|die Jugendherberge|o albergue ~ a pousada da juventude ~ o hostel
+le camping|🏕️|the campsite ~ the campground|el camping|der Campingplatz|o camping ~ o parque de campismo
+la tente|⛺|the tent|la tienda de campaña ~ la carpa|das Zelt|a barraca ~ a tenda
+le sac de couchage||the sleeping bag|el saco de dormir|der Schlafsack|o saco de dormir
+la réception|🛎️|the reception ~ the front desk|la recepción|die Rezeption ~ der Empfang|a recepção ~ a receção
+la chambre double||the double room|la habitación doble|das Doppelzimmer|o quarto duplo ~ o quarto de casal
+la chambre simple||the single room|la habitación individual ~ la habitación sencilla|das Einzelzimmer|o quarto individual ~ o quarto de solteiro
+la demi-pension||the half board|la media pensión|die Halbpension|a meia pensão
+le lit double||the double bed|la cama doble ~ la cama de matrimonio|das Doppelbett|a cama de casal
+la femme de ménage|🧹|the cleaning lady ~ the cleaner ~ the maid|la limpiadora ~ la mujer de la limpieza ~ la camarera de pisos|die Putzfrau ~ das Zimmermädchen|a faxineira ~ a camareira ~ a empregada de limpeza
+le séjour||the stay|la estancia ~ la estadía|der Aufenthalt|a estadia ~ a estada
+complet (hôtel)||full ~ fully booked|completo ~ lleno|ausgebucht ~ voll|lotado ~ cheio ~ completo
+disponible||available|disponible|verfügbar ~ frei|disponível
+réserver||to book ~ to reserve|reservar|reservieren ~ buchen|reservar
+annuler|❌|to cancel|cancelar ~ anular|stornieren ~ absagen|cancelar ~ anular
+séjourner||to stay|alojarse ~ quedarse ~ hospedarse|übernachten ~ sich aufhalten|hospedar-se ~ ficar ~ se hospedar
+faire sa valise|🧳|to pack ~ to pack one's suitcase|hacer la maleta|den Koffer packen ~ packen|fazer a mala ~ fazer as malas
+défaire sa valise||to unpack|deshacer la maleta|auspacken ~ den Koffer auspacken|desfazer a mala ~ desfazer as malas
+louer une voiture||to hire a car ~ to rent a car|alquilar un coche ~ alquilar un carro|ein Auto mieten|alugar um carro
+partir en vacances|🏖️|to go on holiday ~ to go on vacation|irse de vacaciones ~ ir de vacaciones|in Urlaub fahren ~ in den Urlaub fahren|sair de férias ~ ir de férias
+=Avez-vous une chambre double disponible ?|Do you have a double room available?|¿Tiene una habitación doble disponible?|Haben Sie ein Doppelzimmer frei?|Tem um quarto duplo disponível?
+=Je voudrais annuler ma réservation.|I would like to cancel my booking.|Quisiera cancelar mi reserva.|Ich möchte meine Reservierung stornieren.|Eu queria cancelar a minha reserva.
+#57|À la mer|🏖️
+le sable||the sand|la arena|der Sand|a areia
+la vague|🌊|the wave|la ola|die Welle|a onda
+le coquillage|🐚|the seashell ~ the shell|la concha|die Muschel|a concha
+le parasol|⛱️|the beach umbrella ~ the parasol ~ the sunshade|la sombrilla|der Sonnenschirm|o guarda-sol ~ o chapéu de sol
+la serviette de plage||the beach towel|la toalla de playa|das Strandtuch ~ das Badetuch|a toalha de praia
+la chaise longue||the deckchair ~ the sun lounger|la tumbona ~ la reposera|der Liegestuhl|a espreguiçadeira
+la marée||the tide|la marea|die Gezeiten ~ die Tide ~ Ebbe und Flut|a maré
+le phare (en mer)||the lighthouse|el faro|der Leuchtturm|o farol
+le port|⚓|the harbour ~ the port ~ the harbor|el puerto|der Hafen|o porto
+la côte (littoral)||the coast|la costa|die Küste|a costa ~ o litoral
+l'île|🏝️|the island|la isla|die Insel|a ilha
+la baie||the bay|la bahía|die Bucht|a baía
+la falaise||the cliff|el acantilado|die Klippe ~ die Steilküste|a falésia ~ o penhasco
+le coup de soleil||the sunburn|la quemadura de sol ~ la quemadura solar|der Sonnenbrand|a queimadura de sol ~ o escaldão
+la plongée|🤿|the diving ~ the scuba diving|el buceo ~ el submarinismo|das Tauchen|o mergulho
+nager|🏊|to swim|nadar|schwimmen|nadar
+plonger|🤿|to dive|bucear ~ zambullirse ~ tirarse de cabeza|tauchen ~ springen|mergulhar
+bronzer|☀️|to sunbathe ~ to get a tan ~ to tan|broncearse ~ tomar el sol|sich sonnen ~ braun werden|bronzear-se ~ tomar sol ~ se bronzear
+se baigner|🌊|to bathe ~ to go for a swim|bañarse|baden|tomar banho de mar ~ banhar-se ~ dar um mergulho
+le maître-nageur|🛟|the lifeguard|el socorrista ~ el salvavidas|der Rettungsschwimmer ~ der Bademeister|o salva-vidas ~ o nadador-salvador
+=Le sable est chaud et l'île est belle.|The sand is hot and the island is beautiful.|La arena está caliente y la isla es bonita.|Der Sand ist heiß und die Insel ist schön.|A areia está quente e a ilha é bonita.
+=J'ai pris un coup de soleil.|I got sunburnt.|Me he quemado con el sol.|Ich habe einen Sonnenbrand bekommen.|Peguei uma queimadura de sol.
+#58|Randonnée et montagne|🥾
+la randonnée|🥾|the hike ~ the hiking|el senderismo ~ la caminata ~ la excursión a pie|die Wanderung ~ das Wandern|a caminhada ~ a trilha
+le sentier|🛤️|the path ~ the trail|el sendero|der Pfad ~ der Wanderweg|a trilha ~ o trilho ~ a vereda
+le sommet|🏔️|the summit ~ the top ~ the peak|la cima ~ la cumbre|der Gipfel|o topo ~ o cume
+la vallée||the valley|el valle|das Tal|o vale
+le refuge||the mountain hut ~ the shelter|el refugio|die Berghütte ~ die Hütte|o abrigo ~ o refúgio
+la boussole|🧭|the compass|la brújula|der Kompass|a bússola
+la gourde||the water bottle ~ the flask|la cantimplora|die Trinkflasche ~ die Feldflasche|o cantil
+la grotte||the cave|la cueva|die Höhle|a caverna ~ a gruta
+la cascade||the waterfall|la cascada ~ la catarata|der Wasserfall|a cachoeira ~ a cascata ~ a queda-d'água
+le lac|🏞️|the lake|el lago|der See|o lago
+le glacier||the glacier|el glaciar|der Gletscher|a geleira ~ o glaciar
+le feu de camp|🔥|the campfire|la hoguera ~ la fogata|das Lagerfeuer|a fogueira
+la corde d'escalade|🧗|the climbing rope|la cuerda de escalada|das Kletterseil|a corda de escalada
+l'altitude||the altitude|la altitud ~ la altura|die Höhenlage ~ die Höhe|a altitude
+grimper|🧗|to climb|trepar ~ escalar|klettern|escalar ~ trepar
+camper|🏕️|to camp ~ to go camping|acampar|zelten ~ campen|acampar
+marcher|🚶|to walk|caminar ~ andar|gehen ~ laufen|andar ~ caminhar
+se reposer|😌|to rest ~ to have a rest|descansar|sich ausruhen|descansar
+le plein air||the open air ~ the outdoors|el aire libre|die frische Luft ~ das Freie|o ar livre
+l'air||the air|el aire|die Luft|o ar
+=Le sentier monte jusqu'au sommet.|The path goes up to the summit.|El sendero sube hasta la cima.|Der Pfad führt bis zum Gipfel.|A trilha sobe até o topo.
+=Nous allons camper près du lac.|We are going to camp near the lake.|Vamos a acampar cerca del lago.|Wir werden in der Nähe des Sees zelten.|Vamos acampar perto do lago.
+@nature|Nature et plantes|🌿
+#59|Les paysages|🏞️
+la nature|🌿|the nature|la naturaleza|die Natur|a natureza
+le paysage|🏞️|the landscape ~ the scenery|el paisaje|die Landschaft|a paisagem
+la forêt|🌲|the forest|el bosque|der Wald|a floresta
+la campagne|🌾|the countryside|el campo|das Land|o campo ~ o interior
+la rivière||the river|el río|der Fluss|o rio
+l'océan|🌊|the ocean|el océano|der Ozean|o oceano
+le désert|🏜️|the desert|el desierto|die Wüste|o deserto
+la colline||the hill|la colina ~ el cerro|der Hügel|a colina ~ o morro
+le champ|🌾|the field|el campo de cultivo ~ el campo|das Feld ~ der Acker|a plantação ~ o campo
+la prairie||the meadow|el prado ~ la pradera|die Wiese|o prado ~ a campina
+le rocher|🪨|the rock|la roca ~ la peña|der Felsen ~ der Fels|a rocha ~ o rochedo
+la pierre||the stone|la piedra|der Stein|a pedra
+la terre (le sol)||the soil ~ the earth ~ the ground|la tierra ~ el suelo|die Erde ~ der Boden|a terra ~ o solo
+la boue||the mud|el barro ~ el lodo|der Schlamm ~ der Matsch|a lama
+l'étang|🦆|the pond|el estanque|der Teich|a lagoa ~ o lago pequeno
+le ruisseau||the stream ~ the brook ~ the creek|el arroyo ~ el riachuelo|der Bach|o riacho ~ o ribeiro
+la source||the spring|el manantial|die Quelle|a nascente
+le volcan|🌋|the volcano|el volcán|der Vulkan|o vulcão
+la jungle|🌴|the jungle|la selva ~ la jungla|der Dschungel ~ der Urwald|a selva
+le bord de l'eau||the waterside ~ the water's edge|la orilla|das Ufer|a margem ~ a beira
+=La rivière traverse la forêt.|The river runs through the forest.|El río atraviesa el bosque.|Der Fluss fließt durch den Wald.|O rio atravessa a floresta.
+=Le volcan est encore actif.|The volcano is still active.|El volcán todavía está activo.|Der Vulkan ist noch aktiv.|O vulcão ainda está ativo.
+#60|Les plantes|🌷
+la plante|🪴|the plant|la planta|die Pflanze|a planta
+la feuille (d'arbre)|🍃|the leaf|la hoja|das Blatt|a folha
+la branche||the branch|la rama|der Ast ~ der Zweig|o galho ~ o ramo
+le tronc|🪵|the trunk|el tronco|der Stamm ~ der Baumstamm|o tronco
+la racine||the root|la raíz|die Wurzel|a raiz
+la graine|🌱|the seed|la semilla|der Samen|a semente
+l'herbe||the grass|la hierba ~ el pasto|das Gras|a grama ~ a relva ~ a erva
+la mousse (plante)||the moss|el musgo|das Moos|o musgo
+le buisson||the bush|el arbusto|der Busch ~ der Strauch|o arbusto
+la haie||the hedge|el seto|die Hecke|a cerca viva ~ a sebe
+la rose|🌹|the rose|la rosa|die Rose|a rosa
+la tulipe|🌷|the tulip|el tulipán|die Tulpe|a tulipa
+le tournesol|🌻|the sunflower|el girasol|die Sonnenblume|o girassol
+la marguerite|🌼|the daisy|la margarita|das Gänseblümchen ~ die Margerite|a margarida
+l'orchidée||the orchid|la orquídea|die Orchidee|a orquídea
+la lavande|🪻|the lavender|la lavanda|der Lavendel|a lavanda ~ a alfazema
+le cactus|🌵|the cactus|el cactus|der Kaktus|o cacto
+le bouquet|💐|the bouquet ~ the bunch of flowers|el ramo de flores ~ el ramo|der Blumenstrauß ~ der Strauß|o buquê ~ o ramo de flores
+l'épine||the thorn|la espina|der Dorn|o espinho
+le pétale||the petal|el pétalo|das Blütenblatt|a pétala
+=La plante a de grandes feuilles.|The plant has big leaves.|La planta tiene hojas grandes.|Die Pflanze hat große Blätter.|A planta tem folhas grandes.
+=Elle a reçu un bouquet de roses.|She received a bouquet of roses.|Ha recibido un ramo de rosas.|Sie hat einen Rosenstrauß bekommen.|Ela recebeu um buquê de rosas.
+#61|Arbres et jardinage|🌳
+le chêne|🌳|the oak ~ the oak tree|el roble|die Eiche|o carvalho
+le sapin|🎄|the fir tree ~ the fir|el abeto|die Tanne|o abeto
+le pin|🌲|the pine ~ the pine tree|el pino|die Kiefer ~ die Pinie|o pinheiro
+le bouleau||the birch ~ the birch tree|el abedul|die Birke|a bétula
+le palmier|🌴|the palm tree ~ the palm|la palmera|die Palme|a palmeira
+l'olivier|🫒|the olive tree|el olivo|der Olivenbaum|a oliveira
+le pommier|🍎|the apple tree|el manzano|der Apfelbaum|a macieira
+la vigne|🍇|the vine|la vid ~ la viña|die Weinrebe ~ der Weinstock|a videira ~ a vinha
+le jardinier|🧑‍🌾|the gardener|el jardinero|der Gärtner|o jardineiro
+la pelle||the shovel ~ the spade|la pala|die Schaufel|a pá
+le râteau||the rake|el rastrillo|der Rechen ~ die Harke|o ancinho
+l'arrosoir||the watering can|la regadera|die Gießkanne|o regador
+la tondeuse||the lawnmower ~ the lawn mower|el cortacésped ~ la cortadora de césped|der Rasenmäher|o cortador de grama ~ o corta-relva
+la pelouse||the lawn|el césped|der Rasen|o gramado ~ o relvado
+le pot de fleurs|🪴|the flowerpot ~ the flower pot|la maceta ~ el tiesto|der Blumentopf|o vaso de flores ~ o vaso de planta
+la récolte|🌾|the harvest|la cosecha|die Ernte|a colheita
+planter|🌱|to plant|plantar|pflanzen|plantar
+arroser|💧|to water|regar|gießen|regar
+cueillir||to pick|recoger ~ coger|pflücken|colher ~ apanhar
+pousser (grandir)|🌱|to grow|crecer|wachsen|crescer
+=Le jardinier plante un pommier.|The gardener is planting an apple tree.|El jardinero planta un manzano.|Der Gärtner pflanzt einen Apfelbaum.|O jardineiro planta uma macieira.
+=N'oublie pas d'arroser les plantes.|Don't forget to water the plants.|No olvides regar las plantas.|Vergiss nicht, die Pflanzen zu gießen.|Não se esqueça de regar as plantas.
+@animaux|Les animaux|🐾
+#62|À la ferme|🐄
+l'animal|🐾|the animal|el animal|das Tier|o animal
+la vache|🐄|the cow|la vaca|die Kuh|a vaca
+le taureau|🐂|the bull|el toro|der Stier ~ der Bulle|o touro
+le cheval|🐎|the horse|el caballo|das Pferd|o cavalo
+le cochon|🐖|the pig|el cerdo ~ el chancho ~ el puerco|das Schwein|o porco
+le mouton|🐑|the sheep|la oveja|das Schaf|a ovelha
+la chèvre|🐐|the goat|la cabra|die Ziege|a cabra
+la poule|🐔|the hen|la gallina|die Henne ~ das Huhn|a galinha
+le coq|🐓|the rooster ~ the cock ~ the cockerel|el gallo|der Hahn|o galo
+le poussin|🐥|the chick|el pollito ~ el polluelo|das Küken|o pintinho ~ o pinto
+le canard|🦆|the duck|el pato|die Ente|o pato
+l'oie|🪿|the goose|el ganso ~ la oca|die Gans|o ganso
+l'âne|🫏|the donkey|el burro ~ el asno|der Esel|o burro ~ o asno
+le lapin|🐇|the rabbit|el conejo|das Kaninchen|o coelho
+la ferme|🏡|the farm|la granja|der Bauernhof|a fazenda ~ a quinta
+l'agriculteur|🧑‍🌾|the farmer|el agricultor ~ el granjero|der Landwirt ~ der Bauer|o agricultor ~ o fazendeiro
+l'étable||the cowshed ~ the stable ~ the barn|el establo|der Stall|o estábulo ~ o curral
+le troupeau||the herd ~ the flock|el rebaño|die Herde|o rebanho
+le foin||the hay|el heno|das Heu|o feno
+le blé|🌾|the wheat|el trigo|der Weizen|o trigo
+=La vache et le cheval mangent de l'herbe.|The cow and the horse are eating grass.|La vaca y el caballo comen hierba.|Die Kuh und das Pferd fressen Gras.|A vaca e o cavalo comem grama.
+=L'agriculteur nourrit les canards et les oies.|The farmer feeds the ducks and the geese.|El agricultor da de comer a los patos y a los gansos.|Der Landwirt füttert die Enten und die Gänse.|O agricultor alimenta os patos e os gansos.
+#63|Animaux sauvages|🦁
+le lion|🦁|the lion|el león|der Löwe|o leão
+le tigre|🐅|the tiger|el tigre|der Tiger|o tigre
+l'éléphant|🐘|the elephant|el elefante|der Elefant|o elefante
+la girafe|🦒|the giraffe|la jirafa|die Giraffe|a girafa
+le singe|🐒|the monkey|el mono|der Affe|o macaco
+l'ours|🐻|the bear|el oso|der Bär|o urso
+le loup|🐺|the wolf|el lobo|der Wolf|o lobo
+le renard|🦊|the fox|el zorro|der Fuchs|a raposa
+le zèbre|🦓|the zebra|la cebra|das Zebra|a zebra
+le rhinocéros|🦏|the rhinoceros ~ the rhino|el rinoceronte|das Nashorn|o rinoceronte
+l'hippopotame|🦛|the hippopotamus ~ the hippo|el hipopótamo|das Nilpferd ~ das Flusspferd|o hipopótamo
+le crocodile|🐊|the crocodile|el cocodrilo|das Krokodil|o crocodilo
+le serpent|🐍|the snake|la serpiente ~ la culebra|die Schlange|a cobra ~ a serpente
+le kangourou|🦘|the kangaroo|el canguro|das Känguru|o canguru
+le chameau|🐪|the camel|el camello|das Kamel|o camelo
+le gorille|🦍|the gorilla|el gorila|der Gorilla|o gorila
+le léopard|🐆|the leopard|el leopardo|der Leopard|o leopardo
+le panda|🐼|the panda|el panda|der Panda|o panda
+le lézard|🦎|the lizard|el lagarto ~ la lagartija|die Eidechse|o lagarto
+la proie||the prey|la presa|die Beute|a presa
+=Le lion dort sous l'arbre.|The lion is sleeping under the tree.|El león duerme debajo del árbol.|Der Löwe schläft unter dem Baum.|O leão dorme embaixo da árvore.
+=Attention, il y a un serpent !|Careful, there is a snake!|¡Cuidado, hay una serpiente!|Vorsicht, da ist eine Schlange!|Cuidado, tem uma cobra!
+#64|Dans les bois et au jardin|🦔
+le cerf|🦌|the deer ~ the stag|el ciervo ~ el venado|der Hirsch|o veado ~ o cervo
+le sanglier|🐗|the wild boar ~ the boar|el jabalí|das Wildschwein|o javali
+l'écureuil|🐿️|the squirrel|la ardilla|das Eichhörnchen|o esquilo
+le lièvre||the hare|la liebre|der Hase|a lebre
+le hérisson|🦔|the hedgehog|el erizo|der Igel|o ouriço
+la chauve-souris|🦇|the bat|el murciélago|die Fledermaus|o morcego
+la souris (animal)|🐁|the mouse|el ratón|die Maus|o camundongo ~ o rato
+le rat|🐀|the rat|la rata|die Ratte|o rato ~ a ratazana
+la grenouille|🐸|the frog|la rana|der Frosch|a rã
+la tortue|🐢|the turtle ~ the tortoise|la tortuga|die Schildkröte|a tartaruga
+l'escargot|🐌|the snail|el caracol|die Schnecke|o caracol
+la taupe||the mole|el topo|der Maulwurf|a toupeira
+le castor|🦫|the beaver|el castor|der Biber|o castor
+la loutre|🦦|the otter|la nutria|der Otter ~ der Fischotter|a lontra
+l'aigle|🦅|the eagle|el águila|der Adler|a águia
+le hibou|🦉|the owl|el búho|die Eule ~ der Uhu|a coruja ~ o mocho
+le pigeon|🐦|the pigeon|la paloma ~ el pichón|die Taube|o pombo
+le moineau||the sparrow|el gorrión|der Spatz ~ der Sperling|o pardal
+l'hirondelle||the swallow|la golondrina|die Schwalbe|a andorinha
+le nid|🪺|the nest|el nido|das Nest|o ninho
+=Un écureuil monte dans l'arbre.|A squirrel is climbing up the tree.|Una ardilla sube al árbol.|Ein Eichhörnchen klettert auf den Baum.|Um esquilo sobe na árvore.
+=Le hibou chasse la nuit.|The owl hunts at night.|El búho caza de noche.|Die Eule jagt nachts.|A coruja caça à noite.
+#65|Oiseaux et mer|🐬
+le perroquet|🦜|the parrot|el loro ~ el papagayo|der Papagei|o papagaio
+le cygne|🦢|the swan|el cisne|der Schwan|o cisne
+le pingouin|🐧|the penguin|el pingüino|der Pinguin|o pinguim
+la mouette||the seagull ~ the gull|la gaviota|die Möwe|a gaivota
+la cigogne||the stork|la cigüeña|der Storch|a cegonha
+le corbeau|🐦‍⬛|the crow ~ the raven|el cuervo|der Rabe ~ die Krähe|o corvo
+le paon|🦚|the peacock|el pavo real|der Pfau|o pavão
+l'autruche||the ostrich|el avestruz|der Strauß|o avestruz ~ a avestruz
+le flamant rose|🦩|the flamingo|el flamenco|der Flamingo|o flamingo
+la baleine|🐋|the whale|la ballena|der Wal|a baleia
+le dauphin|🐬|the dolphin|el delfín|der Delfin|o golfinho
+le requin|🦈|the shark|el tiburón|der Hai|o tubarão
+le phoque|🦭|the seal|la foca|die Robbe ~ der Seehund|a foca
+la pieuvre|🐙|the octopus|el pulpo|der Krake ~ der Oktopus ~ der Tintenfisch|o polvo
+la méduse|🪼|the jellyfish|la medusa|die Qualle|a água-viva ~ a medusa ~ a alforreca
+le crabe|🦀|the crab|el cangrejo|die Krabbe ~ der Krebs|o caranguejo ~ o siri
+l'étoile de mer||the starfish|la estrella de mar|der Seestern|a estrela-do-mar
+le poisson rouge|🐠|the goldfish|el pez de colores ~ el pez dorado|der Goldfisch|o peixinho dourado ~ o peixe-dourado
+le corail|🪸|the coral|el coral|die Koralle|o coral
+la nageoire||the fin|la aleta|die Flosse|a barbatana ~ a nadadeira
+=Le perroquet répète tout ce que je dis.|The parrot repeats everything I say.|El loro repite todo lo que digo.|Der Papagei wiederholt alles, was ich sage.|O papagaio repete tudo o que eu digo.
+=Nous avons vu un dauphin et une baleine.|We saw a dolphin and a whale.|Vimos un delfín y una ballena.|Wir haben einen Delfin und einen Wal gesehen.|Vimos um golfinho e uma baleia.
+#66|Petites bêtes et corps des animaux|🐝
+l'insecte|🐛|the insect|el insecto|das Insekt|o inseto
+la fourmi|🐜|the ant|la hormiga|die Ameise|a formiga
+l'abeille|🐝|the bee|la abeja|die Biene|a abelha
+la guêpe||the wasp|la avispa|die Wespe|a vespa
+la mouche|🪰|the fly|la mosca|die Fliege|a mosca
+le moustique|🦟|the mosquito|el mosquito ~ el zancudo|die Mücke ~ die Stechmücke|o mosquito ~ o pernilongo
+le papillon|🦋|the butterfly|la mariposa|der Schmetterling|a borboleta
+l'araignée|🕷️|the spider|la araña|die Spinne|a aranha
+la coccinelle|🐞|the ladybird ~ the ladybug|la mariquita|der Marienkäfer|a joaninha
+la sauterelle|🦗|the grasshopper|el saltamontes|die Heuschrecke ~ der Grashüpfer|o gafanhoto
+le ver|🪱|the worm|el gusano ~ la lombriz|der Wurm|a minhoca ~ o verme
+le cafard|🪳|the cockroach|la cucaracha|die Kakerlake|a barata
+le scorpion|🦂|the scorpion|el escorpión ~ el alacrán|der Skorpion|o escorpião
+la queue (d'un animal)||the tail|la cola ~ el rabo|der Schwanz|o rabo ~ a cauda
+la patte|🐾|the paw ~ the leg|la pata|die Pfote ~ das Bein|a pata
+la plume (d'oiseau)|🪶|the feather|la pluma|die Feder|a pena
+le bec||the beak|el pico|der Schnabel|o bico
+la griffe||the claw|la garra ~ la uña|die Kralle|a garra
+la fourrure||the fur|el pelaje ~ la piel|das Fell ~ der Pelz|o pelo ~ a pele
+l'aile|🪽|the wing|el ala|der Flügel|a asa
+=L'abeille fait du miel.|The bee makes honey.|La abeja hace miel.|Die Biene macht Honig.|A abelha faz mel.
+=Le chat a de longues griffes.|The cat has long claws.|El gato tiene garras largas.|Die Katze hat lange Krallen.|O gato tem garras compridas.
+#67|Animaux de compagnie|🐕
+l'animal de compagnie|🐕|the pet|la mascota|das Haustier|o animal de estimação
+le chiot|🐶|the puppy|el cachorro|der Welpe|o filhote de cachorro ~ o cachorrinho
+le chaton|🐱|the kitten|el gatito|das Kätzchen|o gatinho
+le hamster|🐹|the hamster|el hámster|der Hamster|o hamster
+le cochon d'Inde||the guinea pig|la cobaya ~ el conejillo de Indias ~ el cuy|das Meerschweinchen|o porquinho-da-índia
+l'aquarium||the aquarium ~ the fish tank|el acuario|das Aquarium|o aquário
+la cage||the cage|la jaula|der Käfig|a gaiola
+la laisse|🦮|the lead ~ the leash|la correa|die Leine|a coleira ~ a guia ~ a trela
+la niche||the kennel ~ the doghouse|la caseta ~ la caseta del perro|die Hundehütte|a casinha de cachorro ~ a casota
+les croquettes||the dry food ~ the kibble ~ the pet food|el pienso ~ las croquetas|das Trockenfutter|a ração
+le vétérinaire|🩺|the vet ~ the veterinarian|el veterinario|der Tierarzt|o veterinário
+le zoo|🦒|the zoo|el zoo ~ el zoológico|der Zoo|o zoológico ~ o jardim zoológico
+aboyer|🐕|to bark|ladrar|bellen|latir ~ ladrar
+miauler|🐈|to meow ~ to miaow|maullar|miauen|miar
+mordre||to bite|morder|beißen|morder
+piquer (insecte)|🐝|to sting ~ to bite|picar|stechen|picar
+nourrir||to feed|alimentar ~ dar de comer|füttern ~ ernähren|alimentar ~ dar de comer
+caresser||to stroke ~ to pet|acariciar|streicheln|fazer carinho ~ acariciar
+sauvage||wild|salvaje|wild|selvagem
+domestique||domestic|doméstico|häuslich ~ zahm|doméstico
+=Nous avons un hamster dans une cage.|We have a hamster in a cage.|Tenemos un hámster en una jaula.|Wir haben einen Hamster in einem Käfig.|Temos um hamster numa gaiola.
+=Ce chien aboie mais ne mord pas.|This dog barks but does not bite.|Este perro ladra pero no muerde.|Dieser Hund bellt, aber er beißt nicht.|Este cachorro late, mas não morde.

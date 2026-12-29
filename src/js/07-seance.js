@@ -22,6 +22,7 @@ const Seance = {
   fermer() {
     clearTimeout(this.minuteur); Voix.stop(); Jeux.arreter && Jeux.arreter(); const a = this.a; this.a = null; $('#seance').hidden = true; $('#seance').innerHTML = ''; document.body.classList.remove('fige');
     if (a && a.type === 'lecon' && !a.fini && a.i > 0 && E.langues[a.langue]) { E.langues[a.langue].encours = { lecon: a.lecon, titre: a.titre, type: 'lecon', exos: a.exos, i: a.i, total: a.total, bons: a.bons, notes: a.notes, rates: a.rates, sec: a.sec, vus: a.vus }; }
+    if (a && a.type === 'serie' && !a.fini && a.i > 0 && E.langues[a.langue]) { const o = {}; ['type', 'serie', 'voie', 'cles', 'titre', 'retour', 'exos', 'i', 'total', 'bons', 'notes', 'rates', 'sec', 'vus'].forEach(x => { o[x] = a[x]; }); E.langues[a.langue].encserie = o; }
     if (a && !a.fini && a.sec > 20) noterActivite({ s: Math.round(a.sec - (a.secNote || 0)) }); else sauver();
   },
   exo() { return this.a.exos[this.a.i]; },
@@ -63,23 +64,24 @@ const Seance = {
       const l = t.lecons[a.lecon] || { n: 0, s: 0 }; t.lecons[a.lecon] = { f: Date.now(), n: l.n + 1, s: Math.max(l.s, pct) };
       neufs = ajouterMots(cours().lecons[a.lecon].items.map(i => i.k)); a.rates.forEach(k => { const m = t.mots[k]; if (m && m.n > 1) { m.n = Math.max(1, m.n - 1); m.du = numJour() + 1; } }); t.encours = null;
       noterActivite({ l: 1, s: sec, ok: a.bons, ko: a.notes - a.bons });
-    } else if (a.type === 'revision') noterActivite({ r: 1, s: sec, ok: a.bons, ko: a.notes - a.bons });
+    } else if (a.type === 'serie') { neufs = ajouterMots(a.cles); if (t.encserie && t.encserie.serie === a.serie) t.encserie = null; noterActivite({ l: 1, s: sec, ok: a.bons, ko: a.notes - a.bons }); }
+    else if (a.type === 'revision') noterActivite({ r: 1, s: sec, ok: a.bons, ko: a.notes - a.bons });
     else if (a.type === 'regle') { t.notes[a.note] = Math.max(t.notes[a.note] || 0, pct); noterActivite({ a: 1, s: sec }); }
     else noterActivite({ a: 1, s: sec });
     a.neufs = neufs; a.badges = verifierBadges(); bip('fin'); this.bilan();
   },
   bilan() {
     const a = this.a, s = $('#seance'), obj = E.objectif, sem = seancesSemaine(), se = serie(), D = cours();
-    const cles = a.type === 'lecon' ? D.lecons[a.lecon].items.map(i => i.k) : [...new Set(Object.keys(a.vus))];
-    const titre = a.type === 'lecon' ? (a.pct === 100 ? 'Leçon sans faute !' : 'Leçon terminée') : (a.type === 'revision' ? 'Révision terminée' : 'C\'est fait !');
-    const suiv = a.type === 'lecon' ? prochaineLecon() : null, ligne = cles.map(k => { const m = motDe(k); if (!m) return ''; const rate = a.rates.includes(k); return '<li class="' + (rate ? 'rate' : '') + '">' + btnSon(m.t) + '<div>' + cib(m.t) + '<span class="trad">' + fr(m.fr) + '</span></div>' + (rate ? '<span class="puce">à revoir</span>' : '') + '</li>'; }).join('');
+    const lec = a.type === 'lecon' || a.type === 'serie', cles = a.type === 'lecon' ? D.lecons[a.lecon].items.map(i => i.k) : (a.type === 'serie' ? a.cles : [...new Set(Object.keys(a.vus))]);
+    const titre = a.type === 'lecon' ? (a.pct === 100 ? 'Leçon sans faute !' : 'Leçon terminée') : (a.type === 'serie' ? a.cles.filter(k => !motDe(k).phrase).length + (a.pct === 100 ? ' mots sans faute !' : ' mots de plus') : a.type === 'revision' ? 'Révision terminée' : 'C\'est fait !');
+    const suiv = a.type === 'lecon' ? prochaineLecon() : null, sser = a.type === 'serie' ? (etatSerie(a.serie).suite >= 0 ? a.serie : prochaineSerie(a.voie === 'theme' ? SM.series[a.serie].theme : null)) : null, ligne = cles.map(k => { const m = motDe(k); if (!m) return ''; const rate = a.rates.includes(k); return '<li class="' + (rate ? 'rate' : '') + '">' + btnSon(m.t) + '<div>' + cib(m.t) + '<span class="trad">' + fr(m.fr) + '</span></div>' + (rate ? '<span class="puce">à revoir</span>' : '') + '</li>'; }).join('');
     s.innerHTML = '<div class="s-tete"><button class="rond nu" data-a="finSeance" aria-label="Fermer">' + ic('fermer') + '</button><span></span></div><div class="s-corps bilan"><div class="bulle-fin"><p class="b-score">' + a.pct + '\u00A0%</p><p>de bonnes réponses du premier coup</p></div><h1>' + fr(titre) + '</h1>' +
       '<p class="doux">' + (a.neufs ? fr(pluriel(a.neufs, 'nouvelle entrée rejoint', 'nouvelles entrées rejoignent') + ' ton vocabulaire. Première révision demain.') : (a.type === 'revision' ? 'Les mots réussis reviendront plus tard, les autres dès demain.' : '')) + '</p>' +
-      (a.type === 'lecon' || a.type === 'revision' ? '<div class="deux"><div><b>' + sem + ' sur ' + obj + '</b><span>séances cette semaine</span><div class="barre fine"><i style="width:' + Math.min(100, 100 * sem / obj) + '%"></i></div></div><div><b>' + pluriel(se, 'jour', 'jours') + '</b><span>de suite</span></div></div>' : '') +
+      (lec || a.type === 'revision' ? '<div class="deux"><div><b>' + sem + ' sur ' + obj + '</b><span>séances cette semaine</span><div class="barre fine"><i style="width:' + Math.min(100, 100 * sem / obj) + '%"></i></div></div><div><b>' + pluriel(se, 'jour', 'jours') + '</b><span>de suite</span></div></div>' : '') +
       (a.badges || []).map(b => '<div class="badge-neuf"><span class="em">' + b[3] + '</span><div><b>' + fr(b[1]) + '</b><span>' + fr(b[2]) + '</span></div></div>').join('') + (a.extra || '') +
-      (cles.length ? '<h2 class="petit">' + (a.type === 'lecon' ? 'Ce que tu sais dire maintenant' : 'Travaillé dans cette séance') + '</h2><ul class="liste-mots">' + ligne + '</ul>' : '') + '</div><div class="s-pied pile">' +
+      (cles.length ? '<h2 class="petit">' + (lec ? 'Ce que tu sais dire maintenant' : 'Travaillé dans cette séance') + '</h2><ul class="liste-mots">' + ligne + '</ul>' : '') + '</div><div class="s-pied pile">' +
       (a.rates.length ? '<button class="btn creux" data-a="revoirErreurs">Reprendre ' + (a.rates.length > 1 ? 'mes ' + a.rates.length + ' erreurs' : 'mon erreur') + '</button>' : '') +
-      (suiv ? '<button class="btn plein" data-a="lecon" data-n="' + suiv + '" data-direct="1">Leçon suivante</button>' : '<button class="btn plein" data-a="finSeance">Terminer</button>') + '</div>'; soigner(s);
+      (suiv ? '<button class="btn plein" data-a="lecon" data-n="' + suiv + '" data-direct="1">Leçon suivante</button>' : (sser ? '<button class="btn plein" data-a="jouerSerie" data-n="' + sser + '">Encore ' + nbSuite(sser) + ' mots : ' + fr(bas1(SM.series[sser].titre)) + '</button>' : '<button class="btn plein" data-a="finSeance">Terminer</button>')) + '</div>'; soigner(s);
   }
 };
 

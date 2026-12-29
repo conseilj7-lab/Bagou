@@ -1,0 +1,603 @@
+@temps|Temps et météo|⏰
+#68|Mois et saisons|📅
+janvier||January|enero|Januar|janeiro
+février||February|febrero|Februar|fevereiro
+mars||March|marzo|März|março
+avril||April|abril|April|abril
+mai||May|mayo|Mai|maio
+juin||June|junio|Juni|junho
+juillet||July|julio|Juli|julho
+août||August|agosto|August|agosto
+septembre||September|septiembre|September|setembro
+octobre||October|octubre|Oktober|outubro
+novembre||November|noviembre|November|novembro
+décembre||December|diciembre|Dezember|dezembro
+le printemps|🌸|the spring|la primavera|der Frühling ~ das Frühjahr|a primavera
+l'été|☀️|the summer|el verano|der Sommer|o verão
+l'automne|🍂|the autumn ~ the fall|el otoño|der Herbst|o outono
+l'hiver|⛄|the winter|el invierno|der Winter|o inverno
+la saison||the season|la estación del año ~ la estación|die Jahreszeit|a estação do ano ~ a estação
+le mois|📅|the month|el mes|der Monat|o mês
+l'année||the year|el año|das Jahr|o ano
+le siècle||the century|el siglo|das Jahrhundert|o século
+=Les cours commencent en septembre.|Classes start in September.|Las clases empiezan en septiembre.|Der Unterricht beginnt im September.|As aulas começam em setembro.
+=En hiver, il fait froid.|In winter, it is cold.|En invierno hace frío.|Im Winter ist es kalt.|No inverno faz frio.
+#69|Les moments|⏳
+la seconde||the second|el segundo|die Sekunde|o segundo
+la minute||the minute|el minuto|die Minute|o minuto
+l'heure|🕐|the hour|la hora|die Stunde|a hora
+la demi-heure||the half hour ~ half an hour|la media hora ~ media hora|die halbe Stunde|a meia hora ~ meia hora
+le quart d'heure||the quarter of an hour ~ quarter of an hour|el cuarto de hora ~ un cuarto de hora|die Viertelstunde|os quinze minutos ~ quinze minutos ~ o quarto de hora
+le jour|🌞|the day|el día|der Tag|o dia
+la nuit|🌃|the night|la noche|die Nacht|a noite
+la semaine||the week|la semana|die Woche|a semana
+le week-end||the weekend|el fin de semana|das Wochenende|o fim de semana ~ o final de semana
+midi|🕛|noon ~ midday|el mediodía|der Mittag|o meio-dia
+minuit|🌑|midnight|la medianoche|die Mitternacht|a meia-noite
+l'aube||the dawn ~ the daybreak|el amanecer ~ el alba|die Morgendämmerung|o amanhecer ~ a alvorada ~ a aurora
+le lever du soleil|🌅|the sunrise|la salida del sol|der Sonnenaufgang|o nascer do sol
+le coucher du soleil|🌇|the sunset|la puesta de sol ~ el atardecer|der Sonnenuntergang|o pôr do sol
+le calendrier|🗓️|the calendar|el calendario|der Kalender|o calendário
+la date||the date|la fecha|das Datum|a data
+le moment||the moment|el momento|der Moment ~ der Augenblick|o momento
+le passé||the past|el pasado|die Vergangenheit|o passado
+le présent||the present|el presente|die Gegenwart|o presente
+l'avenir|🔮|the future|el futuro|die Zukunft|o futuro
+=Je reviens dans un quart d'heure.|I will be back in a quarter of an hour.|Vuelvo en un cuarto de hora.|Ich bin in einer Viertelstunde zurück.|Volto em quinze minutos.
+=Quelle est la date aujourd'hui ?|What is the date today?|¿Qué fecha es hoy?|Welches Datum haben wir heute?|Qual é a data de hoje?
+#70|Quand ?|🕰️
+tôt||early|temprano ~ pronto|früh|cedo
+tard||late|tarde|spät|tarde
+déjà||already|ya|schon ~ bereits|já
+encore||still ~ again|todavía ~ aún ~ otra vez|noch ~ wieder|ainda ~ de novo
+parfois||sometimes|a veces|manchmal|às vezes
+rarement||rarely ~ seldom|rara vez ~ raramente|selten|raramente
+d'habitude||usually|normalmente ~ por lo general|normalerweise ~ gewöhnlich|geralmente ~ normalmente ~ de costume
+récemment||recently|recientemente ~ hace poco|vor Kurzem ~ kürzlich ~ neulich|recentemente
+tout de suite|⚡|right away ~ immediately ~ straight away|enseguida ~ ahora mismo|sofort ~ gleich|imediatamente ~ agora mesmo ~ já
+soudain||suddenly|de repente|plötzlich|de repente
+d'abord||first ~ first of all|primero|zuerst ~ zunächst|primeiro ~ em primeiro lugar
+ensuite||then ~ next|luego ~ después|dann ~ danach|em seguida ~ então ~ depois
+enfin||finally ~ at last|por fin ~ finalmente|endlich ~ schließlich|enfim ~ finalmente
+pendant||during|durante|während|durante
+depuis||since|desde ~ desde hace|seit|desde ~ há
+jusqu'à||until ~ up to|hasta|bis|até
+longtemps||a long time ~ for a long time|mucho tiempo|lange|muito tempo ~ por muito tempo
+après-demain||the day after tomorrow|pasado mañana|übermorgen|depois de amanhã
+avant-hier||the day before yesterday|anteayer ~ antes de ayer ~ antier|vorgestern|anteontem
+une fois||once ~ one time|una vez|einmal|uma vez
+=Je me lève tôt, mais il se lève tard.|I get up early, but he gets up late.|Me levanto temprano, pero él se levanta tarde.|Ich stehe früh auf, aber er steht spät auf.|Eu levanto cedo, mas ele levanta tarde.
+=J'habite ici depuis longtemps.|I have been living here for a long time.|Vivo aquí desde hace mucho tiempo.|Ich wohne schon lange hier.|Moro aqui há muito tempo.
+#71|La météo|⛈️
+la météo|🌦️|the weather forecast ~ the weather|el pronóstico del tiempo ~ el tiempo|der Wetterbericht ~ die Wettervorhersage|a previsão do tempo
+le temps (qu'il fait)||the weather|el tiempo ~ el clima|das Wetter|o tempo
+le nuage|☁️|the cloud|la nube|die Wolke|a nuvem
+l'orage|⛈️|the thunderstorm|la tormenta|das Gewitter|a trovoada ~ a tempestade
+l'éclair|⚡|the lightning ~ the flash of lightning|el relámpago ~ el rayo|der Blitz|o relâmpago ~ o raio
+le tonnerre||the thunder|el trueno|der Donner|o trovão
+la grêle||the hail|el granizo|der Hagel|o granizo
+le brouillard|🌫️|the fog|la niebla|der Nebel|o nevoeiro ~ a neblina
+la tempête|🌪️|the storm|la tempestad ~ el temporal|der Sturm|a tempestade ~ o temporal
+l'arc-en-ciel|🌈|the rainbow|el arcoíris ~ el arco iris|der Regenbogen|o arco-íris
+le gel|❄️|the frost|la helada ~ la escarcha|der Frost|a geada
+la chaleur|🥵|the heat|el calor|die Hitze ~ die Wärme|o calor
+le froid|🥶|the cold weather ~ the cold|el frío|die Kälte|o frio
+la température|🌡️|the temperature|la temperatura|die Temperatur|a temperatura
+le degré||the degree|el grado|der Grad|o grau
+l'humidité||the humidity ~ the damp|la humedad|die Feuchtigkeit|a umidade ~ a humidade
+la sécheresse|🏜️|the drought|la sequía|die Dürre ~ die Trockenheit|a seca
+l'inondation||the flood|la inundación|die Überschwemmung ~ das Hochwasser|a inundação ~ a enchente ~ a cheia
+l'ombre|⛱️|the shade ~ the shadow|la sombra|der Schatten|a sombra
+le climat||the climate|el clima|das Klima|o clima
+=La météo annonce un orage.|The forecast says there will be a thunderstorm.|El pronóstico anuncia una tormenta.|Der Wetterbericht sagt ein Gewitter voraus.|A previsão anuncia uma trovoada.
+=Il fait trente degrés à l'ombre.|It is thirty degrees in the shade.|Hace treinta grados a la sombra.|Es sind dreißig Grad im Schatten.|Faz trinta graus à sombra.
+#72|Quel temps fait-il ?|🌤️
+ensoleillé|☀️|sunny|soleado|sonnig|ensolarado ~ soalheiro
+nuageux|☁️|cloudy|nublado|bewölkt|nublado
+pluvieux|🌧️|rainy|lluvioso|regnerisch|chuvoso
+venteux|💨|windy|ventoso|windig|ventoso
+chaud||hot ~ warm|caliente ~ caluroso ~ cálido|heiß ~ warm|quente
+froid (adjectif)||cold|frío|kalt|frio
+tiède||lukewarm ~ tepid|tibio|lauwarm|morno
+humide||humid ~ damp|húmedo|feucht|úmido ~ húmido
+glissant|⛸️|slippery|resbaladizo|rutschig ~ glatt|escorregadio
+pleuvoir|🌧️|to rain|llover|regnen|chover
+neiger|🌨️|to snow|nevar|schneien|nevar
+geler|🧊|to freeze|helar|frieren ~ gefrieren|gelar ~ congelar
+briller|✨|to shine|brillar|scheinen ~ glänzen|brilhar
+fondre|🫠|to melt|derretirse ~ fundirse|schmelzen|derreter
+souffler|🌬️|to blow|soplar|blasen ~ wehen|soprar
+la goutte|💧|the drop|la gota|der Tropfen|a gota
+la flaque d'eau||the puddle|el charco|die Pfütze|a poça ~ a poça de água
+le flocon de neige|❄️|the snowflake|el copo de nieve|die Schneeflocke|o floco de neve
+le bonhomme de neige|⛄|the snowman|el muñeco de nieve|der Schneemann|o boneco de neve
+le ciel|🌌|the sky|el cielo|der Himmel|o céu
+=Demain, le temps sera ensoleillé et chaud.|Tomorrow the weather will be sunny and hot.|Mañana el tiempo será soleado y caluroso.|Morgen wird das Wetter sonnig und heiß.|Amanhã o tempo vai estar ensolarado e quente.
+=La neige fond au soleil.|Snow melts in the sun.|La nieve se derrite al sol.|Der Schnee schmilzt in der Sonne.|A neve derrete ao sol.
+@nombres|Nombres, formes et couleurs|🔢
+#73|Compter plus loin|🔢
+zéro|0️⃣|zero|cero|null|zero
+treize||thirteen|trece|dreizehn|treze
+quatorze||fourteen|catorce|vierzehn|catorze ~ quatorze
+quinze||fifteen|quince|fünfzehn|quinze
+seize||sixteen|dieciséis|sechzehn|dezesseis ~ dezasseis
+dix-sept||seventeen|diecisiete|siebzehn|dezessete ~ dezassete
+dix-huit||eighteen|dieciocho|achtzehn|dezoito
+dix-neuf||nineteen|diecinueve|neunzehn|dezenove ~ dezanove
+quarante||forty|cuarenta|vierzig|quarenta
+soixante||sixty|sesenta|sechzig|sessenta
+soixante-dix||seventy|setenta|siebzig|setenta
+quatre-vingts||eighty|ochenta|achtzig|oitenta
+quatre-vingt-dix||ninety|noventa|neunzig|noventa
+un million||a million ~ one million|un millón|eine Million|um milhão
+un milliard||a billion ~ one billion|mil millones|eine Milliarde|um bilhão ~ mil milhões
+premier|🥇|first|primero|erster ~ erste|primeiro
+deuxième|🥈|second|segundo|zweiter ~ zweite|segundo
+troisième|🥉|third|tercero|dritter ~ dritte|terceiro
+dernier||last|último|letzter ~ letzte|último
+suivant||next ~ following|siguiente ~ próximo|nächster ~ nächste|seguinte ~ próximo
+=Le livre a quarante pages.|The book has forty pages.|El libro tiene cuarenta páginas.|Das Buch hat vierzig Seiten.|O livro tem quarenta páginas.
+=C'est la première fois et la dernière.|This is the first time and the last.|Es la primera vez y la última.|Das ist das erste und das letzte Mal.|É a primeira vez e a última.
+#74|Les quantités|⚖️
+beaucoup||a lot ~ much ~ many|mucho|viel|muito
+peu||little ~ few ~ not much|poco|wenig|pouco
+assez||enough|bastante ~ suficiente|genug|bastante ~ suficiente
+plusieurs||several|varios|mehrere|vários
+quelques||a few ~ some|algunos ~ unos|einige ~ ein paar|alguns
+chaque||each ~ every|cada|jeder ~ jede ~ jedes|cada
+tout||everything ~ all|todo|alles|tudo ~ todo
+rien||nothing|nada|nichts|nada
+la moitié|🌗|the half ~ half|la mitad|die Hälfte|a metade
+le quart||the quarter|el cuarto ~ la cuarta parte|das Viertel|o quarto ~ a quarta parte
+le double||the double|el doble|das Doppelte|o dobro
+la douzaine|🥚|the dozen|la docena|das Dutzend|a dúzia
+le kilo||the kilo ~ the kilogram|el kilo|das Kilo|o quilo
+le gramme||the gram|el gramo|das Gramm|o grama
+le litre||the litre ~ the liter|el litro|der Liter|o litro
+le mètre||the metre ~ the meter|el metro|der Meter|o metro
+le kilomètre||the kilometre ~ the kilometer|el kilómetro|der Kilometer|o quilômetro ~ o quilómetro
+le centimètre|📏|the centimetre ~ the centimeter|el centímetro|der Zentimeter|o centímetro
+la tonne||the ton ~ the tonne|la tonelada|die Tonne|a tonelada
+la paire|🧦|the pair|el par|das Paar|o par
+=Il y a assez de place pour plusieurs personnes.|There is enough room for several people.|Hay bastante sitio para varias personas.|Es ist genug Platz für mehrere Personen.|Há bastante lugar para várias pessoas.
+=Je voudrais un kilo de tomates.|I would like a kilo of tomatoes.|Quisiera un kilo de tomates.|Ich möchte ein Kilo Tomaten.|Eu queria um quilo de tomates.
+#75|Calculer|🧮
+le nombre||the number|el número|die Zahl ~ die Anzahl|o número
+le chiffre|🔢|the figure ~ the digit|la cifra|die Ziffer|o algarismo ~ a cifra
+le calcul|🧮|the calculation|el cálculo|die Rechnung ~ die Berechnung|o cálculo
+la somme|➕|the sum|la suma|die Summe|a soma
+la différence|➖|the difference|la diferencia|der Unterschied ~ die Differenz|a diferença
+le pourcentage|💯|the percentage|el porcentaje|der Prozentsatz|a porcentagem ~ a percentagem
+le total||the total|el total|die Gesamtsumme|o total
+la moyenne||the average|la media ~ el promedio|der Durchschnitt|a média
+le résultat||the result|el resultado|das Ergebnis|o resultado
+plus|➕|more ~ plus|más|mehr ~ plus|mais
+moins|➖|less ~ minus|menos|weniger ~ minus|menos
+égal|🟰|equal|igual|gleich|igual
+compter||to count|contar|zählen|contar
+additionner|➕|to add up|sumar|addieren ~ zusammenzählen|somar
+soustraire|➖|to subtract|restar|abziehen ~ subtrahieren|subtrair
+multiplier|✖️|to multiply|multiplicar|multiplizieren ~ malnehmen|multiplicar
+diviser|➗|to divide|dividir|teilen ~ dividieren|dividir
+peser|⚖️|to weigh|pesar|wiegen|pesar
+augmenter|📈|to increase|aumentar|erhöhen ~ steigen ~ zunehmen|aumentar
+diminuer|📉|to decrease ~ to reduce|disminuir|sinken ~ abnehmen ~ verringern|diminuir
+=Le résultat du calcul est faux.|The result of the calculation is wrong.|El resultado del cálculo es incorrecto.|Das Ergebnis der Rechnung ist falsch.|O resultado do cálculo está errado.
+=Les prix augmentent chaque année.|Prices increase every year.|Los precios aumentan cada año.|Die Preise steigen jedes Jahr.|Os preços aumentam todos os anos.
+#76|Formes et dimensions|📐
+la forme||the shape|la forma|die Form|a forma
+le cercle|⭕|the circle|el círculo|der Kreis|o círculo
+le carré|🟦|the square|el cuadrado|das Quadrat|o quadrado
+le triangle|🔺|the triangle|el triángulo|das Dreieck|o triângulo
+le rectangle||the rectangle|el rectángulo|das Rechteck|o retângulo
+la ligne (trait)|➖|the straight line ~ the line|la línea|der Strich ~ die Linie|a linha
+le point|⚫|the dot ~ the point|el punto|der Punkt|o ponto
+l'angle|📐|the angle|el ángulo|der Winkel|o ângulo
+le cube|🧊|the cube|el cubo|der Würfel|o cubo
+la boule|🔵|the ball ~ the sphere|la bola|die Kugel|a bola ~ a esfera
+la longueur||the length|la longitud ~ el largo|die Länge|o comprimento
+la largeur||the width|el ancho ~ la anchura|die Breite|a largura
+la hauteur|📏|the height|la altura|die Höhe|a altura
+la profondeur||the depth|la profundidad|die Tiefe|a profundidade
+la taille (dimension)||the size|el tamaño|die Größe|o tamanho
+rond|🔴|round|redondo|rund|redondo
+plat (sans relief)||flat|plano ~ llano|flach|plano ~ liso
+pointu||pointed ~ sharp|puntiagudo|spitz|pontudo ~ pontiagudo
+droit||straight|recto|gerade|reto ~ direito
+la croix|❌|the cross|la cruz|das Kreuz|a cruz
+=Dessine un cercle et un triangle.|Draw a circle and a triangle.|Dibuja un círculo y un triángulo.|Zeichne einen Kreis und ein Dreieck.|Desenhe um círculo e um triângulo.
+=Quelle est la hauteur de cette tour ?|What is the height of this tower?|¿Cuál es la altura de esta torre?|Wie hoch ist dieser Turm?|Qual é a altura desta torre?
+#77|Les couleurs|🎨
+la couleur|🎨|the colour ~ the color|el color|die Farbe|a cor
+orange (couleur)|🟠|orange|naranja ~ anaranjado|orange|laranja ~ cor de laranja
+rose (couleur)|🩷|pink|rosa ~ rosado|rosa ~ pink|rosa ~ cor-de-rosa
+violet|🟣|purple|morado ~ violeta|lila ~ violett|roxo ~ violeta
+marron|🟤|brown|marrón ~ café|braun|marrom ~ castanho
+gris|🩶|grey ~ gray|gris|grau|cinza ~ cinzento
+beige||beige|beige ~ beis|beige|bege
+doré|🏆|golden ~ gold|dorado|golden|dourado
+argenté|🥈|silver ~ silvery|plateado|silbern|prateado
+turquoise||turquoise|turquesa|türkis|turquesa
+bleu marine|🔵|navy blue ~ navy|azul marino|dunkelblau ~ marineblau|azul-marinho
+bleu ciel|🩵|light blue ~ sky blue|celeste ~ azul claro|hellblau|azul-claro ~ azul-celeste
+clair|💡|light ~ bright|claro|hell|claro
+foncé||dark|oscuro|dunkel|escuro
+vif (couleur)||bright ~ vivid|vivo ~ intenso|leuchtend ~ kräftig|vivo ~ vibrante
+transparent||transparent ~ see-through|transparente|durchsichtig ~ transparent|transparente
+coloré|🌈|colourful ~ colorful|colorido|bunt ~ farbig|colorido
+noir et blanc|🏁|black and white|blanco y negro|schwarz-weiß ~ schwarzweiß|preto e branco
+la nuance||the shade ~ the nuance|el matiz ~ el tono|der Farbton ~ die Nuance|o tom ~ a nuance ~ a tonalidade
+colorier|🖍️|to colour in ~ to color ~ to color in|colorear|ausmalen|colorir ~ pintar
+=J'aime le rose et le violet.|I like pink and purple.|Me gustan el rosa y el morado.|Ich mag Rosa und Lila.|Eu gosto de rosa e de roxo.
+=Elle porte une robe bleu ciel.|She is wearing a light blue dress.|Lleva un vestido celeste.|Sie trägt ein hellblaues Kleid.|Ela está usando um vestido azul-claro.
+@ecole|École et études|🎓
+#78|À l'école|🏫
+l'école|🏫|the school|la escuela ~ el colegio|die Schule|a escola ~ o colégio
+la crèche|👶|the nursery ~ the daycare|la guardería|die Kinderkrippe ~ die Kita|a creche
+l'école primaire||the primary school ~ the elementary school|la escuela primaria|die Grundschule|a escola primária ~ o ensino fundamental
+le collège||the middle school ~ the secondary school|el instituto ~ la escuela secundaria|die Mittelschule|o ginásio ~ o ensino fundamental ~ a escola secundária
+le lycée||the high school ~ the sixth form|el bachillerato ~ el liceo|das Gymnasium|o ensino médio ~ o liceu ~ o colegial
+l'université|🎓|the university|la universidad|die Universität ~ die Uni|a universidade ~ a faculdade
+la salle de classe||the classroom|el aula ~ la clase ~ el salón de clases|das Klassenzimmer|a sala de aula
+l'élève|🧑‍🎓|the pupil ~ the student|el alumno|der Schüler|o aluno
+l'étudiant||the student ~ the university student|el estudiante|der Student|o estudante
+le professeur|🧑‍🏫|the teacher ~ the professor|el profesor|der Lehrer ~ der Professor|o professor
+le maître (d'école)||the schoolteacher ~ the primary school teacher|el maestro|der Grundschullehrer|o professor primário ~ o mestre
+la récréation||the break ~ the recess ~ the playtime|el recreo|die große Pause ~ die Schulpause|o recreio
+la cantine|🍽️|the canteen ~ the cafeteria|el comedor escolar ~ la cafetería|die Mensa ~ die Kantine|a cantina ~ o refeitório
+la rentrée||the start of the school year ~ the beginning of the school year|la vuelta al cole ~ la vuelta a clases|der Schulanfang ~ der Schulbeginn|a volta às aulas ~ o início das aulas
+le cours||the lesson ~ the class ~ the course|la clase ~ el curso|der Unterricht ~ die Unterrichtsstunde ~ der Kurs|a aula ~ o curso
+les devoirs|📝|the homework|los deberes ~ la tarea|die Hausaufgaben|o dever de casa ~ a lição de casa ~ os trabalhos de casa
+l'exercice||the exercise|el ejercicio|die Übung|o exercício
+la note|💯|the mark ~ the grade|la nota ~ la calificación|die Note|a nota
+l'examen|📝|the exam ~ the test|el examen|die Prüfung|a prova ~ o exame
+le camarade de classe||the classmate|el compañero de clase|der Klassenkamerad ~ der Mitschüler|o colega de turma ~ o colega de classe
+=L'élève pose une question au professeur.|The pupil asks the teacher a question.|El alumno hace una pregunta al profesor.|Der Schüler stellt dem Lehrer eine Frage.|O aluno faz uma pergunta ao professor.
+=J'ai une bonne note à l'examen.|I got a good mark in the exam.|Tengo una buena nota en el examen.|Ich habe eine gute Note in der Prüfung.|Tirei uma nota boa na prova.
+#79|Les fournitures|✏️
+le crayon|✏️|the pencil|el lápiz|der Bleistift|o lápis
+le stylo|🖊️|the pen|el bolígrafo ~ la pluma ~ la lapicera|der Kugelschreiber ~ der Stift ~ der Kuli|a caneta
+le cahier|📓|the notebook ~ the exercise book|el cuaderno|das Heft|o caderno
+le papier|📄|the paper|el papel|das Papier|o papel
+la feuille (de papier)|📄|the sheet of paper ~ the sheet|la hoja de papel ~ la hoja|das Blatt Papier ~ das Blatt|a folha de papel ~ a folha
+la gomme||the rubber ~ the eraser|la goma ~ la goma de borrar ~ el borrador|der Radiergummi|a borracha
+la règle (objet)|📏|the ruler|la regla|das Lineal|a régua
+le taille-crayon||the pencil sharpener ~ the sharpener|el sacapuntas|der Spitzer ~ der Bleistiftspitzer|o apontador ~ o afia-lápis
+le cartable|🎒|the school bag ~ the schoolbag|la mochila escolar ~ la cartera ~ la mochila|der Schulranzen ~ die Schultasche|a mochila escolar ~ a pasta escolar
+la trousse||the pencil case|el estuche|das Federmäppchen ~ das Mäppchen ~ die Federtasche|o estojo
+le classeur|🗂️|the binder ~ the folder|la carpeta de anillas ~ el archivador ~ la carpeta|der Ordner|o fichário ~ o dossiê
+le feutre|🖍️|the felt-tip pen ~ the marker|el rotulador ~ el marcador|der Filzstift|a canetinha ~ o marcador
+le crayon de couleur|🖍️|the coloured pencil ~ the colored pencil ~ the crayon|el lápiz de color|der Buntstift|o lápis de cor
+la craie||the chalk|la tiza|die Kreide|o giz
+le tableau (de classe)|🧑‍🏫|the board ~ the blackboard ~ the whiteboard|la pizarra ~ el pizarrón|die Tafel|o quadro-negro ~ a lousa ~ o quadro
+le dictionnaire|📖|the dictionary|el diccionario|das Wörterbuch|o dicionário
+la calculatrice|🧮|the calculator|la calculadora|der Taschenrechner|a calculadora
+le ruban adhésif||the sticky tape ~ the tape ~ the Scotch tape|la cinta adhesiva ~ el celo|das Klebeband ~ der Tesafilm|a fita adesiva ~ a fita-cola
+l'agrafeuse||the stapler|la grapadora ~ la engrapadora|der Hefter ~ der Tacker|o grampeador ~ o agrafador
+le trombone|📎|the paper clip ~ the paperclip|el clip ~ el sujetapapeles|die Büroklammer|o clipe ~ o clipe de papel
+=Prenez un stylo et une feuille.|Take a pen and a sheet of paper.|Tomad un bolígrafo y una hoja.|Nehmt einen Stift und ein Blatt.|Peguem uma caneta e uma folha.
+=Le professeur écrit au tableau.|The teacher writes on the board.|El profesor escribe en la pizarra.|Der Lehrer schreibt an die Tafel.|O professor escreve no quadro.
+#80|Étudier|📚
+apprendre||to learn|aprender|lernen|aprender
+étudier|📚|to study|estudiar|studieren ~ lernen|estudar
+enseigner|🧑‍🏫|to teach|enseñar|unterrichten ~ lehren|ensinar
+lire|📖|to read|leer|lesen|ler
+écrire|✍️|to write|escribir|schreiben|escrever
+répéter|🔁|to repeat|repetir|wiederholen|repetir
+expliquer||to explain|explicar|erklären|explicar
+corriger||to correct|corregir|korrigieren ~ verbessern|corrigir
+réussir (un examen)||to pass|aprobar|bestehen|passar ~ ser aprovado
+échouer||to fail|suspender ~ fracasar ~ reprobar|scheitern ~ durchfallen|fracassar ~ reprovar ~ ser reprovado
+s'entraîner||to practise ~ to practice ~ to train|practicar ~ entrenar|üben ~ trainieren|treinar ~ praticar
+traduire||to translate|traducir|übersetzen|traduzir
+épeler|🔤|to spell|deletrear|buchstabieren|soletrar
+résoudre||to solve|resolver|lösen|resolver
+souligner||to underline|subrayar|unterstreichen|sublinhar
+copier||to copy|copiar|kopieren ~ abschreiben|copiar
+apprendre par cœur||to learn by heart ~ to memorize|aprender de memoria ~ memorizar|auswendig lernen|decorar ~ aprender de cor
+le diplôme|🎓|the diploma ~ the degree|el diploma ~ el título|das Diplom ~ der Abschluss|o diploma
+la bourse (d'études)||the scholarship ~ the grant|la beca|das Stipendium|a bolsa de estudos ~ a bolsa
+le progrès|📈|the progress|el progreso|der Fortschritt|o progresso
+=J'apprends à lire et à écrire en portugais.|I am learning to read and write in Portuguese.|Aprendo a leer y a escribir en portugués.|Ich lerne, auf Portugiesisch zu lesen und zu schreiben.|Estou aprendendo a ler e a escrever em português.
+=Peux-tu traduire ce texte ?|Can you translate this text?|¿Puedes traducir este texto?|Kannst du diesen Text übersetzen?|Você pode traduzir este texto?
+#81|Les matières|🧪
+la matière (scolaire)||the subject|la asignatura ~ la materia|das Schulfach ~ das Fach|a matéria ~ a disciplina
+les mathématiques|➗|the mathematics ~ the maths ~ the math|las matemáticas|die Mathematik ~ Mathe|a matemática
+l'histoire|🏛️|the history|la historia|die Geschichte|a história
+la géographie|🌍|the geography|la geografía|die Erdkunde ~ die Geografie|a geografia
+la biologie|🧬|the biology|la biología|die Biologie|a biologia
+la chimie|⚗️|the chemistry|la química|die Chemie|a química
+la physique|⚛️|the physics|la física|die Physik|a física
+la philosophie||the philosophy|la filosofía|die Philosophie|a filosofia
+la littérature|📚|the literature|la literatura|die Literatur|a literatura
+l'informatique|💻|the computer science ~ the computing ~ the IT|la informática|die Informatik|a informática
+la langue étrangère|🗣️|the foreign language|la lengua extranjera ~ el idioma extranjero|die Fremdsprache|a língua estrangeira
+l'éducation physique|🤸|the physical education ~ the PE|la educación física|der Sportunterricht|a educação física
+la recherche|🔎|the research|la investigación|die Forschung|a pesquisa ~ a investigação
+la théorie||the theory|la teoría|die Theorie|a teoria
+le laboratoire|🧪|the laboratory ~ the lab|el laboratorio|das Labor|o laboratório
+la conférence|🎤|the lecture ~ the conference|la conferencia|der Vortrag ~ die Konferenz|a palestra ~ a conferência
+le stage||the internship ~ the work placement|las prácticas ~ la pasantía|das Praktikum|o estágio
+l'éducation||the education|la educación|die Bildung ~ die Erziehung|a educação
+le thème||the topic ~ the theme|el tema|das Thema|o tema
+la médecine|⚕️|the medicine|la medicina|die Medizin|a medicina
+=Ma matière préférée est la biologie.|My favourite subject is biology.|Mi asignatura favorita es la biología.|Mein Lieblingsfach ist Biologie.|Minha matéria preferida é biologia.
+=Elle fait un stage dans un laboratoire.|She is doing an internship in a laboratory.|Hace unas prácticas en un laboratorio.|Sie macht ein Praktikum in einem Labor.|Ela faz um estágio num laboratório.
+#82|Les mots et les textes|📝
+le mot||the word|la palabra|das Wort|a palavra
+la phrase||the sentence|la frase ~ la oración|der Satz|a frase
+la lettre (de l'alphabet)|🔠|the letter of the alphabet ~ the letter|la letra|der Buchstabe|a letra
+l'alphabet|🔤|the alphabet|el alfabeto ~ el abecedario|das Alphabet|o alfabeto
+le verbe||the verb|el verbo|das Verb|o verbo
+le nom (en grammaire)||the noun|el sustantivo|das Nomen ~ das Substantiv|o substantivo
+l'adjectif||the adjective|el adjetivo|das Adjektiv|o adjetivo
+la grammaire||the grammar|la gramática|die Grammatik|a gramática
+l'orthographe||the spelling|la ortografía|die Rechtschreibung|a ortografia
+le vocabulaire||the vocabulary|el vocabulario|der Wortschatz|o vocabulário
+la traduction||the translation|la traducción|die Übersetzung|a tradução
+l'accent||the accent|el acento|der Akzent|o sotaque ~ o acento
+la virgule||the comma|la coma|das Komma|a vírgula
+la page|📄|the page|la página|die Seite|a página
+le chapitre||the chapter|el capítulo|das Kapitel|o capítulo
+le titre||the title|el título|der Titel|o título
+le texte||the text|el texto|der Text|o texto
+le résumé||the summary|el resumen|die Zusammenfassung|o resumo
+la question|❓|the question|la pregunta|die Frage|a pergunta
+la réponse||the answer|la respuesta|die Antwort|a resposta
+=Ce mot a cinq lettres.|This word has five letters.|Esta palabra tiene cinco letras.|Dieses Wort hat fünf Buchstaben.|Esta palavra tem cinco letras.
+=Je ne connais pas la réponse à cette question.|I don't know the answer to this question.|No sé la respuesta a esta pregunta.|Ich weiß die Antwort auf diese Frage nicht.|Não sei a resposta a esta pergunta.
+@travail|Travail et métiers|💼
+#83|Les métiers|👷
+le métier|💼|the profession ~ the trade ~ the occupation|la profesión ~ el oficio|der Beruf|a profissão
+l'avocat (métier)|🧑‍⚖️|the lawyer|el abogado|der Rechtsanwalt ~ der Anwalt|o advogado
+le juge|⚖️|the judge|el juez|der Richter|o juiz
+l'ingénieur|👷|the engineer|el ingeniero|der Ingenieur|o engenheiro
+l'architecte|📐|the architect|el arquitecto|der Architekt|o arquiteto
+le comptable|🧮|the accountant|el contable ~ el contador|der Buchhalter|o contador ~ o contabilista
+le secrétaire||the secretary|el secretario|der Sekretär|o secretário
+le journaliste|📰|the journalist|el periodista|der Journalist|o jornalista
+le policier|👮|the police officer ~ the policeman|el policía|der Polizist|o policial ~ o polícia
+le pompier|🧑‍🚒|the firefighter ~ the fireman|el bombero|der Feuerwehrmann|o bombeiro
+le soldat|🪖|the soldier|el soldado|der Soldat|o soldado
+le facteur|📮|the postman ~ the mailman ~ the postal worker|el cartero|der Briefträger ~ der Postbote|o carteiro
+le boulanger|🥖|the baker|el panadero|der Bäcker|o padeiro
+le boucher|🔪|the butcher|el carnicero|der Metzger ~ der Fleischer|o açougueiro ~ o talhante
+le vendeur|🛍️|the salesperson ~ the shop assistant ~ the salesman|el vendedor ~ el dependiente|der Verkäufer|o vendedor
+le caissier||the cashier|el cajero|der Kassierer|o caixa ~ o operador de caixa
+le mécanicien|🧑‍🔧|the mechanic|el mecánico|der Mechaniker|o mecânico
+le plombier|🔧|the plumber|el fontanero ~ el plomero|der Klempner|o encanador ~ o canalizador
+l'électricien|💡|the electrician|el electricista|der Elektriker|o eletricista
+le menuisier|🪚|the carpenter ~ the joiner|el carpintero|der Tischler ~ der Schreiner|o carpinteiro ~ o marceneiro
+=Le comptable travaille avec l'avocat.|The accountant works with the lawyer.|El contable trabaja con el abogado.|Der Buchhalter arbeitet mit dem Rechtsanwalt.|O contador trabalha com o advogado.
+=Il faut appeler le plombier.|We need to call the plumber.|Hay que llamar al fontanero.|Man muss den Klempner rufen.|É preciso chamar o encanador.
+#84|D'autres métiers|🎨
+l'artiste|🎨|the artist|el artista|der Künstler|o artista
+l'acteur|🎭|the actor|el actor|der Schauspieler|o ator
+le chanteur|🧑‍🎤|the singer|el cantante|der Sänger|o cantor
+le musicien|🎻|the musician|el músico|der Musiker|o músico
+l'écrivain|✍️|the writer|el escritor|der Schriftsteller|o escritor
+le peintre|🖌️|the painter|el pintor|der Maler|o pintor
+le photographe|📷|the photographer|el fotógrafo|der Fotograf|o fotógrafo
+le danseur|🕺|the dancer|el bailarín|der Tänzer|o dançarino ~ o bailarino
+le scientifique|🧑‍🔬|the scientist|el científico|der Wissenschaftler|o cientista
+le programmeur|🧑‍💻|the programmer ~ the developer|el programador|der Programmierer|o programador
+le psychologue||the psychologist|el psicólogo|der Psychologe|o psicólogo
+le traducteur||the translator|el traductor|der Übersetzer|o tradutor
+le pêcheur|🎣|the fisherman|el pescador|der Fischer ~ der Angler|o pescador
+le maçon|🧱|the bricklayer ~ the builder ~ the mason|el albañil|der Maurer|o pedreiro
+l'ouvrier|👷|the worker ~ the labourer|el obrero|der Arbeiter|o operário ~ o trabalhador
+le couturier|🧵|the tailor ~ the dressmaker|el sastre ~ el modisto|der Schneider|o alfaiate ~ o costureiro
+l'assistant||the assistant|el asistente ~ el ayudante|der Assistent|o assistente
+le chauffeur|🚕|the chauffeur ~ the driver|el chófer ~ el chofer|der Chauffeur ~ der Fahrer|o chofer ~ o motorista
+le garde du corps|🕴️|the bodyguard|el guardaespaldas|der Leibwächter ~ der Bodyguard|o guarda-costas ~ o segurança
+l'enseignant|🧑‍🏫|the educator ~ the teacher|el docente|die Lehrkraft|o docente
+=L'écrivain et le photographe préparent un livre.|The writer and the photographer are preparing a book.|El escritor y el fotógrafo preparan un libro.|Der Schriftsteller und der Fotograf machen ein Buch.|O escritor e o fotógrafo preparam um livro.
+=Mon oncle est maçon.|My uncle is a bricklayer.|Mi tío es albañil.|Mein Onkel ist Maurer.|Meu tio é pedreiro.
+#85|L'entreprise|🏢
+l'entreprise|🏢|the company ~ the business ~ the firm|la empresa ~ la compañía|das Unternehmen ~ die Firma|a empresa
+l'usine|🏭|the factory|la fábrica|die Fabrik|a fábrica
+le chef||the boss|el jefe|der Chef|o chefe
+le directeur||the director ~ the manager|el director|der Direktor ~ der Leiter|o diretor
+l'employé||the employee|el empleado|der Angestellte ~ der Mitarbeiter|o empregado ~ o funcionário
+l'employeur||the employer|el empleador|der Arbeitgeber|o empregador
+l'équipe||the team|el equipo|das Team ~ die Mannschaft|a equipe ~ a equipa ~ o time
+le siège social||the head office ~ the headquarters|la sede central ~ la sede|der Hauptsitz ~ der Firmensitz|a sede
+le fournisseur||the supplier|el proveedor|der Lieferant|o fornecedor
+le concurrent||the competitor|el competidor|der Konkurrent|o concorrente
+le produit|📦|the product|el producto|das Produkt|o produto
+la production||the production|la producción|die Produktion|a produção
+le projet||the project|el proyecto|das Projekt|o projeto
+la stratégie|♟️|the strategy|la estrategia|die Strategie|a estratégia
+le bénéfice|📈|the profit|el beneficio ~ la ganancia|der Gewinn|o lucro
+la perte|📉|the loss|la pérdida|der Verlust|a perda ~ o prejuízo
+le budget||the budget|el presupuesto|das Budget ~ der Haushalt|o orçamento
+le commerce||the trade ~ the commerce|el comercio|der Handel|o comércio
+l'industrie|🏭|the industry|la industria|die Industrie|a indústria
+le service||the service|el servicio|der Service ~ die Dienstleistung|o serviço
+=Le chef présente le projet à l'équipe.|The boss presents the project to the team.|El jefe presenta el proyecto al equipo.|Der Chef stellt dem Team das Projekt vor.|O chefe apresenta o projeto à equipe.
+=L'entreprise a fait un bénéfice cette année.|The company made a profit this year.|La empresa ha tenido beneficios este año.|Das Unternehmen hat dieses Jahr Gewinn gemacht.|A empresa teve lucro este ano.
+#86|Trouver un emploi|📄
+l'emploi||the job ~ the employment|el empleo|die Stelle ~ der Arbeitsplatz ~ der Job|o emprego
+le chômage||the unemployment|el desempleo ~ el paro|die Arbeitslosigkeit|o desemprego
+au chômage||unemployed ~ out of work|desempleado ~ en paro|arbeitslos|desempregado
+le CV|📄|the CV ~ the résumé ~ the resume|el currículum ~ el currículo|der Lebenslauf|o currículo
+la lettre de motivation||the cover letter|la carta de presentación|das Anschreiben ~ das Motivationsschreiben|a carta de apresentação
+la candidature||the application|la solicitud de empleo ~ la candidatura|die Bewerbung|a candidatura
+le candidat||the candidate ~ the applicant|el candidato|der Bewerber ~ der Kandidat|o candidato
+l'entretien d'embauche||the job interview ~ the interview|la entrevista de trabajo|das Vorstellungsgespräch ~ das Bewerbungsgespräch|a entrevista de emprego
+la formation||the training|la formación|die Ausbildung ~ die Fortbildung|a formação ~ o treinamento
+la compétence||the skill|la competencia ~ la habilidad|die Kompetenz ~ die Fähigkeit|a competência ~ a habilidade
+la carrière||the career|la carrera|die Karriere ~ die Laufbahn|a carreira
+l'avancement||the promotion|el ascenso|die Beförderung|a promoção
+la retraite|🧓|the retirement|la jubilación|der Ruhestand ~ die Rente|a aposentadoria ~ a reforma
+le retraité||the pensioner ~ the retiree|el jubilado|der Rentner|o aposentado ~ o reformado
+la grève|✊|the strike|la huelga ~ el paro|der Streik|a greve
+le syndicat||the trade union ~ the union ~ the labor union|el sindicato|die Gewerkschaft|o sindicato
+embaucher||to hire ~ to employ ~ to recruit|contratar|einstellen|contratar ~ empregar
+licencier||to dismiss ~ to fire ~ to lay off|despedir|entlassen ~ kündigen|demitir ~ despedir
+démissionner||to resign ~ to quit|dimitir ~ renunciar|kündigen|pedir demissão ~ demitir-se
+postuler||to apply|solicitar ~ postularse|sich bewerben|candidatar-se ~ se candidatar
+=J'ai un entretien d'embauche demain.|I have a job interview tomorrow.|Mañana tengo una entrevista de trabajo.|Ich habe morgen ein Vorstellungsgespräch.|Tenho uma entrevista de emprego amanhã.
+=Mon père est à la retraite.|My father is retired.|Mi padre está jubilado.|Mein Vater ist in Rente.|Meu pai está aposentado.
+#87|Au bureau|🖨️
+l'imprimante|🖨️|the printer|la impresora|der Drucker|a impressora
+la photocopie||the photocopy|la fotocopia|die Fotokopie ~ die Kopie|a fotocópia ~ o xerox
+le dossier|📁|the file ~ the folder|el expediente ~ la carpeta|die Akte ~ die Mappe|a pasta ~ o dossiê
+le document|📃|the document|el documento|das Dokument|o documento
+le rapport||the report|el informe ~ el reporte|der Bericht|o relatório
+le courrier|📬|the mail ~ the post|el correo ~ la correspondencia|die Post|a correspondência ~ o correio
+l'enveloppe|✉️|the envelope|el sobre|der Umschlag ~ der Briefumschlag|o envelope
+le timbre||the stamp|el sello ~ la estampilla ~ el timbre|die Briefmarke|o selo
+la signature|✍️|the signature|la firma|die Unterschrift|a assinatura
+l'agenda|📅|the diary ~ the planner|la agenda|der Terminkalender|a agenda
+la tâche|✅|the task|la tarea|die Aufgabe|a tarefa
+le délai|⏳|the deadline ~ the time limit|el plazo ~ la fecha límite|die Frist|o prazo
+la présentation|📊|the presentation|la presentación|die Präsentation|a apresentação
+le télétravail|🏠|the remote work ~ the teleworking ~ working from home|el teletrabajo|das Homeoffice ~ die Heimarbeit|o teletrabalho ~ o home office ~ o trabalho remoto
+les heures supplémentaires||the overtime|las horas extra ~ las horas extras|die Überstunden|as horas extras ~ as horas extraordinárias
+la pause|☕|the break|la pausa ~ el descanso|die Pause|a pausa ~ o intervalo
+le congé|🏖️|the leave ~ the time off ~ the day off|el permiso ~ el día libre|der Urlaubstag ~ der freie Tag|a folga ~ a licença
+imprimer|🖨️|to print|imprimir|drucken ~ ausdrucken|imprimir
+signer|✍️|to sign|firmar|unterschreiben|assinar
+organiser||to organize ~ to organise|organizar|organisieren|organizar
+=Peux-tu imprimer ce rapport ?|Can you print this report?|¿Puedes imprimir este informe?|Kannst du diesen Bericht drucken?|Você pode imprimir este relatório?
+=Le délai est trop court.|The deadline is too tight.|El plazo es demasiado corto.|Die Frist ist zu kurz.|O prazo é curto demais.
+#88|Travailler|⚙️
+travailler|💼|to work|trabajar|arbeiten|trabalhar
+gagner (de l'argent)|💰|to earn|ganar|verdienen|ganhar
+diriger||to manage ~ to run ~ to lead|dirigir|leiten|dirigir ~ liderar
+produire||to produce|producir|produzieren ~ herstellen|produzir
+fabriquer||to manufacture ~ to make|fabricar|fertigen ~ herstellen|fabricar
+livrer|📦|to deliver|entregar ~ repartir|liefern|entregar
+négocier|🤝|to negotiate|negociar|verhandeln|negociar
+planifier|🗓️|to plan|planificar ~ planear|planen|planejar ~ planear
+remplacer||to replace|sustituir ~ reemplazar|ersetzen|substituir
+améliorer||to improve|mejorar|verbessern|melhorar
+développer||to develop|desarrollar|entwickeln|desenvolver
+gérer||to handle ~ to manage|gestionar ~ manejar|verwalten ~ managen|gerir ~ administrar
+vérifier|✔️|to check ~ to verify|comprobar ~ verificar|überprüfen ~ prüfen|verificar ~ conferir
+participer||to participate ~ to take part|participar|teilnehmen ~ mitmachen|participar
+collaborer|👥|to collaborate ~ to work together|colaborar|zusammenarbeiten|colaborar
+proposer||to suggest ~ to propose|proponer ~ sugerir|vorschlagen|propor ~ sugerir
+commencer|▶️|to begin ~ to start|empezar ~ comenzar|beginnen ~ anfangen|começar
+terminer|🏁|to finish ~ to end|terminar ~ acabar|beenden ~ fertig machen|terminar ~ acabar
+reporter (un rendez-vous)||to postpone ~ to put off|aplazar ~ posponer|verschieben|adiar
+atteindre (un objectif)|🎯|to reach ~ to achieve|alcanzar ~ lograr|erreichen|alcançar ~ atingir
+=Elle dirige une équipe de dix personnes.|She manages a team of ten people.|Dirige un equipo de diez personas.|Sie leitet ein Team von zehn Personen.|Ela dirige uma equipe de dez pessoas.
+=Nous devons reporter la réunion.|We have to postpone the meeting.|Tenemos que aplazar la reunión.|Wir müssen die Besprechung verschieben.|Precisamos adiar a reunião.
+@argent|Argent et démarches|🏦
+#89|La banque|🏦
+le compte bancaire||the bank account|la cuenta bancaria|das Bankkonto ~ das Konto|a conta bancária
+le distributeur automatique|🏧|the cash machine ~ the ATM|el cajero automático|der Geldautomat ~ der Bankautomat|o caixa eletrônico ~ o multibanco
+le virement||the bank transfer ~ the transfer|la transferencia|die Überweisung|a transferência
+le prêt||the loan|el préstamo|das Darlehen|o empréstimo
+la dette||the debt|la deuda|die Schuld ~ die Schulden|a dívida
+les intérêts (bancaires)||the interest|los intereses ~ el interés|die Zinsen|os juros ~ o juro
+l'épargne|🐖|the savings|los ahorros ~ el ahorro|die Ersparnisse|a poupança
+l'investissement|📈|the investment|la inversión|die Investition|o investimento
+l'action (en bourse)||the share ~ the stock|la acción|die Aktie|a ação
+la bourse (marché)|📊|the stock market ~ the stock exchange|la bolsa|die Börse|a bolsa de valores ~ a bolsa
+le chèque||the cheque ~ the check|el cheque|der Scheck|o cheque
+le crédit||the credit|el crédito|der Kredit|o crédito
+l'impôt||the tax|el impuesto|die Steuer|o imposto
+la facture|🧾|the invoice ~ the bill|la factura|die Rechnung|a fatura
+retirer (de l'argent)|🏧|to withdraw|sacar dinero ~ retirar|abheben|sacar ~ levantar dinheiro ~ retirar
+déposer (de l'argent)||to deposit|ingresar ~ depositar|einzahlen|depositar
+économiser|🐷|to save ~ to save money|ahorrar|sparen|economizar ~ poupar
+emprunter||to borrow|pedir prestado|leihen ~ ausleihen|pedir emprestado
+prêter||to lend|prestar|verleihen ~ leihen|emprestar
+rembourser||to pay back ~ to refund|devolver ~ reembolsar|zurückzahlen ~ erstatten|reembolsar ~ pagar de volta
+=Je voudrais ouvrir un compte bancaire.|I would like to open a bank account.|Quisiera abrir una cuenta bancaria.|Ich möchte ein Bankkonto eröffnen.|Eu queria abrir uma conta bancária.
+=Il économise pour acheter une maison.|He is saving to buy a house.|Ahorra para comprar una casa.|Er spart, um ein Haus zu kaufen.|Ele economiza para comprar uma casa.
+#90|Riche ou pauvre|💰
+riche|🤑|rich ~ wealthy|rico|reich|rico
+pauvre||poor|pobre|arm|pobre
+la richesse|💰|the wealth|la riqueza|der Reichtum|a riqueza
+la pauvreté||the poverty|la pobreza|die Armut|a pobreza
+la fortune|💎|the fortune|la fortuna|das Vermögen|a fortuna
+le revenu||the income|los ingresos ~ el ingreso ~ la renta|das Einkommen|a renda ~ o rendimento
+la dépense|💸|the expense ~ the spending|el gasto|die Ausgabe|a despesa ~ o gasto
+l'économie||the economy|la economía|die Wirtschaft|a economia
+l'inflation|📈|the inflation|la inflación|die Inflation|a inflação
+la monnaie (devise)|💱|the currency|la moneda ~ la divisa|die Währung|a moeda ~ a divisa
+le taux de change||the exchange rate|el tipo de cambio|der Wechselkurs|a taxa de câmbio
+coûter||to cost|costar|kosten|custar
+devoir (de l'argent)||to owe|deber|schulden|dever
+investir||to invest|invertir|investieren|investir
+valoir||to be worth|valer|wert sein|valer
+la valeur||the value|el valor|der Wert|o valor
+l'héritage||the inheritance|la herencia|das Erbe ~ die Erbschaft|a herança
+la loterie|🎰|the lottery|la lotería|das Lotto ~ die Lotterie|a loteria
+le don||the donation|la donación|die Spende|a doação
+mendier||to beg|mendigar|betteln|mendigar
+=La pauvreté est un grand problème.|Poverty is a big problem.|La pobreza es un gran problema.|Armut ist ein großes Problem.|A pobreza é um grande problema.
+=Ce tableau vaut une fortune.|This painting is worth a fortune.|Este cuadro vale una fortuna.|Dieses Bild ist ein Vermögen wert.|Este quadro vale uma fortuna.
+#91|Les démarches|🗂️
+l'administration|🏛️|the administration|la administración|die Verwaltung ~ die Behörde|a administração
+l'acte de naissance||the birth certificate|el certificado de nacimiento ~ la partida de nacimiento|die Geburtsurkunde|a certidão de nascimento
+le certificat|📜|the certificate|el certificado|die Bescheinigung ~ das Zertifikat|o certificado ~ o atestado
+l'autorisation||the permission ~ the authorization|la autorización ~ el permiso|die Genehmigung ~ die Erlaubnis|a autorização
+la demande||the request ~ the application|la solicitud|der Antrag|a solicitação ~ o pedido ~ o requerimento
+la nationalité||the nationality|la nacionalidad|die Staatsangehörigkeit ~ die Nationalität|a nacionalidade
+l'état civil||the marital status|el estado civil|der Familienstand|o estado civil
+la date de naissance||the date of birth|la fecha de nacimiento|das Geburtsdatum|a data de nascimento
+le lieu de naissance||the place of birth ~ the birthplace|el lugar de nacimiento|der Geburtsort|o local de nascimento
+le domicile||the place of residence ~ the home address|el domicilio|der Wohnsitz ~ der Wohnort|o domicílio
+l'assurance||the insurance|el seguro|die Versicherung|o seguro
+la copie||the copy|la copia|die Kopie|a cópia
+l'original||the original|el original|das Original|o original
+remplir (un formulaire)|📝|to fill in ~ to fill out|rellenar ~ llenar|ausfüllen|preencher
+renouveler||to renew|renovar|erneuern ~ verlängern|renovar
+s'inscrire||to register ~ to sign up ~ to enrol|inscribirse ~ matricularse|sich anmelden ~ sich einschreiben|inscrever-se ~ matricular-se ~ se inscrever
+valable||valid|válido ~ vigente|gültig|válido
+expiré||expired|caducado ~ vencido|abgelaufen|vencido ~ expirado ~ caducado
+obligatoire||compulsory ~ mandatory ~ required|obligatorio|obligatorisch ~ verpflichtend|obrigatório
+officiel||official|oficial|offiziell ~ amtlich|oficial
+=Quelle est votre date de naissance ?|What is your date of birth?|¿Cuál es su fecha de nacimiento?|Was ist Ihr Geburtsdatum?|Qual é a sua data de nascimento?
+=Mon passeport est expiré, je dois le renouveler.|My passport has expired, I have to renew it.|Mi pasaporte está caducado, tengo que renovarlo.|Mein Reisepass ist abgelaufen, ich muss ihn erneuern.|Meu passaporte está vencido, preciso renová-lo.
+#92|Justice et sécurité|⚖️
+la loi|📜|the law|la ley|das Gesetz|a lei
+le droit||the right|el derecho|das Recht|o direito
+la justice|⚖️|the justice|la justicia|die Gerechtigkeit ~ die Justiz|a justiça
+le tribunal||the court|el tribunal ~ el juzgado|das Gericht|o tribunal
+le procès||the trial|el juicio ~ el proceso|der Prozess ~ das Gerichtsverfahren|o julgamento ~ o processo
+le crime||the crime|el crimen ~ el delito|das Verbrechen|o crime
+le criminel||the criminal|el criminal ~ el delincuente|der Verbrecher|o criminoso
+le voleur|🦹|the thief|el ladrón|der Dieb|o ladrão
+le vol (délit)||the theft ~ the robbery|el robo|der Diebstahl|o roubo ~ o furto
+le meurtre||the murder|el asesinato|der Mord|o assassinato ~ o homicídio
+la victime||the victim|la víctima|das Opfer|a vítima
+le témoin|👀|the witness|el testigo|der Zeuge|a testemunha
+la preuve|🔎|the proof ~ the evidence|la prueba|der Beweis|a prova
+la plainte||the complaint|la denuncia ~ la queja|die Anzeige ~ die Beschwerde|a queixa ~ a denúncia
+l'enquête|🕵️|the investigation|la investigación|die Ermittlung ~ die Untersuchung|a investigação ~ o inquérito
+coupable||guilty|culpable|schuldig|culpado
+innocent||innocent|inocente|unschuldig|inocente
+arrêter (un voleur)|🚔|to arrest|detener ~ arrestar|verhaften ~ festnehmen|prender ~ deter
+voler (dérober)||to steal|robar|stehlen|roubar ~ furtar
+punir||to punish|castigar|bestrafen|punir ~ castigar
+=La loi est la même pour tous.|The law is the same for everyone.|La ley es igual para todos.|Das Gesetz ist für alle gleich.|A lei é igual para todos.
+=La police cherche un témoin.|The police are looking for a witness.|La policía busca a un testigo.|Die Polizei sucht einen Zeugen.|A polícia procura uma testemunha.
+#93|Urgences et sécurité|🧯
+l'alarme|🚨|the alarm|la alarma|der Alarm|o alarme
+l'incendie|🔥|the fire|el incendio|der Brand|o incêndio
+l'extincteur|🧯|the fire extinguisher|el extintor|der Feuerlöscher|o extintor
+la sortie de secours|🚪|the emergency exit|la salida de emergencia|der Notausgang|a saída de emergência
+le danger|⚠️|the danger|el peligro|die Gefahr|o perigo
+le risque||the risk|el riesgo|das Risiko|o risco
+la caméra de surveillance|📹|the security camera ~ the surveillance camera|la cámara de seguridad ~ la cámara de vigilancia|die Überwachungskamera|a câmera de segurança ~ a câmara de vigilância
+le gardien|💂|the guard ~ the security guard|el guardia ~ el vigilante|der Wächter ~ der Wachmann|o guarda ~ o vigia ~ o segurança
+la police|🚓|the police|la policía|die Polizei|a polícia
+l'aide|🆘|the help|la ayuda|die Hilfe|a ajuda
+le sauvetage|🛟|the rescue|el rescate|die Rettung|o resgate ~ o salvamento
+le tremblement de terre||the earthquake|el terremoto|das Erdbeben|o terremoto ~ o sismo
+l'ouragan|🌀|the hurricane|el huracán|der Hurrikan ~ der Orkan|o furacão
+la catastrophe||the disaster ~ the catastrophe|la catástrofe ~ el desastre|die Katastrophe|a catástrofe ~ o desastre
+sauver|🛟|to save ~ to rescue|salvar ~ rescatar|retten|salvar ~ resgatar
+protéger|🛡️|to protect|proteger|schützen|proteger
+prévenir (avertir)||to warn|avisar ~ advertir|warnen|avisar ~ alertar
+s'échapper||to escape|escaparse ~ escapar|entkommen ~ fliehen|escapar ~ fugir
+brûler|🔥|to burn|quemar|brennen ~ verbrennen|queimar
+exploser|💥|to explode|explotar ~ estallar|explodieren|explodir
+=Où est la sortie de secours ?|Where is the emergency exit?|¿Dónde está la salida de emergencia?|Wo ist der Notausgang?|Onde fica a saída de emergência?
+=Appelez la police, vite !|Call the police, quickly!|¡Llame a la policía, rápido!|Rufen Sie die Polizei, schnell!|Chame a polícia, rápido!

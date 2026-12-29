@@ -1,0 +1,555 @@
+@maison|La maison|🏡
+#21|Les pièces|🚪
+la pièce (d'une maison)||the room|el cuarto ~ la habitación|der Raum ~ das Zimmer|o cômodo ~ a divisão
+la salle à manger||the dining room|el comedor|das Esszimmer|a sala de jantar
+les toilettes|🚽|the toilet ~ the restroom ~ the bathroom|el baño ~ el aseo ~ el servicio|die Toilette ~ das Klo|o banheiro ~ a casa de banho ~ o toalete
+le couloir||the corridor ~ the hallway|el pasillo|der Flur ~ der Gang|o corredor
+l'entrée (d'un lieu)||the entrance ~ the entrance hall|la entrada|der Eingang|a entrada
+l'escalier||the stairs ~ the staircase|la escalera ~ las escaleras|die Treppe|a escada ~ as escadas
+l'étage||the floor ~ the storey|el piso ~ la planta|das Stockwerk ~ die Etage ~ der Stock|o andar
+le rez-de-chaussée||the ground floor ~ the first floor|la planta baja|das Erdgeschoss|o térreo ~ o rés do chão
+la cave||the cellar ~ the basement|el sótano ~ la bodega|der Keller|o porão ~ a cave
+le grenier||the attic ~ the loft|el desván ~ el ático|der Dachboden|o sótão
+le garage||the garage|el garaje|die Garage|a garagem
+le jardin|🏡|the garden ~ the yard|el jardín|der Garten|o jardim
+le balcon||the balcony|el balcón|der Balkon|a varanda ~ a sacada
+la terrasse||the terrace ~ the patio|la terraza|die Terrasse|o terraço ~ a esplanada
+le toit||the roof|el tejado ~ el techo|das Dach|o telhado
+le mur|🧱|the wall|la pared ~ el muro|die Wand ~ die Mauer|a parede ~ o muro
+le plancher||the floor|el suelo ~ el piso|der Boden ~ der Fußboden|o chão ~ o piso
+le plafond||the ceiling|el techo|die Decke|o teto
+la cheminée||the fireplace ~ the chimney|la chimenea|der Kamin ~ der Schornstein|a lareira ~ a chaminé
+la cour||the courtyard ~ the yard|el patio|der Hof|o pátio
+=Les toilettes sont au bout du couloir.|The toilet is at the end of the corridor.|El baño está al final del pasillo.|Die Toilette ist am Ende des Flurs.|O banheiro fica no fim do corredor.
+=Le jardin est derrière le garage.|The garden is behind the garage.|El jardín está detrás del garaje.|Der Garten ist hinter der Garage.|O jardim fica atrás da garagem.
+#22|Les meubles|🛋️
+le meuble||the piece of furniture ~ the furniture|el mueble|das Möbelstück ~ das Möbel|o móvel
+le canapé|🛋️|the sofa ~ the couch|el sofá|das Sofa ~ die Couch|o sofá
+le fauteuil||the armchair|el sillón ~ la butaca|der Sessel|a poltrona
+l'armoire||the wardrobe ~ the closet|el armario|der Schrank ~ der Kleiderschrank|o armário ~ o guarda-roupa
+la commode||the chest of drawers ~ the dresser|la cómoda|die Kommode|a cômoda ~ a cómoda
+l'étagère||the shelf|la estantería ~ el estante|das Regal|a estante ~ a prateleira
+le tiroir||the drawer|el cajón|die Schublade|a gaveta
+la table basse||the coffee table|la mesa de centro ~ la mesita|der Couchtisch|a mesa de centro
+la table de nuit||the bedside table ~ the nightstand|la mesita de noche ~ la mesilla|der Nachttisch|a mesa de cabeceira ~ o criado-mudo
+la lampe|💡|the lamp|la lámpara|die Lampe|a luminária ~ o candeeiro ~ a lâmpada
+le tapis||the rug ~ the carpet|la alfombra|der Teppich|o tapete
+le rideau||the curtain|la cortina|der Vorhang ~ die Gardine|a cortina
+le miroir|🪞|the mirror|el espejo|der Spiegel|o espelho
+le tableau (au mur)|🖼️|the painting ~ the picture|el cuadro|das Bild ~ das Gemälde|o quadro
+le cadre||the frame|el marco|der Rahmen|a moldura
+le coussin||the cushion|el cojín|das Kissen|a almofada
+l'oreiller||the pillow|la almohada|das Kopfkissen|o travesseiro
+la couverture||the blanket|la manta ~ la cobija|die Decke|o cobertor ~ a manta
+le drap||the sheet ~ the bed sheet|la sábana|das Bettlaken ~ das Laken|o lençol
+le matelas||the mattress|el colchón|die Matratze|o colchão
+=Le canapé est à côté du fauteuil.|The sofa is next to the armchair.|El sofá está al lado del sillón.|Das Sofa steht neben dem Sessel.|O sofá fica ao lado da poltrona.
+=Il y a un miroir au-dessus du lit.|There is a mirror above the bed.|Hay un espejo encima de la cama.|Über dem Bett hängt ein Spiegel.|Há um espelho em cima da cama.
+#23|L'électroménager|🔌
+le réfrigérateur|🧊|the fridge ~ the refrigerator|el frigorífico ~ la nevera ~ el refrigerador|der Kühlschrank|a geladeira ~ o frigorífico
+le congélateur||the freezer|el congelador|der Gefrierschrank ~ die Tiefkühltruhe ~ das Gefrierfach|o congelador ~ o freezer
+le four||the oven|el horno|der Ofen ~ der Backofen|o forno
+le micro-ondes||the microwave|el microondas|die Mikrowelle|o micro-ondas
+la cuisinière (appareil)||the cooker ~ the stove|la cocina ~ la estufa|der Herd|o fogão
+le lave-vaisselle||the dishwasher|el lavavajillas ~ el lavaplatos|die Spülmaschine ~ der Geschirrspüler|a lava-louças ~ a máquina de lavar louça
+la machine à laver||the washing machine|la lavadora|die Waschmaschine|a máquina de lavar ~ a máquina de lavar roupa
+le sèche-linge||the tumble dryer ~ the dryer|la secadora|der Wäschetrockner ~ der Trockner|a secadora ~ a máquina de secar
+l'aspirateur||the vacuum cleaner ~ the hoover|la aspiradora ~ el aspirador|der Staubsauger|o aspirador de pó ~ o aspirador
+le fer à repasser||the iron|la plancha|das Bügeleisen|o ferro de passar ~ o ferro
+la bouilloire||the kettle|el hervidor|der Wasserkocher|a chaleira
+le grille-pain||the toaster|la tostadora ~ el tostador|der Toaster|a torradeira
+la cafetière||the coffee maker ~ the coffee machine|la cafetera|die Kaffeemaschine|a cafeteira ~ a máquina de café
+le mixeur||the blender|la batidora ~ la licuadora|der Mixer|o liquidificador
+la télévision|📺|the television ~ the TV|la televisión ~ el televisor|der Fernseher ~ das Fernsehen|a televisão ~ a TV
+la télécommande||the remote control ~ the remote|el mando a distancia ~ el control remoto|die Fernbedienung|o controle remoto ~ o comando
+la radio|📻|the radio|la radio|das Radio|o rádio
+le ventilateur||the fan|el ventilador|der Ventilator|o ventilador ~ a ventoinha
+le radiateur||the radiator ~ the heater|el radiador|die Heizung ~ der Heizkörper|o aquecedor ~ o radiador
+la climatisation||the air conditioning|el aire acondicionado|die Klimaanlage|o ar-condicionado ~ o ar condicionado
+=Le lait est dans le réfrigérateur.|The milk is in the fridge.|La leche está en el frigorífico.|Die Milch ist im Kühlschrank.|O leite está na geladeira.
+=Où est la télécommande ?|Where is the remote control?|¿Dónde está el mando a distancia?|Wo ist die Fernbedienung?|Onde está o controle remoto?
+#24|Le ménage|🧹
+le ménage||the housework ~ the cleaning|la limpieza ~ las tareas domésticas|die Hausarbeit ~ der Hausputz|a limpeza ~ as tarefas domésticas
+le balai|🧹|the broom|la escoba|der Besen|a vassoura
+la serpillière||the mop ~ the floor cloth|la fregona ~ el trapeador|der Wischmopp ~ der Wischlappen|o esfregão ~ o pano de chão
+le seau|🪣|the bucket|el cubo ~ el balde|der Eimer|o balde
+l'éponge|🧽|the sponge|la esponja|der Schwamm|a esponja
+le chiffon||the cloth ~ the rag|el trapo ~ el paño|der Lappen ~ das Tuch|o pano
+la poussière||the dust|el polvo|der Staub|a poeira ~ o pó
+la tache||the stain|la mancha|der Fleck|a mancha
+la lessive||the washing powder ~ the laundry detergent ~ the laundry|el detergente|das Waschmittel|o sabão em pó ~ o detergente
+la poubelle|🗑️|the bin ~ the trash can ~ the rubbish bin|el cubo de basura ~ la papelera ~ el basurero|der Mülleimer|a lixeira ~ o caixote do lixo
+propre|✨|clean|limpio|sauber|limpo
+sale||dirty|sucio|schmutzig ~ dreckig|sujo
+nettoyer||to clean|limpiar|putzen ~ sauber machen ~ reinigen|limpar
+balayer||to sweep|barrer|fegen ~ kehren|varrer
+laver||to wash|lavar|waschen|lavar
+repasser||to iron|planchar|bügeln|passar roupa ~ passar a ferro
+ranger||to tidy up ~ to tidy|ordenar ~ recoger|aufräumen|arrumar
+passer l'aspirateur||to vacuum ~ to hoover|pasar la aspiradora ~ aspirar|staubsaugen ~ Staub saugen|passar o aspirador ~ aspirar
+faire la vaisselle|🍽️|to do the dishes ~ to wash the dishes ~ to do the washing-up|fregar los platos ~ lavar los platos|abwaschen ~ das Geschirr spülen ~ abspülen|lavar a louça
+sortir les poubelles||to take out the rubbish ~ to take out the trash ~ to take out the garbage|sacar la basura|den Müll rausbringen|levar o lixo para fora
+=Le balai est derrière la porte.|The broom is behind the door.|La escoba está detrás de la puerta.|Der Besen steht hinter der Tür.|A vassoura está atrás da porta.
+=Je dois nettoyer la cuisine.|I have to clean the kitchen.|Tengo que limpiar la cocina.|Ich muss die Küche putzen.|Preciso limpar a cozinha.
+#25|Le bricolage|🔨
+l'outil|🛠️|the tool|la herramienta|das Werkzeug|a ferramenta
+le marteau|🔨|the hammer|el martillo|der Hammer|o martelo
+le clou||the nail|el clavo|der Nagel|o prego
+la vis|🔩|the screw|el tornillo|die Schraube|o parafuso
+le tournevis|🪛|the screwdriver|el destornillador|der Schraubenzieher ~ der Schraubendreher|a chave de fenda ~ a chave de fendas
+la pince||the pliers|los alicates|die Zange|o alicate
+la scie|🪚|the saw|la sierra|die Säge|a serra ~ o serrote
+la perceuse||the drill|el taladro|die Bohrmaschine|a furadeira ~ o berbequim
+l'échelle|🪜|the ladder|la escalera de mano ~ la escalera|die Leiter|a escada de mão ~ a escada
+la peinture (pour les murs)||the paint|la pintura|die Farbe ~ die Wandfarbe|a tinta
+le pinceau|🖌️|the brush ~ the paintbrush|el pincel ~ la brocha|der Pinsel|o pincel
+la colle||the glue|el pegamento ~ la cola|der Klebstoff ~ der Kleber|a cola
+la corde|🪢|the rope|la cuerda ~ la soga|das Seil|a corda
+le mètre ruban|📏|the tape measure|la cinta métrica|das Maßband ~ das Bandmaß|a fita métrica ~ a trena
+la planche||the board ~ the plank|la tabla|das Brett|a tábua
+réparer||to repair ~ to fix|reparar ~ arreglar|reparieren|consertar ~ reparar ~ arranjar
+peindre||to paint|pintar|malen ~ streichen|pintar
+construire|🏗️|to build|construir|bauen|construir
+percer||to drill|taladrar ~ perforar|bohren|furar ~ perfurar
+mesurer||to measure|medir|messen|medir
+=J'ai besoin d'un marteau et d'un clou.|I need a hammer and a nail.|Necesito un martillo y un clavo.|Ich brauche einen Hammer und einen Nagel.|Preciso de um martelo e de um prego.
+=Il veut réparer la chaise avec de la colle.|He wants to repair the chair with glue.|Quiere reparar la silla con pegamento.|Er will den Stuhl mit Klebstoff reparieren.|Ele quer consertar a cadeira com cola.
+#26|Eau et électricité|🚿
+l'électricité|⚡|the electricity|la electricidad|der Strom ~ die Elektrizität|a eletricidade
+la prise (électrique)|🔌|the socket ~ the outlet|el enchufe|die Steckdose|a tomada
+l'interrupteur||the switch ~ the light switch|el interruptor|der Schalter ~ der Lichtschalter|o interruptor
+l'ampoule|💡|the light bulb ~ the bulb|la bombilla ~ el foco|die Glühbirne|a lâmpada
+la pile|🔋|the battery|la pila|die Batterie|a pilha
+le câble||the cable|el cable|das Kabel|o cabo
+le robinet|🚰|the tap ~ the faucet|el grifo ~ la llave|der Wasserhahn|a torneira
+le lavabo||the washbasin ~ the sink|el lavabo ~ el lavamanos|das Waschbecken|a pia ~ o lavatório
+l'évier||the kitchen sink ~ the sink|el fregadero|die Spüle|a pia da cozinha ~ a pia ~ o lava-louça
+la baignoire|🛁|the bathtub ~ the bath|la bañera ~ la tina|die Badewanne|a banheira
+la douche|🚿|the shower|la ducha|die Dusche|o chuveiro ~ o duche
+le tuyau||the pipe|la tubería ~ el tubo|das Rohr|o cano ~ o tubo
+la serrure|🔒|the lock|la cerradura|das Schloss ~ das Türschloss|a fechadura
+la sonnette|🔔|the doorbell ~ the bell|el timbre|die Klingel|a campainha
+l'ascenseur|🛗|the lift ~ the elevator|el ascensor ~ el elevador|der Aufzug ~ der Fahrstuhl ~ der Lift|o elevador
+le chauffage||the heating|la calefacción|die Heizung|o aquecimento
+le gaz||the gas|el gas|das Gas|o gás
+la boîte aux lettres|📬|the letterbox ~ the mailbox|el buzón|der Briefkasten|a caixa de correio
+allumer||to turn on ~ to switch on|encender ~ prender|einschalten ~ anmachen|ligar ~ acender
+éteindre||to turn off ~ to switch off|apagar|ausschalten ~ ausmachen|desligar ~ apagar
+=L'ampoule ne marche plus.|The light bulb doesn't work any more.|La bombilla ya no funciona.|Die Glühbirne funktioniert nicht mehr.|A lâmpada não funciona mais.
+=L'ascenseur est en panne.|The lift is out of order.|El ascensor está averiado.|Der Aufzug ist kaputt.|O elevador está quebrado.
+#27|Le logement|🏢
+le logement||the accommodation ~ the housing|la vivienda ~ el alojamiento|die Unterkunft ~ die Wohnung|a moradia ~ o alojamento
+le locataire||the tenant|el inquilino|der Mieter|o inquilino
+le propriétaire||the owner ~ the landlord|el propietario ~ el dueño|der Eigentümer ~ der Besitzer ~ der Vermieter|o proprietário ~ o dono
+l'immeuble|🏢|the building ~ the block of flats ~ the apartment building|el edificio|das Gebäude ~ das Wohnhaus|o prédio ~ o edifício
+l'adresse|📍|the address|la dirección|die Adresse ~ die Anschrift|o endereço ~ a morada
+le déménagement|📦|the move ~ the moving|la mudanza|der Umzug|a mudança
+louer||to rent|alquilar|mieten ~ vermieten|alugar
+déménager||to move ~ to move house|mudarse|umziehen|mudar-se ~ se mudar ~ mudar de casa
+emménager||to move in|instalarse ~ mudarse|einziehen|instalar-se ~ se instalar
+meublé||furnished|amueblado|möbliert|mobiliado ~ mobilado
+lumineux||bright|luminoso|hell|iluminado ~ claro ~ luminoso
+spacieux||spacious|espacioso ~ amplio|geräumig|espaçoso
+confortable||comfortable|cómodo ~ confortable|bequem ~ komfortabel|confortável
+bruyant|📢|noisy|ruidoso|laut|barulhento
+tranquille|🤫|quiet ~ peaceful|tranquilo ~ silencioso|ruhig ~ still|tranquilo ~ sossegado
+la caution||the deposit|la fianza ~ el depósito|die Kaution|a caução ~ o depósito
+les charges||the service charges ~ the charges|los gastos de comunidad ~ los gastos|die Nebenkosten|o condomínio ~ as despesas
+le concierge||the caretaker ~ the janitor|el conserje ~ el portero|der Hausmeister|o zelador ~ o porteiro
+l'agence immobilière||the estate agency ~ the real estate agency|la inmobiliaria ~ la agencia inmobiliaria|das Immobilienbüro ~ die Immobilienagentur|a imobiliária ~ a agência imobiliária
+le voisinage||the neighbourhood ~ the neighborhood|el vecindario|die Nachbarschaft|a vizinhança
+=Le propriétaire habite dans l'immeuble.|The owner lives in the building.|El propietario vive en el edificio.|Der Eigentümer wohnt im Gebäude.|O proprietário mora no prédio.
+=Nous cherchons un appartement calme et lumineux.|We are looking for a quiet and bright flat.|Buscamos un piso tranquilo y luminoso.|Wir suchen eine ruhige und helle Wohnung.|Procuramos um apartamento tranquilo e iluminado.
+#28|Objets de tous les jours|📦
+la boîte|📦|the box|la caja|die Schachtel ~ die Kiste ~ die Dose|a caixa
+le sac|🛍️|the bag|la bolsa|die Tasche ~ die Tüte|a sacola ~ o saco ~ a bolsa
+le paquet||the packet ~ the package|el paquete|das Paket ~ die Packung|o pacote
+le réveil|⏰|the alarm clock|el despertador|der Wecker|o despertador
+l'horloge|🕰️|the clock|el reloj|die Uhr|o relógio
+le vase|🏺|the vase|el jarrón ~ el florero|die Vase|o vaso ~ a jarra
+la bougie|🕯️|the candle|la vela|die Kerze|a vela
+la cigarette|🚬|the cigarette|el cigarrillo ~ el cigarro|die Zigarette|o cigarro
+le cendrier||the ashtray|el cenicero|der Aschenbecher|o cinzeiro
+l'allumette||the match|la cerilla ~ el fósforo|das Streichholz|o fósforo
+le briquet||the lighter|el mechero ~ el encendedor|das Feuerzeug|o isqueiro
+la lampe de poche|🔦|the torch ~ the flashlight|la linterna|die Taschenlampe|a lanterna
+la balance|⚖️|the scale ~ the scales|la balanza ~ la báscula|die Waage|a balança
+le ruban|🎀|the ribbon|la cinta ~ el lazo|das Band ~ die Schleife|a fita
+la ficelle||the string|el cordel ~ la cuerda|die Schnur|o barbante ~ o cordel
+l'épingle|📌|the pin|el alfiler|die Stecknadel ~ die Nadel|o alfinete
+l'aimant|🧲|the magnet|el imán|der Magnet|o ímã ~ o íman
+la loupe|🔍|the magnifying glass|la lupa|die Lupe|a lupa
+le cadenas|🔒|the padlock|el candado|das Vorhängeschloss|o cadeado
+la poignée||the handle|el asa ~ la manija ~ el pomo|der Griff|a maçaneta ~ a alça
+=La boîte est sous la table.|The box is under the table.|La caja está debajo de la mesa.|Die Schachtel steht unter dem Tisch.|A caixa está embaixo da mesa.
+=As-tu un briquet pour la bougie ?|Do you have a lighter for the candle?|¿Tienes un mechero para la vela?|Hast du ein Feuerzeug für die Kerze?|Você tem um isqueiro para a vela?
+@cuisine|À table|🍽️
+#29|Les fruits|🍓
+le fruit|🍇|the fruit|la fruta|das Obst ~ die Frucht|a fruta
+la banane|🍌|the banana|el plátano ~ la banana|die Banane|a banana
+l'orange|🍊|the orange|la naranja|die Orange ~ die Apfelsine|a laranja
+le citron|🍋|the lemon|el limón|die Zitrone|o limão
+la poire|🍐|the pear|la pera|die Birne|a pera
+la fraise|🍓|the strawberry|la fresa ~ la frutilla|die Erdbeere|o morango
+la framboise||the raspberry|la frambuesa|die Himbeere|a framboesa
+la cerise|🍒|the cherry|la cereza|die Kirsche|a cereja
+la pêche (fruit)|🍑|the peach|el melocotón ~ el durazno|der Pfirsich|o pêssego
+l'abricot||the apricot|el albaricoque ~ el damasco|die Aprikose|o damasco ~ o alperce
+le raisin|🍇|the grapes ~ the grape|la uva ~ las uvas|die Traube ~ die Weintraube|a uva
+la pastèque|🍉|the watermelon|la sandía|die Wassermelone|a melancia
+le melon|🍈|the melon|el melón|die Melone|o melão
+l'ananas|🍍|the pineapple|la piña ~ el ananá|die Ananas|o abacaxi ~ o ananás
+la mangue|🥭|the mango|el mango|die Mango|a manga
+la noix de coco|🥥|the coconut|el coco|die Kokosnuss|o coco
+le kiwi|🥝|the kiwi ~ the kiwi fruit|el kiwi|die Kiwi|o kiwi ~ o quiuí
+la prune||the plum|la ciruela|die Pflaume|a ameixa
+la figue||the fig|el higo|die Feige|o figo
+la myrtille|🫐|the blueberry|el arándano|die Heidelbeere ~ die Blaubeere|o mirtilo
+=Je mange une banane et une orange.|I am eating a banana and an orange.|Como un plátano y una naranja.|Ich esse eine Banane und eine Orange.|Eu como uma banana e uma laranja.
+=La pastèque est fraîche et sucrée.|The watermelon is cool and sweet.|La sandía está fresca y dulce.|Die Wassermelone ist kühl und süß.|A melancia está fresca e doce.
+#30|Les légumes|🥕
+la carotte|🥕|the carrot|la zanahoria|die Karotte ~ die Möhre|a cenoura
+la laitue|🥬|the lettuce|la lechuga|der Kopfsalat ~ der Salat|a alface
+le concombre|🥒|the cucumber|el pepino|die Gurke|o pepino
+le poivron|🫑|the pepper ~ the bell pepper|el pimiento ~ el pimentón|die Paprika|o pimentão ~ o pimento
+l'ail|🧄|the garlic|el ajo|der Knoblauch|o alho
+le chou||the cabbage|la col ~ el repollo|der Kohl|o repolho ~ a couve
+le chou-fleur||the cauliflower|la coliflor|der Blumenkohl|a couve-flor
+le brocoli|🥦|the broccoli|el brócoli|der Brokkoli|o brócolis ~ os brócolos
+les épinards||the spinach|las espinacas ~ la espinaca|der Spinat|o espinafre ~ os espinafres
+la courgette||the courgette ~ the zucchini|el calabacín|die Zucchini|a abobrinha ~ a curgete
+l'aubergine|🍆|the aubergine ~ the eggplant|la berenjena|die Aubergine|a berinjela
+le champignon|🍄|the mushroom|el champiñón ~ la seta ~ el hongo|der Pilz ~ der Champignon|o cogumelo
+le haricot vert||the green bean|la judía verde ~ el ejote|die grüne Bohne|a vagem ~ o feijão-verde
+le petit pois|🫛|the pea|el guisante ~ el chícharo ~ la arveja|die Erbse|a ervilha
+le maïs|🌽|the corn ~ the sweetcorn|el maíz|der Mais|o milho
+le poireau||the leek|el puerro|der Lauch ~ der Porree|o alho-poró ~ o alho-francês
+le céleri||the celery|el apio|der Sellerie|o aipo
+la citrouille|🎃|the pumpkin|la calabaza|der Kürbis|a abóbora
+l'avocat (fruit)|🥑|the avocado|el aguacate ~ la palta|die Avocado|o abacate
+le radis||the radish|el rábano|das Radieschen|o rabanete
+=J'ajoute de l'ail et une carotte.|I add garlic and a carrot.|Añado ajo y una zanahoria.|Ich gebe Knoblauch und eine Karotte dazu.|Eu coloco alho e uma cenoura.
+=Les enfants n'aiment pas les petits pois.|The children don't like peas.|A los niños no les gustan los guisantes.|Die Kinder mögen keine Erbsen.|As crianças não gostam de ervilha.
+#31|Viandes et poissons|🥩
+le bœuf|🥩|the beef|la carne de vaca ~ la ternera ~ la carne de res|das Rindfleisch|a carne bovina ~ a carne de vaca
+le porc|🥓|the pork|la carne de cerdo ~ el cerdo|das Schweinefleisch|a carne de porco
+le poulet|🍗|the chicken|el pollo|das Hähnchen ~ das Huhn|o frango
+l'agneau (viande)|🍖|the lamb|el cordero|das Lammfleisch ~ das Lamm|o cordeiro ~ o borrego
+la dinde|🦃|the turkey|el pavo|die Pute ~ der Truthahn|o peru
+le jambon||the ham|el jamón|der Schinken|o presunto ~ o fiambre
+la saucisse|🌭|the sausage|la salchicha|die Wurst ~ das Würstchen|a salsicha ~ a linguiça
+le lard||the bacon|el tocino ~ el beicon|der Speck|o toucinho ~ o bacon
+le steak||the steak|el filete ~ el bistec|das Steak|o bife
+la viande hachée||the mince ~ the minced meat ~ the ground beef|la carne picada ~ la carne molida|das Hackfleisch|a carne moída ~ a carne picada
+le saumon||the salmon|el salmón|der Lachs|o salmão
+le thon||the tuna|el atún|der Thunfisch|o atum
+la sardine||the sardine|la sardina|die Sardine|a sardinha
+la morue||the cod|el bacalao|der Kabeljau ~ der Dorsch|o bacalhau
+la truite||the trout|la trucha|die Forelle|a truta
+la crevette|🦐|the prawn ~ the shrimp|la gamba ~ el camarón|die Garnele|o camarão
+la moule||the mussel|el mejillón|die Miesmuschel ~ die Muschel|o mexilhão
+l'huître|🦪|the oyster|la ostra|die Auster|a ostra
+le homard|🦞|the lobster|el bogavante ~ la langosta|der Hummer|a lagosta ~ o lavagante
+les fruits de mer||the seafood|el marisco ~ los mariscos|die Meeresfrüchte|os frutos do mar ~ o marisco
+=Je ne mange pas de porc.|I don't eat pork.|No como carne de cerdo.|Ich esse kein Schweinefleisch.|Eu não como carne de porco.
+=Le saumon est très frais aujourd'hui.|The salmon is very fresh today.|El salmón está muy fresco hoy.|Der Lachs ist heute sehr frisch.|O salmão está muito fresco hoje.
+#32|L'épicerie|🧂
+la farine||the flour|la harina|das Mehl|a farinha
+les pâtes|🍝|the pasta|la pasta|die Nudeln ~ die Pasta|o macarrão ~ a massa
+le beurre|🧈|the butter|la mantequilla ~ la manteca|die Butter|a manteiga
+l'huile||the oil|el aceite|das Öl|o óleo
+l'huile d'olive|🫒|the olive oil|el aceite de oliva|das Olivenöl|o azeite
+le vinaigre||the vinegar|el vinagre|der Essig|o vinagre
+le poivre||the pepper|la pimienta|der Pfeffer|a pimenta
+la moutarde||the mustard|la mostaza|der Senf|a mostarda
+la crème||the cream|la nata ~ la crema|die Sahne|o creme de leite ~ as natas ~ a nata
+le yaourt||the yoghurt ~ the yogurt|el yogur|der Joghurt|o iogurte
+le miel|🍯|the honey|la miel|der Honig|o mel
+la confiture||the jam|la mermelada|die Marmelade ~ die Konfitüre|a geleia ~ a compota
+les céréales|🥣|the cereal|los cereales ~ el cereal|das Müsli ~ die Cornflakes|o cereal ~ os cereais
+les lentilles||the lentils|las lentejas|die Linsen|as lentilhas
+les pois chiches||the chickpeas|los garbanzos|die Kichererbsen|o grão-de-bico
+les haricots|🫘|the beans|las judías ~ los frijoles ~ las alubias|die Bohnen|o feijão ~ os feijões
+la levure||the yeast ~ the baking powder|la levadura|die Hefe|o fermento
+l'épice|🌶️|the spice|la especia|das Gewürz|o tempero ~ a especiaria
+la cannelle||the cinnamon|la canela|der Zimt|a canela
+la vanille||the vanilla|la vainilla|die Vanille|a baunilha
+=Il faut de la farine, du beurre et du miel.|We need flour, butter and honey.|Hacen falta harina, mantequilla y miel.|Man braucht Mehl, Butter und Honig.|Precisamos de farinha, manteiga e mel.
+=J'aime le yaourt à la vanille.|I like vanilla yoghurt.|Me gusta el yogur de vainilla.|Ich mag Vanillejoghurt.|Eu gosto de iogurte de baunilha.
+#33|Douceurs et en-cas|🍰
+le gâteau|🍰|the cake|el pastel ~ la tarta ~ la torta|der Kuchen ~ die Torte|o bolo
+la tarte|🥧|the pie ~ the tart|la tarta|der Obstkuchen ~ die Tarte|a torta ~ a tarte
+le biscuit|🍪|the biscuit ~ the cookie|la galleta|der Keks|o biscoito ~ a bolacha
+le chocolat|🍫|the chocolate|el chocolate|die Schokolade|o chocolate
+le bonbon|🍬|the sweet ~ the candy|el caramelo ~ el dulce|das Bonbon|a bala ~ o rebuçado
+la glace (dessert)|🍦|the ice cream|el helado|das Eis|o sorvete ~ o gelado
+la crêpe|🥞|the pancake ~ the crepe|la crepe ~ la tortita|der Pfannkuchen ~ der Crêpe|a panqueca ~ o crepe
+le croissant|🥐|the croissant|el cruasán ~ la medialuna|das Croissant|o croissant
+la baguette|🥖|the baguette|la barra de pan ~ la baguette|das Baguette|a baguete ~ a bisnaga
+le sandwich|🥪|the sandwich|el sándwich ~ el bocadillo|das Sandwich ~ das belegte Brot|o sanduíche ~ a sanduíche ~ a sandes
+la pizza|🍕|the pizza|la pizza|die Pizza|a pizza
+les frites|🍟|the chips ~ the French fries ~ the fries|las patatas fritas ~ las papas fritas|die Pommes ~ die Pommes frites|a batata frita ~ as batatas fritas
+les chips||the crisps ~ the potato chips|las patatas de bolsa ~ las papas fritas|die Chips|as batatas chips ~ a batata chips
+la noix||the walnut ~ the nut|la nuez|die Walnuss ~ die Nuss|a noz
+l'amande||the almond|la almendra|die Mandel|a amêndoa
+la cacahuète|🥜|the peanut|el cacahuete ~ el maní ~ el cacahuate|die Erdnuss|o amendoim
+la noisette||the hazelnut|la avellana|die Haselnuss|a avelã
+l'olive|🫒|the olive|la aceituna|die Olive|a azeitona
+le chewing-gum||the chewing gum ~ the gum|el chicle|der Kaugummi ~ das Kaugummi|o chiclete ~ a pastilha elástica
+le pop-corn|🍿|the popcorn|las palomitas|das Popcorn|a pipoca ~ as pipocas
+=Voulez-vous du gâteau au chocolat ?|Would you like some chocolate cake?|¿Quiere pastel de chocolate?|Möchten Sie Schokoladenkuchen?|O senhor quer bolo de chocolate?
+=Je voudrais un sandwich et des frites.|I would like a sandwich and chips.|Quisiera un sándwich y patatas fritas.|Ich hätte gern ein Sandwich und Pommes.|Eu queria um sanduíche e batata frita.
+#34|Les boissons|🥤
+la boisson|🥤|the drink ~ the beverage|la bebida|das Getränk|a bebida
+le jus|🧃|the juice|el zumo ~ el jugo|der Saft|o suco ~ o sumo
+le jus d'orange|🍊|the orange juice|el zumo de naranja ~ el jugo de naranja|der Orangensaft|o suco de laranja ~ o sumo de laranja
+la limonade|🍋|the lemonade|la limonada|die Limonade|a limonada
+le soda||the soft drink ~ the soda ~ the fizzy drink|el refresco ~ la gaseosa|die Limo ~ das Erfrischungsgetränk|o refrigerante
+l'eau minérale||the mineral water|el agua mineral|das Mineralwasser|a água mineral
+l'eau gazeuse|🫧|the sparkling water|el agua con gas|das Sprudelwasser ~ das Wasser mit Kohlensäure|a água com gás
+le glaçon|🧊|the ice cube|el cubito de hielo ~ el hielo|der Eiswürfel|o cubo de gelo ~ a pedra de gelo
+le chocolat chaud||the hot chocolate|el chocolate caliente|die heiße Schokolade ~ der Kakao|o chocolate quente
+la tisane|🍵|the herbal tea|la infusión|der Kräutertee|o chá de ervas ~ a infusão ~ a tisana
+le cocktail|🍹|the cocktail|el cóctel|der Cocktail|o coquetel ~ o cocktail
+le champagne|🍾|the champagne|el champán|der Champagner|o champanhe
+le vin rouge|🍷|the red wine|el vino tinto|der Rotwein|o vinho tinto
+le vin blanc||the white wine|el vino blanco|der Weißwein|o vinho branco
+la bouteille|🍾|the bottle|la botella|die Flasche|a garrafa
+le verre (pour boire)|🥛|the glass|el vaso ~ la copa|das Glas|o copo
+la tasse|☕|the cup|la taza|die Tasse|a xícara ~ a chávena
+la canette|🥫|the can|la lata|die Dose|a lata
+la paille||the straw|la pajita ~ el popote|der Strohhalm|o canudo ~ a palhinha
+l'alcool||the alcohol|el alcohol|der Alkohol|o álcool
+=Un jus d'orange sans glaçons, s'il vous plaît.|An orange juice without ice, please.|Un zumo de naranja sin hielo, por favor.|Einen Orangensaft ohne Eis, bitte.|Um suco de laranja sem gelo, por favor.
+=Une bouteille de vin rouge pour la table.|A bottle of red wine for the table.|Una botella de vino tinto para la mesa.|Eine Flasche Rotwein für den Tisch.|Uma garrafa de vinho tinto para a mesa.
+#35|Couverts et ustensiles|🍴
+l'assiette|🍽️|the plate|el plato|der Teller|o prato
+le bol|🥣|the bowl|el tazón ~ el cuenco ~ el bol|die Schüssel ~ die Schale|a tigela ~ a taça
+la fourchette|🍴|the fork|el tenedor|die Gabel|o garfo
+le couteau|🔪|the knife|el cuchillo|das Messer|a faca
+la cuillère|🥄|the spoon|la cuchara|der Löffel|a colher
+la petite cuillère||the teaspoon|la cucharilla ~ la cucharita|der Teelöffel ~ der Kaffeelöffel|a colher de chá ~ a colherinha
+la nappe||the tablecloth|el mantel|die Tischdecke|a toalha de mesa
+la serviette (de table)||the napkin ~ the serviette|la servilleta|die Serviette|o guardanapo
+la casserole||the saucepan ~ the pan ~ the pot|la cacerola ~ el cazo|der Kochtopf ~ der Topf|a panela ~ o tacho
+la poêle|🍳|the frying pan ~ the pan|la sartén|die Pfanne|a frigideira
+le couvercle||the lid|la tapa|der Deckel|a tampa
+le saladier|🥗|the salad bowl|la ensaladera|die Salatschüssel|a saladeira
+la louche||the ladle|el cucharón ~ el cazo|die Kelle ~ die Schöpfkelle|a concha
+la râpe||the grater|el rallador|die Reibe|o ralador
+le tire-bouchon||the corkscrew|el sacacorchos|der Korkenzieher|o saca-rolhas
+l'ouvre-boîte||the tin opener ~ the can opener|el abrelatas|der Dosenöffner|o abridor de latas ~ o abre-latas
+la planche à découper||the chopping board ~ the cutting board|la tabla de cortar|das Schneidebrett|a tábua de cortar ~ a tábua de cozinha
+la passoire||the colander ~ the strainer ~ the sieve|el colador ~ el escurridor|das Sieb|a peneira ~ o escorredor ~ o coador
+le plateau||the tray|la bandeja|das Tablett|a bandeja ~ o tabuleiro
+le bouchon||the cork ~ the stopper|el corcho ~ el tapón|der Korken|a rolha
+=Il manque une fourchette et un couteau.|A fork and a knife are missing.|Faltan un tenedor y un cuchillo.|Es fehlen eine Gabel und ein Messer.|Faltam um garfo e uma faca.
+=Pose le couvercle sur la casserole.|Put the lid on the saucepan.|Pon la tapa en la cacerola.|Leg den Deckel auf den Topf.|Coloque a tampa na panela.
+#36|Faire la cuisine|👩‍🍳
+la recette|📖|the recipe|la receta|das Rezept|a receita
+l'ingrédient||the ingredient|el ingrediente|die Zutat|o ingrediente
+cuisiner|👩‍🍳|to cook|cocinar|kochen|cozinhar
+cuire au four||to bake|hornear|backen|assar
+faire bouillir||to boil|hervir|zum Kochen bringen ~ kochen|ferver
+frire||to fry|freír|braten ~ frittieren|fritar
+griller||to grill|asar a la parrilla ~ asar|grillen|grelhar
+couper|🔪|to cut|cortar|schneiden|cortar
+éplucher||to peel|pelar|schälen|descascar
+mélanger||to mix|mezclar|mischen ~ vermischen|misturar
+ajouter||to add|añadir ~ agregar|hinzufügen|adicionar ~ acrescentar
+verser||to pour|verter ~ echar|gießen ~ eingießen|despejar ~ derramar ~ verter
+remuer||to stir|remover ~ revolver|rühren ~ umrühren|mexer
+goûter||to taste|probar|probieren ~ kosten|provar ~ experimentar
+servir||to serve|servir|servieren|servir
+chauffer||to heat ~ to heat up|calentar|erhitzen ~ erwärmen|esquentar ~ aquecer
+congeler|🥶|to freeze|congelar|einfrieren|congelar
+décongeler||to defrost ~ to thaw|descongelar|auftauen|descongelar
+mettre la table||to set the table ~ to lay the table|poner la mesa|den Tisch decken|pôr a mesa
+débarrasser la table||to clear the table|recoger la mesa ~ quitar la mesa|den Tisch abräumen|tirar a mesa ~ levantar a mesa
+=Coupe les légumes, puis ajoute du sel.|Cut the vegetables, then add salt.|Corta las verduras y luego añade sal.|Schneide das Gemüse und füge dann Salz hinzu.|Corte os legumes e depois adicione sal.
+=Peux-tu mettre la table ?|Can you set the table?|¿Puedes poner la mesa?|Kannst du den Tisch decken?|Você pode pôr a mesa?
+#37|Goûts et textures|😋
+sucré||sweet|dulce|süß|doce
+salé||salty|salado|salzig|salgado
+amer||bitter|amargo|bitter|amargo
+acide|🍋|sour ~ acidic|ácido ~ agrio|sauer|azedo ~ ácido
+épicé|🌶️|spicy ~ hot|picante|scharf|picante ~ apimentado
+délicieux|😋|delicious ~ tasty|delicioso ~ rico|köstlich ~ lecker|delicioso ~ gostoso
+dégoûtant|🤮|disgusting|asqueroso ~ repugnante|ekelhaft ~ eklig|nojento
+frais (du jour)||fresh|fresco|frisch|fresco
+cru|🍣|raw|crudo|roh|cru
+cuit||cooked|cocido ~ cocinado|gekocht ~ gar|cozido
+bien cuit||well done|muy hecho ~ bien cocido|durchgebraten ~ gut durch|bem passado
+saignant||rare|poco hecho|blutig|malpassado ~ mal passado
+mûr||ripe|maduro|reif|maduro
+pourri|🤢|rotten|podrido|faul ~ verfault ~ verdorben|podre ~ estragado
+croquant||crunchy ~ crispy|crujiente|knusprig|crocante ~ estaladiço
+tendre||tender|tierno|zart|macio ~ tenro
+juteux||juicy|jugoso|saftig|suculento
+sec||dry|seco|trocken|seco
+végétarien|🥗|vegetarian|vegetariano|vegetarisch|vegetariano
+bio|🌱|organic|ecológico ~ orgánico|biologisch ~ bio|orgânico ~ biológico
+=Ce plat est trop salé et trop épicé.|This dish is too salty and too spicy.|Este plato está demasiado salado y demasiado picante.|Dieses Gericht ist zu salzig und zu scharf.|Este prato está salgado demais e picante demais.
+=La viande est tendre et juteuse.|The meat is tender and juicy.|La carne está tierna y jugosa.|Das Fleisch ist zart und saftig.|A carne está macia e suculenta.
+#38|Au restaurant|🧑‍🍳
+le restaurant||the restaurant|el restaurante|das Restaurant|o restaurante
+le serveur|🤵|the waiter|el camarero ~ el mesero|der Kellner|o garçom ~ o empregado de mesa
+la serveuse||the waitress|la camarera ~ la mesera|die Kellnerin|a garçonete ~ a empregada de mesa
+le client||the customer ~ the client|el cliente|der Kunde|o cliente
+le cuisinier|🧑‍🍳|the cook ~ the chef|el cocinero|der Koch|o cozinheiro
+la commande||the order|el pedido|die Bestellung|o pedido
+l'addition|🧾|the bill ~ the check|la cuenta|die Rechnung|a conta
+le pourboire||the tip|la propina|das Trinkgeld|a gorjeta
+l'entrée (plat)||the starter ~ the appetizer|el primer plato ~ el entrante|die Vorspeise|a entrada
+le plat principal||the main course|el segundo plato ~ el plato principal|das Hauptgericht|o prato principal
+la portion||the portion ~ the serving|la porción ~ la ración|die Portion|a porção
+la réservation||the reservation ~ the booking|la reserva ~ la reservación|die Reservierung|a reserva
+la spécialité||the speciality ~ the specialty|la especialidad|die Spezialität|a especialidade
+le repas||the meal|la comida|die Mahlzeit ~ das Essen|a refeição
+le déjeuner||the lunch|el almuerzo ~ la comida|das Mittagessen|o almoço
+le dîner|🌙|the dinner ~ the supper|la cena|das Abendessen|o jantar
+le goûter||the snack ~ the afternoon snack|la merienda|der Snack ~ die Zwischenmahlzeit|o lanche
+l'appétit||the appetite|el apetito|der Appetit|o apetite
+commander||to order|pedir|bestellen|pedir
+à emporter|🥡|to take away ~ to go ~ takeaway|para llevar|zum Mitnehmen|para viagem ~ para levar
+=Le serveur apporte l'addition.|The waiter brings the bill.|El camarero trae la cuenta.|Der Kellner bringt die Rechnung.|O garçom traz a conta.
+=Le déjeuner est à midi et demi.|Lunch is at half past twelve.|El almuerzo es a las doce y media.|Das Mittagessen ist um halb eins.|O almoço é ao meio-dia e meia.
+#39|Plats et préparations|🍲
+le plat|🍛|the dish|el plato|das Gericht|o prato
+la salade|🥗|the salad|la ensalada|der Salat|a salada
+la sauce||the sauce|la salsa|die Soße|o molho
+la purée||the mashed potatoes ~ the mash|el puré ~ el puré de patatas|das Püree ~ der Kartoffelbrei|o purê ~ o puré
+l'omelette|🍳|the omelette ~ the omelet|la tortilla ~ la tortilla francesa|das Omelett|a omelete
+le ragoût|🍲|the stew|el guiso ~ el estofado|der Eintopf ~ das Ragout|o ensopado ~ o guisado
+le rôti|🍖|the roast|el asado|der Braten|o assado
+le bouillon||the broth ~ the stock|el caldo|die Brühe|o caldo
+la brochette|🍢|the skewer ~ the kebab|la brocheta ~ el pincho|der Spieß|o espetinho ~ o espeto ~ a espetada
+le hamburger|🍔|the hamburger ~ the burger|la hamburguesa|der Hamburger ~ der Burger|o hambúrguer
+le pain grillé|🍞|the toast|la tostada|der Toast ~ das Toastbrot|a torrada ~ o pão torrado
+la tranche||the slice|la rebanada ~ la rodaja ~ la loncha|die Scheibe|a fatia
+le morceau||the piece|el trozo ~ el pedazo|das Stück|o pedaço ~ o bocado
+la miette||the crumb|la miga|der Krümel|a migalha
+la conserve|🥫|the tinned food ~ the canned food|la conserva|die Konserve|o enlatado ~ a conserva
+le surgelé||the frozen food|el congelado ~ los congelados|die Tiefkühlkost|o congelado ~ os congelados
+les restes||the leftovers|las sobras ~ los restos|die Reste|as sobras ~ os restos
+le barbecue||the barbecue|la barbacoa ~ la parrillada|die Grillparty ~ der Grill|o churrasco
+le pique-nique|🧺|the picnic|el picnic|das Picknick|o piquenique
+nourrissant||nourishing ~ nutritious|nutritivo|nahrhaft|nutritivo
+=Il reste un morceau de gâteau.|There is one piece of cake left.|Queda un trozo de pastel.|Es ist noch ein Stück Kuchen da.|Ainda tem um pedaço de bolo.
+=On fait un barbecue samedi.|We are having a barbecue on Saturday.|Hacemos una barbacoa el sábado.|Wir grillen am Samstag.|Vamos fazer um churrasco no sábado.
+@vetements|Vêtements et beauté|👕
+#40|Les vêtements|👕
+le vêtement||the piece of clothing ~ the garment|la prenda ~ la ropa|das Kleidungsstück|a roupa ~ a peça de roupa
+le T-shirt|👕|the T-shirt|la camiseta ~ la playera|das T-Shirt|a camiseta ~ a t-shirt
+le pull||the jumper ~ the sweater ~ the pullover|el jersey ~ el suéter|der Pullover ~ der Pulli|o suéter ~ a camisola
+la veste||the jacket|la chaqueta|die Jacke|a jaqueta ~ o casaco
+la jupe||the skirt|la falda ~ la pollera|der Rock|a saia
+le jean|👖|the jeans|los vaqueros ~ los jeans|die Jeans|a calça jeans ~ as calças de ganga ~ o jeans
+le short|🩳|the shorts|los pantalones cortos ~ el pantalón corto|die kurze Hose ~ die Shorts|o short ~ os calções
+le costume|🤵|the suit|el traje|der Anzug|o terno ~ o fato
+la cravate|👔|the tie|la corbata|die Krawatte|a gravata
+le chemisier|👚|the blouse|la blusa|die Bluse|a blusa
+les sous-vêtements||the underwear|la ropa interior|die Unterwäsche|a roupa íntima ~ a roupa interior
+la culotte|🩲|the knickers ~ the panties|las bragas ~ la bombacha|der Slip ~ die Unterhose|a calcinha ~ as cuecas
+le soutien-gorge||the bra|el sujetador ~ el sostén ~ el brasier|der BH ~ der Büstenhalter|o sutiã
+les chaussettes|🧦|the socks|los calcetines ~ las medias|die Socken|as meias
+les collants||the tights ~ the pantyhose|las medias ~ los pantis|die Strumpfhose|a meia-calça ~ os collants
+le pyjama||the pyjamas ~ the pajamas|el pijama|der Schlafanzug ~ der Pyjama|o pijama
+le maillot de bain|🩱|the swimsuit ~ the bathing suit|el bañador ~ el traje de baño|der Badeanzug ~ die Badehose|o maiô ~ o fato de banho
+l'imperméable||the raincoat|el impermeable ~ el chubasquero|der Regenmantel|a capa de chuva ~ a gabardina
+le gilet||the cardigan ~ the waistcoat ~ the vest|el chaleco ~ la rebeca|die Strickjacke ~ die Weste|o colete ~ o casaquinho
+l'uniforme||the uniform|el uniforme|die Uniform|o uniforme
+=Je cherche un pull et une veste.|I am looking for a jumper and a jacket.|Busco un jersey y una chaqueta.|Ich suche einen Pullover und eine Jacke.|Procuro um suéter e uma jaqueta.
+=Mets tes chaussettes et ton pyjama.|Put on your socks and your pyjamas.|Ponte los calcetines y el pijama.|Zieh deine Socken und deinen Schlafanzug an.|Coloque as meias e o pijama.
+#41|Accessoires et chaussures|👜
+le chapeau|👒|the hat|el sombrero|der Hut|o chapéu
+la casquette|🧢|the cap|la gorra|die Kappe ~ die Mütze|o boné
+le bonnet||the woolly hat ~ the beanie|el gorro|die Wollmütze ~ die Mütze|o gorro ~ a touca
+l'écharpe|🧣|the scarf|la bufanda|der Schal|o cachecol
+les gants|🧤|the gloves|los guantes|die Handschuhe|as luvas
+la ceinture||the belt|el cinturón|der Gürtel|o cinto
+le sac à main|👜|the handbag ~ the purse|el bolso ~ la cartera|die Handtasche|a bolsa ~ a mala de mão ~ a carteira
+le portefeuille|👛|the wallet|la cartera ~ la billetera|das Portemonnaie ~ die Geldbörse ~ der Geldbeutel|a carteira
+le parapluie|☂️|the umbrella|el paraguas|der Regenschirm|o guarda-chuva ~ o chapéu de chuva
+les lunettes|👓|the glasses|las gafas ~ los lentes ~ los anteojos|die Brille|os óculos
+les lunettes de soleil|🕶️|the sunglasses|las gafas de sol ~ los lentes de sol|die Sonnenbrille|os óculos de sol ~ os óculos escuros
+la montre|⌚|the watch|el reloj de pulsera ~ el reloj|die Armbanduhr ~ die Uhr|o relógio de pulso ~ o relógio
+la bague|💍|the ring|el anillo|der Ring|o anel
+le collier|📿|the necklace|el collar|die Halskette ~ die Kette|o colar
+le bracelet||the bracelet|la pulsera ~ el brazalete|das Armband|a pulseira
+les boucles d'oreilles||the earrings|los pendientes ~ los aretes ~ los aros|die Ohrringe|os brincos
+les bottes|👢|the boots|las botas|die Stiefel|as botas
+les baskets|👟|the trainers ~ the sneakers|las zapatillas ~ las zapatillas de deporte ~ los tenis|die Turnschuhe ~ die Sneaker|os tênis ~ o tênis ~ as sapatilhas
+les sandales|👡|the sandals|las sandalias|die Sandalen|as sandálias
+les pantoufles||the slippers|las pantuflas ~ las zapatillas de casa|die Hausschuhe ~ die Pantoffeln|os chinelos ~ as pantufas
+=Prends ton écharpe et tes gants.|Take your scarf and your gloves.|Toma la bufanda y los guantes.|Nimm deinen Schal und deine Handschuhe.|Pegue o cachecol e as luvas.
+=Cette bague était à ma grand-mère.|This ring belonged to my grandmother.|Este anillo era de mi abuela.|Dieser Ring gehörte meiner Großmutter.|Este anel era da minha avó.
+#42|Tissus et couture|🧵
+le tissu||the fabric ~ the cloth|la tela|der Stoff|o tecido
+le coton||the cotton|el algodón|die Baumwolle|o algodão
+la laine|🧶|the wool|la lana|die Wolle|a lã
+la soie||the silk|la seda|die Seide|a seda
+le cuir||the leather|el cuero ~ la piel|das Leder|o couro
+le lin||the linen|el lino|das Leinen|o linho
+la poche||the pocket|el bolsillo|die Tasche ~ die Hosentasche|o bolso
+le bouton||the button|el botón|der Knopf|o botão
+la fermeture éclair||the zip ~ the zipper|la cremallera ~ el cierre|der Reißverschluss|o zíper ~ o fecho-éclair
+la manche||the sleeve|la manga|der Ärmel|a manga
+le col||the collar|el cuello|der Kragen|a gola ~ o colarinho
+l'aiguille|🪡|the needle|la aguja|die Nadel|a agulha
+le fil|🧵|the thread|el hilo|der Faden|a linha ~ o fio
+les ciseaux|✂️|the scissors|las tijeras|die Schere|a tesoura
+le trou||the hole|el agujero|das Loch|o buraco
+le nœud|🎀|the knot ~ the bow|el nudo ~ el lazo|der Knoten ~ die Schleife|o nó ~ o laço
+à rayures||striped|a rayas ~ de rayas|gestreift|listrado ~ às riscas
+à carreaux||checked ~ checkered|a cuadros ~ de cuadros|kariert|xadrez ~ aos quadrados
+uni (tissu)||plain|liso|einfarbig|liso
+coudre|🧵|to sew|coser|nähen|costurar ~ coser
+=Cette chemise est en coton.|This shirt is made of cotton.|Esta camisa es de algodón.|Dieses Hemd ist aus Baumwolle.|Esta camisa é de algodão.
+=Il y a un trou dans la manche.|There is a hole in the sleeve.|Hay un agujero en la manga.|Im Ärmel ist ein Loch.|Há um buraco na manga.
+#43|Essayer et porter|🛍️
+la taille (vêtement)||the size|la talla|die Kleidergröße ~ die Größe|o tamanho
+la pointure||the shoe size|el número ~ el número de zapato|die Schuhgröße|o número do sapato ~ o número
+la cabine d'essayage||the fitting room ~ the changing room|el probador|die Umkleidekabine|o provador
+la mode||the fashion|la moda|die Mode|a moda
+la marque||the brand|la marca|die Marke|a marca
+étroit||narrow ~ tight|estrecho|eng ~ schmal|estreito ~ apertado
+large||wide|ancho|breit ~ weit|largo
+court||short|corto|kurz|curto
+long||long|largo|lang|longo ~ comprido
+serré||tight|apretado ~ ajustado|eng ~ eng anliegend|justo ~ apertado
+à la mode|😎|fashionable ~ trendy ~ in fashion|de moda|modisch ~ in Mode|na moda
+démodé||old-fashioned ~ out of fashion|pasado de moda ~ anticuado|altmodisch|fora de moda ~ antiquado
+porter (un vêtement)||to wear|llevar ~ usar|tragen|usar ~ vestir
+s'habiller|👗|to get dressed|vestirse|sich anziehen|vestir-se ~ se vestir
+se déshabiller||to get undressed|desvestirse ~ desnudarse|sich ausziehen|despir-se ~ tirar a roupa ~ se despir
+essayer (un vêtement)||to try on|probarse ~ probar|anprobieren|experimentar ~ provar
+mettre (un vêtement)||to put on|ponerse|anziehen|vestir ~ pôr ~ colocar
+enlever (un vêtement)||to take off|quitarse|ausziehen|tirar
+aller bien (à quelqu'un)||to suit|quedar bien ~ sentar bien|gut stehen ~ stehen|ficar bem
+changer de vêtements||to change clothes ~ to get changed|cambiarse ~ cambiarse de ropa|sich umziehen|trocar de roupa ~ mudar de roupa
+=Avez-vous la taille au-dessus ?|Do you have the next size up?|¿Tiene una talla más?|Haben Sie das eine Nummer größer?|Tem um tamanho maior?
+=Cette robe te va bien.|That dress suits you.|Ese vestido te queda bien.|Dieses Kleid steht dir gut.|Este vestido fica bem em você.
+#44|Beauté et coiffure|💇
+le coiffeur|💇|the hairdresser|el peluquero|der Friseur|o cabeleireiro
+la coupe de cheveux||the haircut|el corte de pelo|der Haarschnitt|o corte de cabelo
+la coiffure||the hairstyle|el peinado|die Frisur|o penteado
+le maquillage|💄|the make-up ~ the makeup|el maquillaje|das Make-up ~ die Schminke|a maquiagem ~ a maquilhagem
+le rouge à lèvres|💄|the lipstick|el pintalabios ~ el lápiz labial|der Lippenstift|o batom
+le vernis à ongles|💅|the nail polish ~ the nail varnish|el esmalte de uñas ~ el pintaúñas|der Nagellack|o esmalte ~ o verniz de unhas
+la crème hydratante||the moisturizer ~ the moisturiser ~ the moisturizing cream|la crema hidratante|die Feuchtigkeitscreme|o creme hidratante ~ o hidratante
+le salon de beauté||the beauty salon|el salón de belleza|der Schönheitssalon ~ das Kosmetikstudio|o salão de beleza
+la teinture||the dye ~ the hair dye|el tinte|die Haarfarbe ~ die Färbung|a tintura ~ a tinta de cabelo
+la frange||the fringe ~ the bangs|el flequillo|der Pony|a franja
+la queue de cheval||the ponytail|la coleta ~ la cola de caballo|der Pferdeschwanz|o rabo de cavalo
+la tresse||the braid ~ the plait|la trenza|der Zopf|a trança
+le tatouage||the tattoo|el tatuaje|die Tätowierung ~ das Tattoo|a tatuagem
+le massage|💆|the massage|el masaje|die Massage|a massagem
+la perruque||the wig|la peluca|die Perücke|a peruca
+le bijou|💎|the jewel ~ the piece of jewellery|la joya|der Schmuck ~ das Schmuckstück|a joia
+se maquiller||to put on make-up ~ to put on makeup|maquillarse|sich schminken|maquiar-se ~ se maquiar ~ maquilhar-se
+se coiffer||to do one's hair ~ to comb one's hair|peinarse|sich kämmen ~ sich frisieren|pentear-se ~ se pentear
+se détendre||to relax|relajarse|sich entspannen|relaxar ~ descontrair
+la beauté||the beauty|la belleza|die Schönheit|a beleza
+=Je voudrais une coupe de cheveux.|I would like a haircut.|Quisiera un corte de pelo.|Ich hätte gern einen Haarschnitt.|Eu queria um corte de cabelo.
+=Elle porte un petit tatouage au poignet.|She has a small tattoo on her wrist.|Lleva un pequeño tatuaje en la muñeca.|Sie hat ein kleines Tattoo am Handgelenk.|Ela tem uma pequena tatuagem no pulso.

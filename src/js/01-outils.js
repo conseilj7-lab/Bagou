@@ -13,6 +13,7 @@ function typo(s) {
 }
 const fr = s => ech(typo(s));
 /* Même soin pour les textes écrits directement dans les gabarits */
+const bas1 = t => t.charAt(0).toLowerCase() + t.slice(1);
 function soigner(z) {
   const w = document.createTreeWalker(z, NodeFilter.SHOW_TEXT); let n;
   while ((n = w.nextNode())) { const t = n.nodeValue; if (/['?!:;%]/.test(t) && !/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode.nodeName)) { const u = n.parentNode.closest && n.parentNode.closest('.cib') ? t.replace(/'/g, '’') : typo(t); if (u !== t) n.nodeValue = u; } }
