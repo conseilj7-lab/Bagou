@@ -1,0 +1,211 @@
+@L ñ á é í ó ú ü ¿ ¡
+@G
+>2|Se passer du pronom
+La terminaison du verbe suffit : « hablo » veut déjà dire « je parle ». On n'ajoute « yo », « tú » ou « él » que pour insister.
+=Hablo francés.|Je parle français.
+=¿Hablas español?|Tu parles espagnol ?
+=Vivimos en Madrid.|Nous habitons à Madrid.
+?___ en París.|Vivo|Vive|Vives|J'habite à Paris.
+?¿___ francés?|Hablas|Hablo|Hablamos|Tu parles français ?
+>3|Ser ou estar : deux verbes « être »
+« Ser » décrit ce qu'on est : identité, origine, métier. « Estar » décrit un état ou un lieu : fatigué, malade, à la maison.
+=Soy francés.|Je suis français.
+=Estoy cansado.|Je suis fatigué.
+=La llave está en la mesa.|La clé est sur la table.
+?___ cansado.|Estoy|Soy|Está|Je suis fatigué.
+?___ de Francia.|Soy|Estoy|Es|Je suis de France.
+?La estación ___ cerca.|está|es|son|La gare est près d'ici.
+>5|Le genre des noms
+Les noms en -o sont en général masculins, ceux en -a féminins. Quelques pièges : el agua, la mano, el problema, el día.
+=el libro, los libros|le livre, les livres
+=la mesa, las mesas|la table, les tables
+=el agua fría|l'eau froide
+?___ leche está fría.|La|El|Los|Le lait est froid.
+?Hay un problema con ___ llave.|la|el|lo|Il y a un problème avec la clé.
+>8|Tener pour les sensations
+Comme en français, on « a » faim, soif, froid et un âge. On dit aussi « tener que » pour une obligation.
+=Tengo hambre.|J'ai faim.
+=Tengo treinta años.|J'ai trente ans.
+=Tengo que trabajar.|Je dois travailler.
+?___ hambre.|Tengo|Estoy|Soy|J'ai faim.
+?Tengo ___ trabajar.|que|de|a|Je dois travailler.
+>9|Hay ou está
+« Hay » signale qu'une chose existe : il y a. « Está » dit où se trouve une chose déjà connue.
+=Hay un banco en la calle.|Il y a une banque dans la rue.
+=El banco está a la derecha.|La banque est à droite.
+?¿___ una farmacia cerca?|Hay|Está|Es|Il y a une pharmacie près d'ici ?
+?La farmacia ___ a la izquierda.|está|hay|es|La pharmacie est à gauche.
+>19|Gustar : ça me plaît
+« Me gusta » veut dire littéralement « ça me plaît ». Au pluriel, le verbe suit la chose aimée : me gustan los gatos.
+=Me gusta el café.|J'aime le café.
+=Me gustan los libros.|J'aime les livres.
+=¿Te gusta cocinar?|Tu aimes cuisiner ?
+?Me ___ los libros.|gustan|gusta|gusto|J'aime les livres.
+?A mí me ___ el mar.|gusta|gustan|gusto|Moi, j'aime la mer.
+>26|Les verbes pronominaux
+« Se lever » donne « levantarse ». Le petit mot se place devant le verbe conjugué, ou collé à la fin de l'infinitif.
+=Me levanto a las siete.|Je me lève à sept heures.
+=Quiero acostarme temprano.|Je veux me coucher tôt.
+?___ levanto a las seis.|Me|Se|Te|Je me lève à six heures.
+?¿A qué hora ___ acuestas?|te|me|se|À quelle heure tu te couches ?
+>31|Deux passés
+« He comido » relie l'action à aujourd'hui. « Comí » raconte une action terminée, hier par exemple. En Amérique latine, « comí » s'emploie presque partout.
+=Hoy he trabajado mucho.|Aujourd'hui, j'ai beaucoup travaillé.
+=Ayer trabajé todo el día.|Hier, j'ai travaillé toute la journée.
+?Ayer ___ a la playa.|fui|voy|iré|Hier, je suis allé à la plage.
+?¿Qué ___ ayer?|hiciste|haces|harás|Qu'est-ce que tu as fait hier ?
+>32|Le futur avec ir a
+« Voy a » + infinitif fonctionne comme « je vais » + infinitif. N'oublie pas le petit « a ».
+=Voy a visitar a mi madre.|Je vais rendre visite à ma mère.
+=Vamos a viajar.|Nous allons voyager.
+?Voy ___ comer.|a|de|que|Je vais manger.
+?¿Qué ___ a hacer mañana?|vas|voy|van|Qu'est-ce que tu vas faire demain ?
+>37|Comparer
+Más... que, menos... que, tan... como. Bueno devient mejor, malo devient peor.
+=más rápido que|plus rapide que
+=tan alto como yo|aussi grand que moi
+=mejor, peor|mieux, pire
+?El tren es ___ rápido que el autobús.|más|tan|muy|Le train est plus rapide que le bus.
+?Es tan alto ___ yo.|como|que|de|Il est aussi grand que moi.
+>41|Por ou para
+« Para » vise un but ou un destinataire. « Por » donne une cause, un échange ou un passage.
+=Es importante para mí.|C'est important pour moi.
+=Gracias por la ayuda.|Merci pour l'aide.
+=Paseo por la calle.|Je me promène dans la rue.
+?Gracias ___ el mensaje.|por|para|a|Merci pour le message.
+?Este regalo es ___ ti.|para|por|de|Ce cadeau est pour toi.
+>42|Exprimer un souhait ou une hypothèse
+Après « espero que », on emploie le subjonctif. Pour l'imaginaire : si + tuviera, puis le conditionnel en -ía.
+=Espero que todo vaya bien.|J'espère que tout ira bien.
+=Si tuviera tiempo, viajaría.|Si j'avais le temps, je voyagerais.
+?Si ___ tiempo, viajaría más.|tuviera|tengo|tendré|Si j'avais le temps, je voyagerais plus.
+?Me ___ aprender a nadar.|gustaría|gusta que|gustaba que|J'aimerais apprendre à nager.
+@V
+:P|yo|tú|él, ella|nosotros|vosotros|ellos, ellas
+ser|être (identité)|soy|eres|es|somos|sois|son
+estar|être (état, lieu)|estoy|estás|está|estamos|estáis|están
+tener|avoir|tengo|tienes|tiene|tenemos|tenéis|tienen
+ir|aller|voy|vas|va|vamos|vais|van
+hacer|faire|hago|haces|hace|hacemos|hacéis|hacen
+hablar|parler|hablo|hablas|habla|hablamos|habláis|hablan
+comer|manger|como|comes|come|comemos|coméis|comen
+vivir|vivre, habiter|vivo|vives|vive|vivimos|vivís|viven
+querer|vouloir|quiero|quieres|quiere|queremos|queréis|quieren
+poder|pouvoir|puedo|puedes|puede|podemos|podéis|pueden
+@R
+>
+¡Buenos días! ¿Qué le pongo?|Quiero un café, por favor.|Un té, por favor.
+¿Con leche?|Sí, por favor.|No, gracias, sin leche.
+¿Quiere comer algo?|Sí, un cruasán.|No, gracias, eso es todo.
+¿Para tomar aquí o para llevar?|Para tomar aquí.|Para llevar.
+Son cuatro euros.|Aquí tiene. ¡Gracias!|¿Puedo pagar con tarjeta?
+¡Gracias, que tenga un buen día!
+>
+¡Hola! ¿Cómo te llamas?|Me llamo Lena.|Soy Lena.
+¡Encantado! ¿De dónde eres?|Soy de Francia.|Soy de París.
+¿A qué te dedicas?|Trabajo en una oficina.|Soy estudiante.
+¿Y qué te gusta hacer?|Me gusta leer y cocinar.|Me gusta la música.
+¿Tomamos un café mañana?|¡Con mucho gusto!|Lo siento, no puedo.
+¡Genial, hasta pronto!
+>
+¡Buenas noches y bienvenida! ¿Tiene una reserva?|Sí, tengo una reserva.|No, ¿tiene una habitación libre?
+¿Para cuántas noches?|Para dos noches.|Solo una noche.
+¿Una cama grande o dos camas?|Una cama grande, por favor.|Dos camas, por favor.
+¿Tiene alguna pregunta?|¿A qué hora es el desayuno?|¿Hay wifi?
+Aquí tiene su llave. Habitación doce.|¡Gracias, buenas noches!|Gracias. ¿Dónde está el ascensor?
+¡Que tenga una buena estancia!
+>
+Buenos días, ¿le puedo ayudar?|Quiero un billete para Berlín.|¿A qué hora sale el próximo tren?
+¿Para cuándo?|Para mañana por la mañana.|Para hoy.
+¿Solo ida o ida y vuelta?|Solo ida.|Ida y vuelta.
+Son treinta euros. ¿Cómo va a pagar?|Con tarjeta.|En efectivo.
+Aquí tiene su billete. ¿Algo más?|¿De qué vía sale el tren?|No, eso es todo, gracias.
+¡Buen viaje!
+>
+Buenos días. ¿Qué le pasa?|Me duele la cabeza.|No me siento bien.
+¿Desde cuándo?|Desde ayer.|Desde hace tres días.
+¿Tiene fiebre?|Sí, un poco.|No, creo que no.
+¿Es alérgica a algún medicamento?|No, a ninguno.|Sí, a la penicilina.
+Descanse y beba mucha agua.|Gracias, doctor.|¿Cuándo tengo que volver?
+¡Que se mejore!
+>
+Buenos días. Hábleme de usted.|Tengo cinco años de experiencia.|Soy ingeniero y me gusta aprender.
+¿Por qué quiere trabajar aquí?|Su empresa me interesa mucho.|Busco un nuevo reto.
+¿Cuáles son sus puntos fuertes?|Soy organizado y paciente.|Trabajo bien en equipo.
+¿Cuándo puede empezar?|El mes que viene.|Enseguida.
+¿Tiene alguna pregunta?|¿Cuántos días de vacaciones hay?|¿Cómo es un día de trabajo?
+Gracias, le llamaremos.
+@H
+>El gato del café
+Cada mañana, Lena toma un café en el mismo lugar.
+Un día, ve un gatito negro debajo de su mesa.
+«¡Hola, tú! ¿Tienes hambre?», pregunta.
+Le da un poco de leche.
+Al día siguiente, el gato está allí otra vez.
+El camarero sonríe: «La está esperando».
+Ahora, Lena ya no toma su café sola.
+Y el gato tiene por fin un nombre: Azúcar.
+>La maleta azul
+Alex llega al aeropuerto de Lisboa, muy cansado.
+Coge una maleta azul y va al hotel.
+En la habitación, abre la maleta: ¡está llena de libros!
+No es su maleta.
+Encuentra un número de teléfono y llama.
+«Yo tengo su ropa y usted tiene mis libros», dice una mujer riendo.
+Se encuentran en un café y hablan durante tres horas.
+Desde ese día, Alex nunca más viaja solo.
+>La carta debajo de la puerta
+Cuando Nina se mudó a su nuevo piso, encontró una carta debajo de la puerta.
+«¡Bienvenida! Si necesita algo, llame al número siete.»
+Nina era tímida, así que esperó dos semanas.
+Una noche, no había electricidad en el edificio.
+Cogió una vela y llamó al número siete.
+Un hombre mayor abrió: «¡Por fin! Ya he preparado el té.»
+Hablaron de sus viajes hasta la medianoche.
+Al día siguiente, Nina escribió una carta para el próximo vecino.
+@E
+>Les sons de l'espagnol|r roulé, jota et ñ
+Bonne nouvelle : en espagnol, on prononce presque toutes les lettres. Voici les sons à travailler.
+La jota vient du fond de la gorge, comme si tu soufflais sur tes lunettes.
+=el trabajo|le travail
+Le double r se roule. Commence par dire « d » très vite plusieurs fois.
+=el perro corre|le chien court
+Un seul r entre deux voyelles est léger. Compare ces deux mots.
+=pero, perro|mais, chien
+Le ñ se prononce comme le « gn » de montagne.
+=la mañana|le matin
+Le b et le v se prononcent pareil, très doucement entre deux voyelles.
+=Vivo en Barcelona.|J'habite à Barcelone.
+>Les faux amis|Quand l'espagnol trompe le francophone
+L'espagnol ressemble au français, et c'est parfois un piège.
+« Embarazada » ne veut pas dire embarrassée, mais enceinte.
+=Mi hermana está embarazada.|Ma sœur est enceinte.
+« Salir » veut dire sortir, rien à voir avec salir.
+=Salimos esta noche.|Nous sortons ce soir.
+« Largo » veut dire long. Large se dit « ancho ».
+=Un viaje muy largo.|Un très long voyage.
+« Constipado » veut dire enrhumé.
+=Estoy constipado.|Je suis enrhumé.
+Et « el gato » est le chat, tandis que gâteau se dit « el pastel ».
+=El gato come el pastel.|Le chat mange le gâteau.
+>À table en Espagne|Commander des tapas sans stress
+En Espagne, on déjeune tard, souvent après quatorze heures, et on dîne rarement avant vingt et une heures.
+Au comptoir, on demande une petite part ou une assiette à partager.
+=Una ración de tortilla, por favor.|Une assiette de tortilla, s'il vous plaît.
+Pour une petite bière pression, on dit « una caña ».
+=Ponme una caña.|Sers-moi une petite bière.
+Avant de manger, on se souhaite bon appétit.
+=¡Que aproveche!|Bon appétit !
+Pour partager l'addition.
+=¿Pagamos a medias?|On partage l'addition ?
+Et pour demander la note.
+=La cuenta, por favor.|L'addition, s'il vous plaît.
+@C
+>🕘|Des horaires décalés
+En Espagne, le déjeuner se prend vers 14 h ou 15 h et le dîner vers 21 h ou plus tard. Beaucoup de petites boutiques ferment en début d'après-midi puis rouvrent jusqu'au soir.
+>🌎|Un espagnol, plusieurs accents
+En Espagne, on dit « coche » et « ordenador » ; au Mexique, « carro » et « computadora ». En Amérique latine, « ustedes » remplace « vosotros ». Tu peux choisir l'accent d'Espagne ou du Mexique dans les réglages.
+>👋|Tu ou usted ?
+Le tutoiement vient vite en Espagne, même avec un commerçant. Garde « usted » pour les personnes âgées, les démarches et les situations formelles. En Colombie, « usted » s'emploie parfois même entre amis.
+>🍇|Douze raisins à minuit
+Au réveillon du 31 décembre, les Espagnols mangent douze grains de raisin, un à chaque coup de minuit. Finir à temps porterait chance pour les douze mois à venir.

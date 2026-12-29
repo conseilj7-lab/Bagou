@@ -1,0 +1,704 @@
+#1
+Dzień dobry!
+Dobry wieczór!
+Cześć! ~ Hej!
+Do widzenia!
+dziękuję ~ dzięki
+proszę
+tak
+nie
+-
+Cześć!
+Dzień dobry! Kawa?
+Tak, proszę. Dziękuję!
+Do widzenia!
+#2
+Jak masz na imię? ~ Jak się nazywasz?
+Mam na imię Lena. ~ Nazywam się Lena. ~ Jestem Lena.
+Miło mi! ~ Bardzo mi miło! ~ Miło mi cię poznać!
+Jestem z Francji. ~ Pochodzę z Francji.
+Mieszkam w Paryżu.
+Jestem Francuzem. ~ Jestem Francuzką.
+A ty?
+Mówisz po francusku? ~ Czy mówisz po francusku?
+-
+Cześć! Jak masz na imię?
+Mam na imię Alex. A ty?
+Mam na imię Lena. Miło mi!
+Miło mi! Skąd jesteś?
+#3
+Jak się masz? ~ Co słychać? ~ Jak leci?
+Jak się pan ma? ~ Jak się pani ma?
+Dobrze, dziękuję. ~ Mam się dobrze, dziękuję. ~ W porządku, dziękuję.
+Nieźle.
+Jestem zmęczony. ~ Jestem zmęczona.
+Jestem zadowolony. ~ Jestem zadowolona. ~ Cieszę się.
+Jestem chory. ~ Jestem chora.
+Do zobaczenia wkrótce! ~ Na razie! ~ Do zobaczenia!
+-
+Cześć, Alex! Jak się masz?
+Dobrze, dziękuję. A ty?
+Nieźle, ale jestem zmęczona.
+Odpocznij. Do zobaczenia wkrótce!
+#4
+jeden
+dwa
+trzy
+cztery
+pięć
+sześć
+siedem
+osiem
+dziewięć
+dziesięć
+-
+Ile kaw?
+Dwie, proszę.
+A ile rogalików?
+Trzy. Dziękuję!
+#5
+kawa
+herbata
+woda
+mleko
+cukier
+Poproszę kawę. ~ Chciałbym kawę. ~ Chciałabym kawę.
+bez cukru
+Poproszę rachunek. ~ Rachunek, proszę.
+-
+Dzień dobry! Co podać?
+Poproszę herbatę.
+Z mlekiem?
+Nie, dziękuję, bez mleka.
+#6
+matka ~ mama
+ojciec ~ tata
+siostra
+brat
+córka
+syn
+Mam brata.
+To jest moja rodzina. ~ To moja rodzina. ~ Oto moja rodzina.
+-
+Masz rodzeństwo?
+Tak, mam brata i dwie siostry.
+Jak ma na imię twój brat?
+Ma na imię Max.
+#7
+czerwony
+niebieski
+zielony
+żółty
+czarny
+biały
+Samochód jest czerwony. ~ Auto jest czerwone.
+Jaki jest twój ulubiony kolor?
+-
+Jaki jest twój ulubiony kolor?
+Niebieski. A twój?
+Lubię zielony.
+Mój samochód jest zielony!
+#8
+chleb
+ser
+jabłko
+jajko
+ryba
+mięso
+Jestem głodny. ~ Jestem głodna.
+Jem jabłko.
+-
+Jestem głodna!
+Jest chleb i ser.
+Nie jem sera.
+To zjedz jabłko!
+#9
+dom
+drzwi
+okno
+stół
+krzesło
+łóżko
+Gdzie jest klucz?
+Dom jest duży.
+-
+Gdzie jest klucz?
+Jest na stole.
+A gdzie jest stół?
+Obok okna!
+#10
+Przepraszam.
+Nie rozumiem.
+Wolniej, proszę. ~ Proszę wolniej. ~ Proszę mówić wolniej.
+Czy może pan powtórzyć? ~ Czy może pani powtórzyć? ~ Proszę powtórzyć.
+Jak się mówi „merci” po polsku? ~ Jak powiedzieć „merci” po polsku?
+Mówię trochę po polsku.
+Nie wiem.
+Nie ma za co. ~ Proszę.
+-
+Przepraszam, czy mówi pan po francusku?
+Nie, przepraszam. Nie mówię po francusku.
+Mówię trochę po polsku.
+Mówi pani bardzo dobrze!
+#11
+poniedziałek
+wtorek
+środa
+czwartek
+piątek
+sobota
+niedziela
+dzisiaj ~ dziś
+jutro
+-
+Jaki jest dzisiaj dzień?
+Dzisiaj jest piątek.
+Widzimy się jutro?
+Tak, do soboty!
+#12
+Która jest godzina? ~ Która godzina?
+Jest trzecia. ~ Jest godzina trzecia.
+Jest wpół do dziewiątej. ~ Jest ósma trzydzieści.
+rano ~ poranek
+popołudnie ~ po południu
+wieczór ~ wieczorem
+teraz
+później
+-
+Przepraszam, która jest godzina?
+Jest dziewiąta.
+O której otwiera się muzeum?
+O dziesiątej.
+#13
+dworzec ~ stacja
+ulica
+apteka
+supermarket
+bank
+w lewo ~ na lewo ~ po lewej
+w prawo ~ na prawo ~ po prawej
+prosto
+-
+Przepraszam, gdzie jest dworzec?
+Prosto, potem w lewo.
+Czy to daleko?
+Nie, pięć minut.
+#14
+pociąg
+autobus
+samolot
+samochód ~ auto
+rower
+bilet
+Poproszę dwa bilety. ~ Chciałbym dwa bilety. ~ Chciałabym dwa bilety.
+Pociąg odjeżdża o dziesiątej.
+-
+Bilet do Berlina, proszę.
+W jedną stronę czy w obie strony?
+W obie strony. O której odjeżdża pociąg?
+O dziesiątej, tor trzeci.
+#15
+Stolik dla dwóch osób, proszę. ~ Poproszę stolik dla dwóch osób.
+menu ~ karta dań
+wino
+piwo
+zupa
+deser
+Jestem wegetarianinem. ~ Jestem wegetarianką.
+To jest pyszne! ~ Pyszne! ~ To jest przepyszne!
+-
+Czy państwo już wybrali?
+Tak, poproszę zupę i rybę.
+A do picia?
+Wodę, proszę.
+#16
+Ile to kosztuje? ~ Ile kosztuje?
+To jest za drogie. ~ To za drogie.
+sklep
+pieniądze
+karta płatnicza ~ karta ~ karta kredytowa
+Tylko oglądam. ~ Tylko się rozglądam.
+Wezmę to. ~ Biorę to. ~ Biorę.
+Sklep jest zamknięty.
+-
+W czym mogę pomóc?
+Ile kosztuje ta torba?
+Dwadzieścia euro.
+Dobrze, wezmę ją.
+#17
+koszula
+spodnie
+sukienka
+buty
+płaszcz
+To jest za małe. ~ Jest za małe.
+Czy mogę to przymierzyć? ~ Mogę to przymierzyć?
+Czy jest w czarnym kolorze? ~ Czy jest czarny? ~ Czy macie to w czarnym kolorze?
+-
+Ta koszula jest ładna. Czy mogę ją przymierzyć?
+Oczywiście. Jaki rozmiar?
+Chyba M.
+Przymierzalnie są po prawej.
+#18
+słońce
+deszcz
+śnieg
+wiatr
+Jaka jest pogoda?
+Jest gorąco. ~ Jest ciepło.
+Jest zimno.
+Pada deszcz. ~ Pada.
+-
+Jaka jest pogoda w Paryżu?
+Pada deszcz i jest zimno. A u ciebie?
+Jest ciepło i świeci słońce.
+Ale masz szczęście!
+#19
+muzyka
+książka
+film
+Lubię czytać.
+Gram w piłkę nożną.
+Uwielbiam gotować.
+Co lubisz robić?
+razem
+-
+Co lubisz robić?
+Lubię czytać i słuchać muzyki. A ty?
+Uwielbiam gotować.
+To gotujmy razem!
+#20
+jedenaście
+dwanaście
+dwadzieścia
+trzydzieści
+pięćdziesiąt
+sto
+tysiąc
+Ile masz lat?
+Mam trzydzieści lat.
+-
+Ile masz lat?
+Mam dwadzieścia lat. A ty?
+Mam trzydzieści lat, a moja siostra ma dwanaście lat.
+Jest młoda!
+#21
+hotel
+pokój
+klucz
+śniadanie
+Mam rezerwację.
+O której jest śniadanie?
+Prysznic nie działa.
+na dwie noce
+-
+Dobry wieczór, mam rezerwację.
+Na jakie nazwisko?
+Martin. Pokój na dwie noce.
+Oto pani klucz. Pokój dwunasty.
+#22
+paszport
+walizka
+lot
+wyjście
+Mój lot jest opóźniony. ~ Mój samolot jest opóźniony.
+Zgubiłem walizkę. ~ Zgubiłam walizkę. ~ Zgubiłem moją walizkę.
+miejsce przy oknie
+Szczęśliwej podróży! ~ Miłej podróży!
+-
+Paszport, proszę.
+Proszę. Chciałbym miejsce przy oknie.
+Oczywiście. Czy ma pan walizkę?
+Tak, tylko jedną.
+#23
+Zgubiłem się. ~ Zgubiłam się.
+Czy to daleko? ~ To daleko?
+To bardzo blisko. ~ To jest bardzo blisko. ~ To niedaleko.
+Proszę skręcić w lewo.
+Proszę przejść przez ulicę.
+most
+plac ~ rynek
+Czy może mi pan pokazać na mapie? ~ Czy może mi pani pokazać na mapie? ~ Proszę mi pokazać na mapie.
+-
+Przepraszam, zgubiłam się. Szukam muzeum.
+Proszę przejść przez most i skręcić w prawo.
+Czy mogę tam dojść pieszo?
+Tak, to dziesięć minut stąd.
+#24
+lekarz ~ doktor
+szpital
+lek ~ lekarstwo
+Boli mnie głowa.
+Boli mnie brzuch.
+Mam gorączkę.
+Źle się czuję. ~ Nie czuję się dobrze.
+Mam alergię na orzechy. ~ Jestem uczulony na orzechy. ~ Jestem uczulona na orzechy.
+-
+Co panu dolega?
+Boli mnie głowa i mam gorączkę.
+Od kiedy?
+Od wczoraj wieczorem.
+#25
+głowa
+ręka ~ dłoń
+stopa
+oko
+ucho
+ramię ~ ręka
+noga
+Umyj ręce.
+-
+Co ci jest?
+Boli mnie ramię.
+Możesz ruszać ręką?
+Tak, ale to boli.
+#26
+Wstaję o siódmej.
+Biorę prysznic.
+Idę do pracy. ~ Jadę do pracy.
+Wracam do domu.
+Kładę się późno. ~ Chodzę spać późno. ~ Idę spać późno.
+zawsze
+często
+nigdy
+-
+O której wstajesz?
+O szóstej. Jeżdżę do pracy rowerem.
+A wieczorem?
+Zawsze kładę się wcześnie.
+#27
+warzywa
+pomidor
+ziemniak ~ kartofel
+cebula
+ryż
+sól
+Poproszę kilogram pomidorów. ~ Poproszę kilo pomidorów. ~ Chciałbym kilogram pomidorów.
+To wszystko, dziękuję.
+-
+Co podać?
+Poproszę kilogram ziemniaków.
+Coś jeszcze?
+Nie, to wszystko. Dziękuję.
+#28
+pies
+kot
+ptak
+drzewo
+kwiat
+morze
+góra ~ góry
+plaża
+-
+Wolisz morze czy góry?
+Góry. Lubię spacerować z moim psem.
+Ja lubię plażę.
+Pojedźmy nad morze tego lata!
+#29
+Halo? ~ Słucham?
+Kto mówi? ~ Kto dzwoni?
+Chwileczkę, proszę. ~ Proszę chwilę zaczekać. ~ Moment, proszę.
+Czy mogę zostawić wiadomość? ~ Mogę zostawić wiadomość?
+Jaki jest pana numer? ~ Jaki jest pani numer? ~ Jaki ma pan numer?
+Oddzwonię jutro. ~ Zadzwonię jutro.
+telefon
+Słabo pana słyszę. ~ Słabo panią słyszę. ~ Źle pana słyszę.
+-
+Halo, dzień dobry. Chciałabym rozmawiać z Leną.
+Nie ma jej. Czy chce pani zostawić wiadomość?
+Nie, dziękuję, zadzwonię później.
+Dobrze. Do widzenia!
+#30
+przyjaciel ~ przyjaciółka ~ kolega
+impreza ~ przyjęcie ~ święto
+Chcesz iść do kina? ~ Chcesz pójść do kina?
+Z przyjemnością! ~ Chętnie!
+Przykro mi, nie mogę. ~ Przepraszam, nie mogę.
+Gdzie się spotkamy? ~ Gdzie się spotykamy?
+Zapraszam cię. ~ Ja stawiam.
+Do soboty!
+-
+Chcesz iść dziś wieczorem do kina?
+Przykro mi, nie mogę. Może jutro?
+Dobrze. Gdzie się spotkamy?
+Przed dworcem, o ósmej.
+#31
+wczoraj
+w zeszłym tygodniu ~ zeszły tydzień
+dwa dni temu
+Co robiłeś wczoraj? ~ Co robiłaś wczoraj? ~ Co wczoraj robiłeś?
+Pracowałem cały dzień. ~ Pracowałam cały dzień.
+Jedliśmy w restauracji. ~ Zjedliśmy w restauracji. ~ Jadłyśmy w restauracji.
+Poszedłem na plażę. ~ Poszłam na plażę. ~ Byłem na plaży. ~ Byłam na plaży.
+Było super! ~ Było świetnie!
+-
+Co robiłeś w ten weekend?
+Pojechałem nad morze z przyjaciółmi.
+Była ładna pogoda?
+Tak, było super!
+#32
+w przyszłym tygodniu ~ przyszły tydzień
+w przyszłym roku ~ przyszły rok
+wkrótce ~ niedługo
+Co będziesz robić jutro? ~ Co będziesz robił jutro? ~ Co będziesz robiła jutro?
+Odwiedzę moją mamę. ~ Odwiedzę mamę. ~ Odwiedzę moją matkę.
+Latem będziemy podróżować. ~ Będziemy podróżować latem.
+Uczę się nowego języka.
+Mam nadzieję, że wszystko będzie dobrze.
+-
+Co robisz w przyszłym tygodniu?
+Będę podróżować po Włoszech.
+Służbowo?
+Nie, na wakacjach!
+#33
+praca
+biuro
+kolega ~ koleżanka ~ współpracownik
+spotkanie ~ zebranie
+Czym się pan zajmuje? ~ Czym się pani zajmuje?
+Pracuję w szpitalu.
+Mam spotkanie o dziewiątej.
+Szukam pracy.
+-
+Czym się pan zajmuje?
+Jestem inżynierem. A pani?
+Pracuję w szkole.
+To ciekawe!
+#34
+Szanowni Państwo, ~ Szanowna Pani, Szanowny Panie,
+Dziękuję za wiadomość. ~ Dziękuję za pana wiadomość. ~ Dziękuję za pani wiadomość.
+Mam pytanie.
+Dokument znajduje się w załączniku. ~ W załączniku przesyłam dokument. ~ W załączniku znajdzie pan dokument.
+Czekam na odpowiedź. ~ Czekam na pana odpowiedź. ~ Czekam na pani odpowiedź.
+Z poważaniem, ~ Pozdrawiam,
+spotkanie ~ wizyta ~ termin
+potwierdzić
+-
+Czy dostał pan mój e-mail?
+Tak, dziękuję. Mam pytanie.
+Słucham pana.
+Czy może pani potwierdzić poniedziałkowe spotkanie?
+#35
+wysoki ~ duży
+młody
+stary
+miły ~ uprzejmy
+zabawny ~ śmieszny
+Ona ma długie włosy. ~ Ma długie włosy.
+On nosi okulary. ~ Nosi okulary.
+Jest podobna do mamy. ~ Ona jest podobna do swojej mamy. ~ Jest podobna do matki.
+-
+Jaki jest twój nowy sąsiad?
+Jest wysoki i bardzo miły.
+Nosi okulary?
+Tak, i ma krótkie włosy.
+#36
+szczęśliwy ~ szczęśliwa
+smutny ~ smutna
+zły ~ zła ~ wściekły
+zaniepokojony ~ zmartwiony
+Boję się.
+Nie martw się.
+Co się dzieje? ~ Co się stało?
+Jestem z ciebie dumny. ~ Jestem z ciebie dumna. ~ Jestem dumny z ciebie.
+-
+Wyglądasz na smutnego. Co się dzieje?
+Martwię się egzaminem.
+Nie martw się, dużo pracowałeś.
+Dziękuję, jesteś miła.
+#37
+Pociąg jest szybszy niż autobus. ~ Pociąg jest szybszy od autobusu.
+Ten hotel jest tańszy.
+To najlepsza restauracja w mieście. ~ To jest najlepsza restauracja w mieście.
+To jest to samo. ~ To to samo.
+tak wysoki jak ja ~ tak duży jak ja
+lepiej
+gorzej
+za ~ zbyt ~ za dużo
+-
+Jedziemy pociągiem czy autobusem?
+Pociąg jest szybszy.
+Ale autobus jest tańszy.
+To jedźmy autobusem!
+#38
+mieszkanie
+kuchnia
+łazienka
+salon ~ pokój dzienny
+czynsz
+Szukam mieszkania.
+Czy jest balkon? ~ Jest balkon?
+Okolica jest spokojna. ~ Dzielnica jest spokojna.
+-
+Dzień dobry, czy mieszkanie jest jeszcze wolne?
+Tak. Ma dwie sypialnie i balkon.
+Ile wynosi czynsz?
+Osiemset euro miesięcznie.
+#39
+list
+formularz
+dowód osobisty ~ dokument tożsamości
+Gdzie mam podpisać? ~ Gdzie muszę podpisać?
+Chciałbym otworzyć konto. ~ Chciałabym otworzyć konto. ~ Chcę otworzyć konto.
+Chciałbym wysłać paczkę. ~ Chciałabym wysłać paczkę. ~ Chcę wysłać paczkę.
+Muszę umówić się na wizytę. ~ Potrzebuję terminu wizyty. ~ Chciałbym umówić się na wizytę.
+Proszę wypełnić ten formularz.
+-
+Dzień dobry, chciałabym otworzyć konto.
+Czy ma pani dowód osobisty?
+Tak, oto mój paszport.
+Dziękuję. Proszę tu podpisać.
+#40
+Pomocy! ~ Ratunku!
+Proszę zadzwonić na policję! ~ Proszę wezwać policję!
+Proszę wezwać karetkę! ~ Proszę zadzwonić po karetkę!
+Ukradziono mi torbę. ~ Ktoś ukradł mi torbę.
+Zgubiłem telefon. ~ Zgubiłam telefon.
+Zdarzył się wypadek. ~ Był wypadek.
+To pilne. ~ To jest pilne.
+Potrzebuję pomocy.
+-
+Pomocy! Ukradziono mi torbę!
+Proszę zachować spokój. Gdzie to się stało?
+Przed dworcem, pięć minut temu.
+Dzwonię na policję.
+#41
+Moim zdaniem to dobry pomysł. ~ Moim zdaniem to jest dobry pomysł.
+Myślę, że masz rację.
+Zgadzam się z tobą.
+Nie zgadzam się.
+To zależy.
+na przykład
+jednak
+To jest dla mnie ważne. ~ To dla mnie ważne.
+-
+Co o tym myślisz?
+Moim zdaniem to za drogie.
+Nie zgadzam się, jakość jest dobra.
+To zależy od twojego budżetu.
+#42
+Gdybym miał czas, więcej bym podróżował. ~ Gdybym miała czas, więcej bym podróżowała. ~ Gdybym miał czas, podróżowałbym więcej.
+Na twoim miejscu porozmawiałbym z nim. ~ Na twoim miejscu porozmawiałabym z nim. ~ Na twoim miejscu porozmawiałbym z nią.
+Powinienem więcej spać. ~ Powinnam więcej spać.
+Byłoby wspaniale! ~ To byłoby wspaniałe! ~ Byłoby super!
+może ~ być może
+prawdopodobnie
+Chciałbym nauczyć się pływać. ~ Chciałabym nauczyć się pływać.
+Jeśli będzie padać, zostaniemy w domu. ~ Jeśli będzie padało, zostaniemy w domu.
+-
+Co byś zrobił, gdybyś wygrał na loterii?
+Kupiłbym dom nad morzem.
+I przestałbyś pracować?
+Może, ale nudziłbym się!
+#43
+doświadczenie
+wynagrodzenie ~ pensja
+umowa
+Mam pięć lat doświadczenia. ~ Mam pięcioletnie doświadczenie.
+Jakie są pana mocne strony? ~ Jakie są pani mocne strony?
+Lubię pracować w zespole.
+Szybko się uczę. ~ Uczę się szybko.
+Kiedy może pan zacząć? ~ Kiedy może pani zacząć?
+-
+Dlaczego chce pan tu pracować?
+Państwa firma ma dobrą reputację.
+Jakie są pana mocne strony?
+Jestem zorganizowany i szybko się uczę.
+#44
+Powinien pan odpocząć. ~ Powinna pani odpocząć.
+Uprawiam sport dwa razy w tygodniu.
+Rzuciłem palenie. ~ Rzuciłam palenie. ~ Przestałem palić. ~ Przestałam palić.
+recepta
+trzy razy dziennie
+Czuję się lepiej.
+To jest dobre dla zdrowia. ~ To dobre dla zdrowia. ~ To zdrowe.
+Proszę dbać o siebie! ~ Proszę na siebie uważać!
+-
+Czuje się pan lepiej?
+Tak, dobrze śpię i uprawiam sport.
+Świetnie. A lekarstwo?
+Biorę je trzy razy dziennie.
+#45
+komputer
+ekran
+hasło
+Zapomniałem hasła. ~ Zapomniałam hasła.
+Bateria jest rozładowana. ~ Bateria się rozładowała.
+Internet nie działa.
+pobrać ~ ściągnąć ~ pobierać
+Wyślij mi wiadomość.
+-
+Mój komputer nie działa.
+Próbowałaś go zrestartować?
+Tak, ale ekran jest nadal czarny.
+To może bateria jest rozładowana.
+#46
+środowisko
+śmieci ~ odpady
+segregować śmieci ~ recyklingować
+energia
+zmiana klimatu ~ zmiany klimatu
+Trzeba chronić przyrodę. ~ Trzeba chronić naturę. ~ Musimy chronić przyrodę.
+Musimy oszczędzać wodę.
+Kupuję lokalne produkty.
+-
+Segregujesz śmieci?
+Tak, i staram się oszczędzać energię.
+Ja jeżdżę rowerem zamiast samochodem.
+Każdy gest się liczy.
+#47
+gazeta
+wiadomości
+teatr
+wystawa
+Co sądzisz o filmie? ~ Co myślisz o filmie? ~ Jak ci się podobał film?
+Historia bardzo mi się podobała. ~ Bardzo podobała mi się historia.
+To było nudne. ~ Był nudny. ~ Było nudno.
+Polecam ci to. ~ Polecam ci go. ~ Polecam.
+-
+Widziałeś nowy film?
+Tak, wczoraj wieczorem. Był pasjonujący.
+Czy aktorzy są dobrzy?
+Świetni. Polecam ci go!
+#48
+Jest problem. ~ Mamy problem.
+To nie działa. ~ Nie działa.
+paragon ~ rachunek
+Chciałbym zwrot pieniędzy. ~ Chciałabym zwrot pieniędzy. ~ Proszę o zwrot pieniędzy.
+To nie jest to, co zamówiłem. ~ To nie jest to, co zamówiłam. ~ Nie to zamówiłem.
+Chciałbym rozmawiać z kierownikiem. ~ Chciałabym rozmawiać z kierownikiem.
+wymienić
+Dziękuję za wyrozumiałość.
+-
+Dzień dobry, to urządzenie nie działa.
+Czy ma pani paragon?
+Tak, proszę. Chciałabym zwrot pieniędzy.
+Możemy je wymienić albo zwrócić pieniądze.
+#49
+Kiedy byłem dzieckiem, mieszkałem na wsi. ~ Kiedy byłam dzieckiem, mieszkałam na wsi. ~ Gdy byłem dzieckiem, mieszkałem na wsi.
+Pamiętam moją szkołę. ~ Pamiętam swoją szkołę.
+Zawsze marzyłem o podróżowaniu. ~ Zawsze marzyłam o podróżowaniu. ~ Zawsze marzyłem o podróżach. ~ Zawsze marzyłam o podróżach.
+za pięć lat
+przed ~ przedtem ~ wcześniej
+po ~ potem ~ później
+Mieszkam tu od trzech lat. ~ Mieszkam tutaj od trzech lat.
+Moim celem jest mówić płynnie. ~ Moim celem jest płynne mówienie.
+-
+Gdzie dorastałeś?
+W małej wiosce. A ty?
+W mieście. Marzyłam, żeby zostać pilotem.
+A gdzie będziesz za pięć lat?
+#50
+Bułka z masłem!|C'est très facile !|Un petit pain au beurre !
+Nie mój cyrk, nie moje małpy.|Ce n'est pas mon problème.|Pas mon cirque, pas mes singes.
+Trzymam kciuki!|Je croise les doigts !|Je tiens les pouces !
+Leje jak z cebra.|Il pleut des cordes.|Il pleut comme d'un seau.
+Co kraj, to obyczaj.|Chaque pays a ses coutumes.|Tel pays, telle coutume.
+bujać w obłokach|être dans la lune|se balancer dans les nuages
+Lepiej późno niż wcale.|Mieux vaut tard que jamais.|Mieux tard que pas du tout.
+robić z igły widły|faire une montagne d'une taupinière|faire une fourche d'une aiguille
+-
+Jutro mam egzamin.|Demain, j'ai un examen.
+Trzymam kciuki!|Je croise les doigts !
+A jeśli będzie trudny?|Et s'il est difficile ?
+Nie martw się, bułka z masłem!|Ne t'inquiète pas, c'est très facile !

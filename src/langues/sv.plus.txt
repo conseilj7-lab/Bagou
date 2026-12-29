@@ -1,0 +1,210 @@
+@L å ä ö é
+@G
+>2|Un seul verbe pour tout le monde
+Le verbe suédois ne change pas avec la personne : jag är, du är, vi är. Le présent finit presque toujours par -r.
+=Jag är trött.|Je suis fatigué.
+=Vi är trötta.|Nous sommes fatigués.
+=Hon heter Lena.|Elle s'appelle Lena.
+?Jag ___ trött.|är|heter|bin|Je suis fatigué.
+?Vi ___ i Paris.|bor|bo|bors|Nous habitons à Paris.
+>6|En ou ett
+Chaque nom prend « en » (le plus courant) ou « ett ». Il n'y a pas de règle sûre : apprends le nom avec son article.
+=en bil, ett hus|une voiture, une maison
+=en syster, ett barn|une sœur, un enfant
+?___ hus|ett|en|den|une maison
+?___ bil|en|ett|det|une voiture
+?___ äpple|ett|en|et|une pomme
+>9|L'article collé à la fin
+« Le » ou « la » se colle au bout du mot : en bil, bilen ; ett hus, huset.
+=nyckeln|la clé
+=huset|la maison
+=Tåget går nu.|Le train part maintenant.
+?Var är ___?|bilen|en bil|bilet|Où est la voiture ?
+?___ är stort.|Huset|Husen|Ett huset|La maison est grande.
+>7|L'adjectif s'accorde
+Avec un nom en « ett », l'adjectif prend un -t. Au pluriel, il prend un -a.
+=en grön bil|une voiture verte
+=ett grönt hus|une maison verte
+=gröna hus|des maisons vertes
+?ett ___ hus|stort|stor|stora|une grande maison
+?en ___ bil|röd|rött|röda|une voiture rouge
+>10|Dire non avec inte
+« Inte » se place juste après le verbe conjugué.
+=Jag förstår inte.|Je ne comprends pas.
+=Jag äter inte ost.|Je ne mange pas de fromage.
+?Jag förstår ___.|inte|ingen|nej|Je ne comprends pas.
+?Jag ___ ost.|äter inte|inte äter|är inte|Je ne mange pas de fromage.
+>12|Le verbe en deuxième position
+Si la phrase commence par un autre mot que le sujet, le sujet passe après le verbe.
+=I dag är det fredag.|Aujourd'hui, c'est vendredi.
+=I morgon jobbar jag.|Demain, je travaille.
+?I morgon ___ till Stockholm.|åker jag|jag åker|åka jag|Demain, je vais à Stockholm.
+?I dag ___ hemma.|är jag|jag är|är|Aujourd'hui, je suis à la maison.
+>19|Tycka om : aimer bien
+« Tycker om » veut dire aimer bien. Devant un verbe, on ajoute « att ». « Gillar » est plus familier.
+=Jag tycker om musik.|J'aime la musique.
+=Jag tycker om att läsa.|J'aime lire.
+?Jag tycker om ___ läsa.|att|och|för|J'aime lire.
+?Jag tycker ___ kaffe.|om|på|att|J'aime le café.
+>31|Raconter au passé
+Le passé simple finit souvent par -de ou -te : jobbade, åkte. Des verbes courants sont irréguliers : var, gick, åt, gjorde.
+=Jag jobbade i går.|J'ai travaillé hier.
+=Vi åt på restaurang.|Nous avons mangé au restaurant.
+?I går ___ jag hela dagen.|jobbade|jobbar|jobba|Hier, j'ai travaillé toute la journée.
+?Vad ___ du i går?|gjorde|gör|göra|Qu'est-ce que tu as fait hier ?
+?Det ___ jättebra!|var|är|vara|C'était super !
+>32|Parler du futur
+« Ska » + infinitif annonce un projet. « Kommer att » annonce une prévision.
+=Jag ska resa till Italien.|Je vais voyager en Italie.
+=Det kommer att regna.|Il va pleuvoir.
+?Jag ___ besöka min mamma.|ska|är|har|Je vais rendre visite à ma mère.
+?Vad ska du ___ i morgon?|göra|gör|gjorde|Que vas-tu faire demain ?
+>37|Comparer
+On ajoute -are, puis « än ». Bra devient bättre, dålig devient sämre.
+=snabbare än|plus rapide que
+=lika lång som jag|aussi grand que moi
+?Tåget är ___ än bussen.|snabbare|snabb|snabbast|Le train est plus rapide que le bus.
+?Hon är lika lång ___ jag.|som|än|att|Elle est aussi grande que moi.
+>49|Har + supin
+Pour une action qui compte encore aujourd'hui, on emploie « har » + une forme en -t : har bott, har ätit.
+=Jag har bott här i tre år.|J'habite ici depuis trois ans.
+=Har du ätit?|Tu as mangé ?
+?Jag har ___ här i tre år.|bott|bodde|bor|J'habite ici depuis trois ans.
+?Har du ___ den nya filmen?|sett|såg|ser|Tu as vu le nouveau film ?
+>42|Skulle : souhait et hypothèse
+« Skulle vilja » sert à demander poliment. « Skulle » + infinitif exprime le conditionnel.
+=Jag skulle vilja ha en kaffe.|Je voudrais un café.
+=Om jag hade tid skulle jag resa.|Si j'avais le temps, je voyagerais.
+?Jag ___ vilja ha en kaffe.|skulle|ska|är|Je voudrais un café.
+?Om jag ___ tid skulle jag resa mer.|hade|har|ha|Si j'avais le temps, je voyagerais plus.
+@V
+:T|Infinitif|Présent|Passé|Après har
+vara|être|är|var|varit
+ha|avoir|har|hade|haft
+gå|aller à pied, marcher|går|gick|gått
+åka|aller en véhicule|åker|åkte|åkt
+göra|faire|gör|gjorde|gjort
+komma|venir|kommer|kom|kommit
+äta|manger|äter|åt|ätit
+dricka|boire|dricker|drack|druckit
+prata|parler|pratar|pratade|pratat
+skriva|écrire|skriver|skrev|skrivit
+se|voir|ser|såg|sett
+ta|prendre|tar|tog|tagit
+@R
+>
+Hej! Vad får det vara?|Jag skulle vilja ha en kaffe, tack.|En te, tack.
+Med mjölk?|Ja, tack.|Nej tack, utan mjölk.
+Vill du ha något att äta?|Ja, en croissant.|Nej tack, det är allt.
+Äta här eller ta med?|Äta här.|Ta med, tack.
+Det blir fyra euro.|Varsågod. Tack!|Kan jag betala med kort?
+Tack, ha en bra dag!
+>
+Hej! Vad heter du?|Jag heter Lena.|Lena heter jag.
+Trevligt att träffas! Varifrån kommer du?|Jag kommer från Frankrike.|Jag är från Paris.
+Vad jobbar du med?|Jag jobbar på ett kontor.|Jag är student.
+Och vad tycker du om att göra?|Jag tycker om att läsa och laga mat.|Jag tycker om musik.
+Ska vi ta en kaffe i morgon?|Ja, gärna!|Tyvärr, jag kan inte.
+Toppen, vi ses snart!
+>
+God kväll och välkommen! Har du en bokning?|Ja, jag har en bokning.|Nej, har ni ett ledigt rum?
+För hur många nätter?|För två nätter.|Bara en natt.
+En dubbelsäng eller två sängar?|En dubbelsäng, tack.|Två sängar, tack.
+Har du några frågor?|När är det frukost?|Finns det wifi?
+Här är din nyckel. Rum tolv.|Tack, ha en trevlig kväll!|Tack. Var är hissen?
+Trevlig vistelse!
+>
+Hej, kan jag hjälpa dig?|Jag skulle vilja ha en biljett till Berlin.|När går nästa tåg?
+Till när?|Till i morgon bitti.|Till i dag.
+Enkel eller tur och retur?|Enkel, tack.|Tur och retur, tack.
+Det blir trettio euro. Hur vill du betala?|Med kort.|Kontant.
+Här är din biljett. Något annat?|Från vilket spår går tåget?|Nej, det är allt, tack.
+Trevlig resa!
+>
+Hej. Vad är det för fel?|Jag har ont i huvudet.|Jag mår inte bra.
+Sedan när?|Sedan i går.|Sedan tre dagar.
+Har du feber?|Ja, lite.|Nej, jag tror inte det.
+Är du allergisk mot någon medicin?|Nej, inte mot någon.|Ja, mot penicillin.
+Vila dig och drick mycket vatten.|Tack, doktorn.|När ska jag komma tillbaka?
+Krya på dig!
+>
+Hej. Berätta lite om dig själv.|Jag har fem års erfarenhet.|Jag är ingenjör och tycker om att lära mig nya saker.
+Varför vill du jobba här?|Ert företag intresserar mig mycket.|Jag söker en ny utmaning.
+Vilka är dina styrkor?|Jag är organiserad och tålmodig.|Jag jobbar bra i team.
+När kan du börja?|Nästa månad.|Genast.
+Har du några frågor?|Hur många semesterdagar får man?|Hur ser en arbetsdag ut?
+Tack, vi ringer dig.
+@H
+>Katten på kaféet
+Varje morgon dricker Lena en kaffe på samma ställe.
+En dag ser hon en liten svart katt under sitt bord.
+”Hej du! Är du hungrig?” frågar hon.
+Hon ger den lite mjölk.
+Nästa dag är katten där igen.
+Servitören ler: ”Den väntar på dig.”
+Nu dricker Lena inte längre sitt kaffe ensam.
+Och katten har äntligen ett namn: Socker.
+>Den blå resväskan
+Alex kommer till flygplatsen i Lissabon, mycket trött.
+Han tar en blå resväska och åker till hotellet.
+På rummet öppnar han resväskan: den är full av böcker!
+Det är inte hans resväska.
+Han hittar ett telefonnummer och ringer.
+”Jag har dina kläder, och du har mina böcker”, säger en kvinna och skrattar.
+De träffas på ett kafé och pratar i tre timmar.
+Sedan den dagen reser Alex aldrig mer ensam.
+>Brevet under dörren
+När Nina flyttade in i sin nya lägenhet hittade hon ett brev under dörren.
+”Välkommen! Om du behöver något, knacka på nummer sju.”
+Nina var blyg, så hon väntade i två veckor.
+En kväll fanns det ingen el i huset.
+Hon tog ett ljus och knackade på nummer sju.
+En gammal man öppnade: ”Äntligen! Jag har redan gjort te.”
+De pratade om sina resor till midnatt.
+Nästa dag skrev Nina ett brev till nästa granne.
+@E
+>Les sons du suédois|sj, å et la mélodie
+Le suédois chante : la voix monte et descend sur presque chaque mot.
+Le « å » se dit comme un « o » fermé.
+=Vi går på gatan.|Nous marchons dans la rue.
+Le « sj » ressemble à un souffle entre « ch » et « f ».
+=sjuk, sju, sjö|malade, sept, lac
+Le « k » devant une voyelle douce se prononce « ch ».
+=köpa, kött|acheter, viande
+Le « y » se dit comme notre « u », et « u » plus fermé encore.
+=ny, nu|nouveau, maintenant
+Et pour approuver, certains Suédois du nord inspirent un petit « ch » au lieu de dire oui !
+=Ja, precis.|Oui, exactement.
+>Fika|La pause qui compte
+La « fika », c'est la pause café, avec quelque chose de sucré et quelqu'un à qui parler. Au travail, elle est presque sacrée.
+Pour inviter quelqu'un.
+=Ska vi fika?|On fait une pause café ?
+Avec une brioche à la cannelle.
+=en kanelbulle, tack|une brioche à la cannelle, s'il vous plaît
+On se ressert librement dans certains cafés.
+=Ingår påtår?|On peut se resservir ?
+Pour complimenter.
+=Vad gott det är!|Comme c'est bon !
+Et pour remercier après avoir mangé.
+=Tack för maten!|Merci pour le repas !
+>Tack sous toutes ses formes|Un mot, dix usages
+Le mot « tack » veut dire merci, mais aussi s'il vous plaît. Voici comment il se transforme.
+Merci beaucoup.
+=Tack så mycket!|Merci beaucoup !
+Merci pour la dernière fois, quand on se revoit après une invitation.
+=Tack för senast!|Merci pour la dernière fois !
+Oui, je veux bien.
+=Ja tack!|Oui, merci !
+Et pour répondre à un merci.
+=Varsågod!|De rien !
+Ou plus simplement.
+=Ingen fara!|Pas de souci !
+@C
+>🌲|Le droit d'aller partout
+Le « allemansrätten » permet à chacun de se promener dans la nature, d'y camper une nuit et de cueillir des baies, même sur un terrain privé, à condition de ne rien abîmer et de rester loin des maisons.
+>👟|Laisse tes chaussures à l'entrée
+En Suède, on enlève ses chaussures en entrant chez quelqu'un. Prévois de belles chaussettes !
+>⚖️|Lagom : ni trop, ni trop peu
+« Lagom » veut dire juste ce qu'il faut. Le mot sert pour la quantité de lait, la température ou la vie en général.
+>🌸|Midsommar
+La fête du solstice d'été, un vendredi de la deuxième moitié de juin, est l'une des plus importantes de l'année. On danse autour d'un mât fleuri et on mange du hareng, des pommes de terre nouvelles et des fraises.

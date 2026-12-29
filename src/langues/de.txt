@@ -1,0 +1,704 @@
+#1
+Guten Tag! ~ Hallo! ~ Guten Morgen!
+Guten Abend!
+Hallo! ~ Hi!
+Auf Wiedersehen! ~ Tschüss!
+danke
+bitte
+ja
+nein
+-
+Hallo!
+Guten Tag! Einen Kaffee?
+Ja, bitte. Danke!
+Auf Wiedersehen!
+#2
+Wie heißt du? ~ Wie ist dein Name?
+Ich heiße Lena. ~ Mein Name ist Lena. ~ Ich bin Lena.
+Freut mich! ~ Sehr erfreut! ~ Angenehm!
+Ich komme aus Frankreich.
+Ich wohne in Paris. ~ Ich lebe in Paris.
+Ich bin Franzose. ~ Ich bin Französin.
+Und du?
+Sprichst du Französisch?
+-
+Hallo! Wie heißt du?
+Ich heiße Alex. Und du?
+Ich heiße Lena. Freut mich!
+Freut mich auch! Woher kommst du?
+#3
+Wie geht's? ~ Wie geht es dir? ~ Wie geht's dir?
+Wie geht es Ihnen?
+Mir geht es gut, danke. ~ Es geht mir gut, danke. ~ Gut, danke. ~ Mir geht's gut, danke.
+Nicht schlecht.
+Ich bin müde.
+Ich bin froh. ~ Ich bin zufrieden. ~ Ich freue mich.
+Ich bin krank.
+Bis bald!
+-
+Hallo Alex! Wie geht's?
+Mir geht es gut, danke. Und dir?
+Nicht schlecht, aber ich bin müde.
+Ruh dich gut aus. Bis bald!
+#4
+eins
+zwei
+drei
+vier
+fünf
+sechs
+sieben
+acht
+neun
+zehn
+-
+Wie viele Kaffees?
+Zwei, bitte.
+Und wie viele Croissants?
+Drei. Danke!
+#5
+der Kaffee
+der Tee
+das Wasser
+die Milch
+der Zucker
+Ich möchte einen Kaffee. ~ Ich hätte gern einen Kaffee.
+ohne Zucker
+Die Rechnung, bitte. ~ Zahlen, bitte.
+-
+Guten Tag! Was möchten Sie?
+Ich möchte einen Tee, bitte.
+Mit Milch?
+Nein danke, ohne Milch.
+#6
+die Mutter
+der Vater
+die Schwester
+der Bruder
+die Tochter
+der Sohn
+Ich habe einen Bruder.
+Das ist meine Familie. ~ Hier ist meine Familie.
+-
+Hast du Geschwister?
+Ja, ich habe einen Bruder und zwei Schwestern.
+Wie heißt dein Bruder?
+Er heißt Max.
+#7
+rot
+blau
+grün
+gelb
+schwarz
+weiß
+Das Auto ist rot. ~ Der Wagen ist rot.
+Was ist deine Lieblingsfarbe?
+-
+Was ist deine Lieblingsfarbe?
+Blau. Und deine?
+Ich mag Grün.
+Mein Auto ist grün!
+#8
+das Brot
+der Käse
+der Apfel
+das Ei
+der Fisch
+das Fleisch
+Ich habe Hunger. ~ Ich bin hungrig.
+Ich esse einen Apfel.
+-
+Ich habe Hunger!
+Es gibt Brot und Käse.
+Ich esse keinen Käse.
+Dann iss einen Apfel!
+#9
+das Haus
+die Tür
+das Fenster
+der Tisch
+der Stuhl
+das Bett
+Wo ist der Schlüssel?
+Das Haus ist groß.
+-
+Wo ist der Schlüssel?
+Er ist auf dem Tisch.
+Und wo ist der Tisch?
+Neben dem Fenster!
+#10
+Entschuldigung. ~ Entschuldigen Sie.
+Ich verstehe nicht. ~ Ich verstehe das nicht.
+Langsamer, bitte. ~ Bitte langsamer.
+Können Sie das wiederholen? ~ Können Sie wiederholen?
+Wie sagt man „merci“ auf Deutsch?
+Ich spreche ein bisschen Deutsch. ~ Ich spreche ein wenig Deutsch.
+Ich weiß nicht. ~ Ich weiß es nicht.
+Gern geschehen. ~ Bitte. ~ Keine Ursache.
+-
+Entschuldigung, sprechen Sie Französisch?
+Nein, tut mir leid. Ich spreche kein Französisch.
+Ich spreche ein bisschen Deutsch.
+Sie sprechen sehr gut!
+#11
+Montag
+Dienstag
+Mittwoch
+Donnerstag
+Freitag
+Samstag ~ Sonnabend
+Sonntag
+heute
+morgen
+-
+Welcher Tag ist heute?
+Heute ist Freitag.
+Sehen wir uns morgen?
+Ja, bis Samstag!
+#12
+Wie spät ist es? ~ Wie viel Uhr ist es?
+Es ist drei Uhr. ~ Es ist drei.
+Es ist halb neun. ~ Es ist acht Uhr dreißig.
+der Morgen ~ der Vormittag
+der Nachmittag
+der Abend
+jetzt
+später
+-
+Entschuldigung, wie spät ist es?
+Es ist neun Uhr.
+Um wie viel Uhr öffnet das Museum?
+Um zehn Uhr.
+#13
+der Bahnhof
+die Straße
+die Apotheke
+der Supermarkt
+die Bank
+links ~ nach links
+rechts ~ nach rechts
+geradeaus ~ immer geradeaus
+-
+Entschuldigung, wo ist der Bahnhof?
+Geradeaus, dann links.
+Ist das weit?
+Nein, fünf Minuten.
+#14
+der Zug
+der Bus
+das Flugzeug
+das Auto ~ der Wagen
+das Fahrrad ~ das Rad
+die Fahrkarte ~ das Ticket
+Ich möchte zwei Fahrkarten. ~ Ich hätte gern zwei Fahrkarten.
+Der Zug fährt um zehn Uhr ab. ~ Der Zug fährt um zehn Uhr.
+-
+Eine Fahrkarte nach Berlin, bitte.
+Einfach oder hin und zurück?
+Hin und zurück. Wann fährt der Zug ab?
+Um zehn Uhr, Gleis drei.
+#15
+Einen Tisch für zwei, bitte. ~ Einen Tisch für zwei Personen, bitte.
+die Speisekarte ~ die Karte ~ das Menü
+der Wein
+das Bier
+die Suppe
+der Nachtisch ~ das Dessert ~ die Nachspeise
+Ich bin Vegetarier. ~ Ich bin Vegetarierin.
+Es ist köstlich! ~ Es schmeckt sehr gut! ~ Es ist lecker!
+-
+Haben Sie gewählt?
+Ja, ich möchte die Suppe und den Fisch.
+Und zu trinken?
+Wasser, bitte.
+#16
+Wie viel kostet das? ~ Was kostet das?
+Das ist zu teuer. ~ Es ist zu teuer.
+das Geschäft ~ der Laden
+das Geld
+die Bankkarte ~ die Karte ~ die Kreditkarte
+Ich schaue nur. ~ Ich schaue mich nur um.
+Ich nehme es. ~ Ich nehme ihn. ~ Ich nehme sie.
+Das Geschäft ist geschlossen. ~ Der Laden ist geschlossen. ~ Das Geschäft ist zu.
+-
+Kann ich Ihnen helfen?
+Wie viel kostet diese Tasche?
+Zwanzig Euro.
+Gut, ich nehme sie.
+#17
+das Hemd
+die Hose
+das Kleid
+die Schuhe
+der Mantel
+Es ist zu klein. ~ Das ist zu klein.
+Kann ich es anprobieren? ~ Darf ich es anprobieren?
+Haben Sie das in Schwarz? ~ Haben Sie es in Schwarz?
+-
+Dieses Hemd ist schön. Kann ich es anprobieren?
+Natürlich. Welche Größe?
+M, glaube ich.
+Die Umkleidekabinen sind rechts.
+#18
+die Sonne
+der Regen
+der Schnee
+der Wind
+Wie ist das Wetter?
+Es ist heiß. ~ Es ist warm.
+Es ist kalt.
+Es regnet.
+-
+Wie ist das Wetter in Paris?
+Es regnet und es ist kalt. Und bei dir?
+Es ist warm und die Sonne scheint.
+So ein Glück!
+#19
+die Musik
+das Buch
+der Film
+Ich lese gern. ~ Ich lese gerne.
+Ich spiele Fußball.
+Ich koche sehr gern. ~ Ich koche sehr gerne. ~ Ich liebe es zu kochen.
+Was machst du gern? ~ Was machst du gerne?
+zusammen
+-
+Was machst du gern?
+Ich lese gern und höre Musik. Und du?
+Ich koche sehr gern.
+Dann kochen wir zusammen!
+#20
+elf
+zwölf
+zwanzig
+dreißig
+fünfzig
+hundert ~ einhundert
+tausend ~ eintausend
+Wie alt bist du?
+Ich bin dreißig Jahre alt. ~ Ich bin dreißig.
+-
+Wie alt bist du?
+Ich bin zwanzig. Und du?
+Ich bin dreißig, und meine Schwester ist zwölf.
+Sie ist jung!
+#21
+das Hotel
+das Zimmer
+der Schlüssel
+das Frühstück
+Ich habe eine Reservierung. ~ Ich habe reserviert.
+Um wie viel Uhr gibt es Frühstück? ~ Wann gibt es Frühstück?
+Die Dusche funktioniert nicht.
+für zwei Nächte
+-
+Guten Abend, ich habe eine Reservierung.
+Auf welchen Namen?
+Martin. Ein Zimmer für zwei Nächte.
+Hier ist Ihr Schlüssel. Zimmer zwölf.
+#22
+der Reisepass ~ der Pass
+der Koffer
+der Flug
+der Ausgang ~ die Ausfahrt
+Mein Flug hat Verspätung. ~ Mein Flug ist verspätet.
+Ich habe meinen Koffer verloren.
+ein Platz am Fenster ~ ein Fensterplatz
+Gute Reise!
+-
+Ihren Pass, bitte.
+Hier. Ich möchte einen Platz am Fenster.
+Natürlich. Haben Sie einen Koffer?
+Ja, nur einen.
+#23
+Ich habe mich verlaufen.
+Ist das weit? ~ Ist es weit?
+Es ist ganz nah. ~ Es ist ganz in der Nähe. ~ Das ist ganz in der Nähe.
+Biegen Sie links ab. ~ Gehen Sie links.
+Überqueren Sie die Straße. ~ Gehen Sie über die Straße.
+die Brücke
+der Platz
+Können Sie mir das auf dem Stadtplan zeigen? ~ Können Sie es mir auf der Karte zeigen? ~ Können Sie mir das auf der Karte zeigen?
+-
+Entschuldigung, ich habe mich verlaufen. Ich suche das Museum.
+Gehen Sie über die Brücke und dann rechts.
+Kann ich zu Fuß gehen?
+Ja, es sind zehn Minuten.
+#24
+der Arzt ~ die Ärztin
+das Krankenhaus
+das Medikament ~ das Arzneimittel
+Ich habe Kopfschmerzen.
+Ich habe Bauchschmerzen.
+Ich habe Fieber.
+Ich fühle mich nicht wohl. ~ Ich fühle mich nicht gut. ~ Mir geht es nicht gut.
+Ich bin allergisch gegen Nüsse.
+-
+Was fehlt Ihnen?
+Ich habe Kopfschmerzen und Fieber.
+Seit wann?
+Seit gestern Abend.
+#25
+der Kopf
+die Hand
+der Fuß
+das Auge
+das Ohr
+der Arm
+das Bein
+Wasch dir die Hände.
+-
+Was hast du?
+Mein Arm tut weh.
+Kannst du die Hand bewegen?
+Ja, aber es tut weh.
+#26
+Ich stehe um sieben Uhr auf.
+Ich dusche. ~ Ich nehme eine Dusche.
+Ich gehe zur Arbeit. ~ Ich fahre zur Arbeit.
+Ich gehe nach Hause. ~ Ich fahre nach Hause. ~ Ich komme nach Hause.
+Ich gehe spät ins Bett. ~ Ich gehe spät schlafen.
+immer
+oft
+nie ~ niemals
+-
+Um wie viel Uhr stehst du auf?
+Um sechs Uhr. Ich fahre mit dem Fahrrad zur Arbeit.
+Und am Abend?
+Ich gehe immer früh ins Bett.
+#27
+das Gemüse
+die Tomate
+die Kartoffel
+die Zwiebel
+der Reis
+das Salz
+Ich möchte ein Kilo Tomaten. ~ Ich hätte gern ein Kilo Tomaten.
+Das ist alles, danke.
+-
+Was darf es sein?
+Ein Kilo Kartoffeln, bitte.
+Noch etwas?
+Nein, das ist alles. Danke.
+#28
+der Hund
+die Katze
+der Vogel
+der Baum
+die Blume
+das Meer ~ die See
+der Berg ~ das Gebirge
+der Strand
+-
+Magst du lieber das Meer oder die Berge?
+Die Berge. Ich gehe gern mit meinem Hund wandern.
+Ich mag den Strand.
+Fahren wir diesen Sommer ans Meer!
+#29
+Hallo?
+Wer ist am Apparat? ~ Wer spricht da?
+Einen Moment, bitte. ~ Einen Augenblick, bitte.
+Kann ich eine Nachricht hinterlassen?
+Wie ist Ihre Nummer? ~ Wie ist Ihre Telefonnummer?
+Ich rufe Sie morgen zurück. ~ Ich rufe Sie morgen an.
+das Telefon ~ das Handy
+Ich höre Sie schlecht. ~ Ich kann Sie schlecht hören. ~ Ich höre Sie nicht gut.
+-
+Hallo, guten Tag. Ich möchte mit Lena sprechen.
+Sie ist nicht da. Möchten Sie eine Nachricht hinterlassen?
+Nein danke, ich rufe später noch einmal an.
+Sehr gut. Auf Wiederhören!
+#30
+der Freund ~ die Freundin
+die Party ~ das Fest ~ die Feier
+Möchtest du ins Kino gehen? ~ Willst du ins Kino gehen?
+Sehr gern! ~ Sehr gerne! ~ Mit Vergnügen!
+Tut mir leid, ich kann nicht. ~ Es tut mir leid, ich kann nicht.
+Wo treffen wir uns?
+Ich lade dich ein.
+Bis Samstag!
+-
+Möchtest du heute Abend ins Kino gehen?
+Tut mir leid, ich kann nicht. Vielleicht morgen?
+In Ordnung. Wo treffen wir uns?
+Vor dem Bahnhof, um acht Uhr.
+#31
+gestern
+letzte Woche
+vor zwei Tagen
+Was hast du gestern gemacht?
+Ich habe den ganzen Tag gearbeitet.
+Wir haben im Restaurant gegessen.
+Ich bin an den Strand gegangen. ~ Ich bin zum Strand gegangen. ~ Ich bin an den Strand gefahren.
+Es war super! ~ Es war toll!
+-
+Was hast du am Wochenende gemacht?
+Ich bin mit Freunden ans Meer gefahren.
+War das Wetter schön?
+Ja, es war super!
+#32
+nächste Woche
+nächstes Jahr
+bald
+Was machst du morgen? ~ Was wirst du morgen machen?
+Ich besuche meine Mutter. ~ Ich werde meine Mutter besuchen.
+Wir werden im Sommer reisen. ~ Wir reisen im Sommer. ~ Wir verreisen im Sommer.
+Ich lerne eine neue Sprache.
+Ich hoffe, dass alles gut geht. ~ Ich hoffe, alles geht gut. ~ Ich hoffe, dass alles gut wird.
+-
+Was machst du nächste Woche?
+Ich reise nach Italien.
+Für die Arbeit?
+Nein, im Urlaub!
+#33
+die Arbeit
+das Büro
+der Kollege ~ die Kollegin
+die Besprechung ~ das Meeting ~ die Sitzung
+Was machen Sie beruflich? ~ Was sind Sie von Beruf?
+Ich arbeite in einem Krankenhaus.
+Ich habe um neun Uhr eine Besprechung. ~ Ich habe eine Besprechung um neun Uhr.
+Ich suche Arbeit. ~ Ich suche eine Arbeit. ~ Ich suche einen Job.
+-
+Was machen Sie beruflich?
+Ich bin Ingenieur. Und Sie?
+Ich arbeite in einer Schule.
+Das ist interessant!
+#34
+Sehr geehrte Damen und Herren,
+Danke für Ihre Nachricht. ~ Vielen Dank für Ihre Nachricht.
+Ich habe eine Frage.
+Im Anhang finden Sie das Dokument. ~ Sie finden das Dokument im Anhang. ~ Anbei finden Sie das Dokument.
+Ich warte auf Ihre Antwort. ~ Ich freue mich auf Ihre Antwort.
+Mit freundlichen Grüßen, ~ Mit freundlichen Grüßen
+der Termin
+bestätigen
+-
+Haben Sie meine E-Mail bekommen?
+Ja, danke. Ich habe eine Frage.
+Ja, bitte?
+Können Sie den Termin am Montag bestätigen?
+#35
+groß
+jung
+alt
+nett ~ freundlich
+lustig ~ witzig
+Sie hat lange Haare. ~ Sie hat langes Haar.
+Er trägt eine Brille.
+Sie sieht ihrer Mutter ähnlich. ~ Sie ähnelt ihrer Mutter.
+-
+Wie ist dein neuer Nachbar?
+Er ist groß und sehr nett.
+Trägt er eine Brille?
+Ja, und er hat kurze Haare.
+#36
+glücklich
+traurig
+wütend ~ sauer
+besorgt ~ beunruhigt
+Ich habe Angst.
+Mach dir keine Sorgen.
+Was ist los? ~ Was ist passiert?
+Ich bin stolz auf dich.
+-
+Du siehst traurig aus. Was ist los?
+Ich mache mir Sorgen wegen meiner Prüfung.
+Mach dir keine Sorgen, du hast viel gelernt.
+Danke, du bist nett.
+#37
+Der Zug ist schneller als der Bus.
+Dieses Hotel ist billiger. ~ Dieses Hotel ist günstiger.
+Das ist das beste Restaurant der Stadt. ~ Es ist das beste Restaurant der Stadt. ~ Das ist das beste Restaurant in der Stadt.
+Das ist dasselbe. ~ Das ist das Gleiche.
+so groß wie ich
+besser
+schlimmer ~ schlechter
+zu ~ zu viel ~ zu sehr
+-
+Nehmen wir den Zug oder den Bus?
+Der Zug ist schneller.
+Aber der Bus ist billiger.
+Dann nehmen wir den Bus!
+#38
+die Wohnung
+die Küche
+das Badezimmer ~ das Bad
+das Wohnzimmer
+die Miete
+Ich suche eine Wohnung.
+Gibt es einen Balkon?
+Die Gegend ist ruhig. ~ Das Viertel ist ruhig.
+-
+Guten Tag, ist die Wohnung noch frei?
+Ja. Sie hat zwei Schlafzimmer und einen Balkon.
+Wie hoch ist die Miete?
+Achthundert Euro im Monat.
+#39
+der Brief
+das Formular
+der Ausweis ~ der Personalausweis
+Wo muss ich unterschreiben?
+Ich möchte ein Konto eröffnen.
+Ich möchte ein Paket schicken. ~ Ich möchte ein Paket verschicken. ~ Ich möchte ein Paket senden.
+Ich brauche einen Termin.
+Füllen Sie dieses Formular aus. ~ Bitte füllen Sie dieses Formular aus.
+-
+Guten Tag, ich möchte ein Konto eröffnen.
+Haben Sie einen Ausweis?
+Ja, hier ist mein Pass.
+Danke. Unterschreiben Sie hier, bitte.
+#40
+Hilfe!
+Rufen Sie die Polizei!
+Rufen Sie einen Krankenwagen!
+Man hat mir die Tasche gestohlen. ~ Meine Tasche wurde gestohlen. ~ Jemand hat meine Tasche gestohlen.
+Ich habe mein Handy verloren. ~ Ich habe mein Telefon verloren.
+Es gab einen Unfall. ~ Es hat einen Unfall gegeben.
+Es ist dringend.
+Ich brauche Hilfe.
+-
+Hilfe! Man hat mir die Tasche gestohlen!
+Bleiben Sie ruhig. Wo ist das passiert?
+Vor dem Bahnhof, vor fünf Minuten.
+Ich rufe die Polizei.
+#41
+Meiner Meinung nach ist das eine gute Idee. ~ Meiner Meinung nach ist es eine gute Idee.
+Ich denke, dass du recht hast. ~ Ich glaube, du hast recht. ~ Ich denke, du hast recht. ~ Ich glaube, dass du recht hast.
+Ich bin deiner Meinung. ~ Ich stimme dir zu.
+Ich bin nicht einverstanden. ~ Ich bin anderer Meinung. ~ Ich stimme nicht zu.
+Das kommt darauf an. ~ Es kommt darauf an.
+zum Beispiel
+jedoch ~ allerdings
+Das ist mir wichtig. ~ Es ist mir wichtig. ~ Das ist wichtig für mich.
+-
+Was hältst du davon?
+Meiner Meinung nach ist es zu teuer.
+Ich bin anderer Meinung, die Qualität ist gut.
+Das hängt von deinem Budget ab.
+#42
+Wenn ich Zeit hätte, würde ich mehr reisen.
+An deiner Stelle würde ich mit ihm sprechen. ~ An deiner Stelle würde ich mit ihr sprechen. ~ An deiner Stelle würde ich mit ihm reden.
+Ich sollte mehr schlafen.
+Das wäre wunderbar! ~ Das wäre toll! ~ Das wäre großartig!
+vielleicht
+wahrscheinlich
+Ich möchte schwimmen lernen. ~ Ich würde gern schwimmen lernen.
+Wenn es regnet, bleiben wir zu Hause. ~ Wenn es regnet, werden wir zu Hause bleiben.
+-
+Was würdest du tun, wenn du im Lotto gewinnen würdest?
+Ich würde ein Haus am Meer kaufen.
+Und würdest du aufhören zu arbeiten?
+Vielleicht, aber mir wäre langweilig!
+#43
+die Erfahrung
+das Gehalt
+der Vertrag
+Ich habe fünf Jahre Erfahrung.
+Was sind Ihre Stärken?
+Ich arbeite gern im Team. ~ Ich arbeite gerne im Team.
+Ich lerne schnell.
+Wann können Sie anfangen? ~ Wann können Sie beginnen?
+-
+Warum möchten Sie hier arbeiten?
+Ihre Firma hat einen guten Ruf.
+Was sind Ihre Stärken?
+Ich bin organisiert und lerne schnell.
+#44
+Sie sollten sich ausruhen.
+Ich mache zweimal pro Woche Sport. ~ Ich mache zweimal in der Woche Sport.
+Ich habe aufgehört zu rauchen. ~ Ich habe mit dem Rauchen aufgehört.
+das Rezept
+dreimal täglich ~ dreimal am Tag ~ dreimal pro Tag
+Ich fühle mich besser. ~ Mir geht es besser.
+Das ist gut für die Gesundheit. ~ Es ist gut für die Gesundheit. ~ Das ist gesund.
+Passen Sie auf sich auf!
+-
+Geht es Ihnen besser?
+Ja, ich schlafe gut und mache Sport.
+Sehr gut. Und das Medikament?
+Ich nehme es dreimal täglich.
+#45
+der Computer ~ der Rechner
+der Bildschirm
+das Passwort
+Ich habe mein Passwort vergessen.
+Der Akku ist leer. ~ Die Batterie ist leer.
+Das Internet funktioniert nicht.
+herunterladen ~ downloaden
+Schick mir eine Nachricht. ~ Schreib mir eine Nachricht.
+-
+Mein Computer funktioniert nicht.
+Hast du versucht, ihn neu zu starten?
+Ja, aber der Bildschirm bleibt schwarz.
+Dann ist vielleicht der Akku leer.
+#46
+die Umwelt
+der Abfall ~ der Müll
+recyceln
+die Energie
+der Klimawandel
+Man muss die Natur schützen. ~ Wir müssen die Natur schützen.
+Wir müssen Wasser sparen.
+Ich kaufe regionale Produkte. ~ Ich kaufe lokale Produkte.
+-
+Recycelst du deinen Müll?
+Ja, und ich versuche, Energie zu sparen.
+Ich nehme das Fahrrad statt des Autos.
+Jeder Beitrag zählt.
+#47
+die Zeitung
+die Nachrichten
+das Theater
+die Ausstellung
+Wie fandest du den Film? ~ Wie hat dir der Film gefallen?
+Die Geschichte hat mir sehr gefallen. ~ Die Geschichte hat mir sehr gut gefallen.
+Es war langweilig.
+Ich empfehle es dir. ~ Ich empfehle ihn dir. ~ Ich kann es dir empfehlen.
+-
+Hast du den neuen Film gesehen?
+Ja, gestern Abend. Er war spannend.
+Sind die Schauspieler gut?
+Ausgezeichnet. Ich empfehle ihn dir!
+#48
+Es gibt ein Problem.
+Es funktioniert nicht. ~ Das funktioniert nicht.
+die Quittung ~ der Kassenbon ~ der Beleg
+Ich möchte mein Geld zurück. ~ Ich hätte gern mein Geld zurück.
+Das ist nicht, was ich bestellt habe. ~ Das habe ich nicht bestellt.
+Ich möchte mit dem Verantwortlichen sprechen. ~ Ich möchte mit dem Chef sprechen. ~ Ich möchte den Verantwortlichen sprechen.
+umtauschen ~ tauschen
+Danke für Ihr Verständnis. ~ Vielen Dank für Ihr Verständnis.
+-
+Guten Tag, dieses Gerät funktioniert nicht.
+Haben Sie die Quittung?
+Ja, hier ist sie. Ich möchte mein Geld zurück.
+Wir können es umtauschen oder Ihnen das Geld zurückgeben.
+#49
+Als ich ein Kind war, wohnte ich auf dem Land. ~ Als Kind wohnte ich auf dem Land. ~ Als ich ein Kind war, habe ich auf dem Land gewohnt.
+Ich erinnere mich an meine Schule.
+Ich habe immer davon geträumt zu reisen. ~ Ich habe immer davon geträumt, zu reisen.
+in fünf Jahren
+vorher ~ früher ~ vor
+nachher ~ danach ~ nach
+Ich wohne seit drei Jahren hier. ~ Ich lebe seit drei Jahren hier.
+Mein Ziel ist es, fließend zu sprechen.
+-
+Wo bist du aufgewachsen?
+In einem kleinen Dorf. Und du?
+In der Stadt. Ich habe davon geträumt, Pilotin zu werden.
+Und wo wirst du in fünf Jahren sein?
+#50
+Ich drücke dir die Daumen!|Je croise les doigts pour toi !|Je te presse les pouces !
+Das ist mir Wurst.|Ça m'est égal.|C'est de la saucisse pour moi.
+Ich verstehe nur Bahnhof.|Je n'y comprends rien.|Je ne comprends que « gare ».
+Tomaten auf den Augen haben|ne pas voir ce qui est évident|avoir des tomates sur les yeux
+Alles in Butter!|Tout baigne !|Tout dans le beurre !
+Da liegt der Hund begraben.|C'est là que se trouve le problème.|C'est là que le chien est enterré.
+Übung macht den Meister.|C'est en forgeant qu'on devient forgeron.|L'exercice fait le maître.
+Schwein haben|avoir de la chance|avoir du cochon
+-
+Morgen habe ich die Prüfung.|Demain, j'ai l'examen.
+Ich drücke dir die Daumen!|Je croise les doigts pour toi !
+Danke! Übung macht den Meister.|Merci ! C'est en forgeant qu'on devient forgeron.
+Dann ist ja alles in Butter!|Alors tout baigne !

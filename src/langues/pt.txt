@@ -1,0 +1,704 @@
+#1
+Bom dia! ~ Olá!
+Boa noite! ~ Boa tarde!
+Oi! ~ Olá!
+Tchau! ~ Até logo! ~ Adeus!
+obrigado ~ obrigada
+por favor
+sim
+não
+-
+Oi!
+Bom dia! Um café?
+Sim, por favor. Obrigada!
+Tchau!
+#2
+Como você se chama? ~ Qual é o seu nome? ~ Como te chamas?
+Eu me chamo Lena. ~ Meu nome é Lena. ~ Chamo-me Lena. ~ Me chamo Lena.
+Prazer! ~ Muito prazer!
+Eu sou da França. ~ Sou da França. ~ Venho da França.
+Eu moro em Paris. ~ Moro em Paris.
+Eu sou francês. ~ Eu sou francesa. ~ Sou francês. ~ Sou francesa.
+E você? ~ E tu?
+Você fala francês? ~ Falas francês?
+-
+Oi! Como você se chama?
+Eu me chamo Alex. E você?
+Eu me chamo Lena. Prazer!
+Prazer! De onde você é?
+#3
+Tudo bem? ~ Como vai?
+Como o senhor está? ~ Como a senhora está? ~ Como está?
+Estou bem, obrigado. ~ Estou bem, obrigada. ~ Tudo bem, obrigado. ~ Tudo bem, obrigada.
+Nada mal. ~ Mais ou menos.
+Estou cansado. ~ Estou cansada.
+Estou contente. ~ Estou feliz.
+Estou doente.
+Até logo! ~ Até breve!
+-
+Oi, Alex! Tudo bem?
+Estou bem, obrigado. E você?
+Nada mal, mas estou cansada.
+Descanse. Até logo!
+#4
+um
+dois
+três
+quatro
+cinco
+seis
+sete
+oito
+nove
+dez
+-
+Quantos cafés?
+Dois, por favor.
+E quantos croissants?
+Três. Obrigado!
+#5
+o café
+o chá
+a água
+o leite
+o açúcar
+Eu queria um café. ~ Queria um café. ~ Eu gostaria de um café. ~ Eu quero um café.
+sem açúcar
+A conta, por favor.
+-
+Bom dia! O que deseja?
+Eu queria um chá, por favor.
+Com leite?
+Não, obrigado, sem leite.
+#6
+a mãe
+o pai
+a irmã
+o irmão
+a filha
+o filho
+Eu tenho um irmão. ~ Tenho um irmão.
+Esta é a minha família. ~ Aqui está a minha família. ~ Essa é a minha família.
+-
+Você tem irmãos?
+Sim, tenho um irmão e duas irmãs.
+Como se chama o seu irmão?
+Ele se chama Max.
+#7
+vermelho
+azul
+verde
+amarelo
+preto ~ negro
+branco
+O carro é vermelho.
+Qual é a sua cor preferida? ~ Qual é a sua cor favorita?
+-
+Qual é a sua cor preferida?
+Azul. E a sua?
+Eu gosto de verde.
+O meu carro é verde!
+#8
+o pão
+o queijo
+a maçã
+o ovo
+o peixe
+a carne
+Estou com fome. ~ Tenho fome.
+Eu como uma maçã. ~ Como uma maçã. ~ Estou comendo uma maçã.
+-
+Estou com fome!
+Tem pão e queijo.
+Eu não como queijo.
+Então coma uma maçã!
+#9
+a casa
+a porta
+a janela
+a mesa
+a cadeira
+a cama
+Onde está a chave?
+A casa é grande.
+-
+Onde está a chave?
+Está em cima da mesa.
+E onde está a mesa?
+Ao lado da janela!
+#10
+Com licença. ~ Desculpe.
+Não entendo. ~ Eu não entendo. ~ Não compreendo.
+Mais devagar, por favor.
+Pode repetir? ~ Você pode repetir?
+Como se diz «merci» em português?
+Eu falo um pouco de português. ~ Falo um pouco de português.
+Não sei. ~ Eu não sei.
+De nada.
+-
+Com licença, você fala francês?
+Não, desculpe. Eu não falo francês.
+Eu falo um pouco de português.
+Você fala muito bem!
+#11
+segunda-feira ~ segunda
+terça-feira ~ terça
+quarta-feira ~ quarta
+quinta-feira ~ quinta
+sexta-feira ~ sexta
+sábado
+domingo
+hoje
+amanhã
+-
+Que dia é hoje?
+Hoje é sexta-feira.
+A gente se vê amanhã?
+Sim, até sábado!
+#12
+Que horas são?
+São três horas.
+São oito e meia. ~ São oito horas e meia.
+a manhã ~ de manhã
+a tarde ~ à tarde
+a noite ~ à noite
+agora
+mais tarde
+-
+Com licença, que horas são?
+São nove horas.
+A que horas abre o museu?
+Às dez horas.
+#13
+a estação
+a rua
+a farmácia
+o supermercado
+o banco
+à esquerda
+à direita
+em frente ~ sempre em frente ~ reto
+-
+Com licença, onde fica a estação?
+Em frente, depois à esquerda.
+É longe?
+Não, cinco minutos.
+#14
+o trem ~ o comboio
+o ônibus ~ o autocarro
+o avião
+o carro
+a bicicleta
+a passagem ~ o bilhete
+Eu queria duas passagens. ~ Queria duas passagens. ~ Eu queria dois bilhetes.
+O trem parte às dez horas. ~ O trem sai às dez horas. ~ O trem parte às dez.
+-
+Uma passagem para Berlim, por favor.
+Só ida ou ida e volta?
+Ida e volta. A que horas parte o trem?
+Às dez horas, plataforma três.
+#15
+Uma mesa para dois, por favor. ~ Uma mesa para duas pessoas, por favor.
+o cardápio ~ o menu ~ a ementa
+o vinho
+a cerveja
+a sopa
+a sobremesa
+Eu sou vegetariano. ~ Eu sou vegetariana. ~ Sou vegetariano. ~ Sou vegetariana.
+Está delicioso! ~ É delicioso!
+-
+Já escolheram?
+Sim, eu queria a sopa e peixe.
+E para beber?
+Água, por favor.
+#16
+Quanto custa? ~ Quanto é?
+É muito caro. ~ É caro demais.
+a loja
+o dinheiro
+o cartão de crédito ~ o cartão ~ o cartão do banco
+Estou só olhando. ~ Só estou olhando. ~ Estou só a ver.
+Vou levar. ~ Eu vou levar. ~ Levo.
+A loja está fechada.
+-
+Posso ajudar?
+Quanto custa esta bolsa?
+Vinte euros.
+Está bem, vou levar.
+#17
+a camisa
+a calça ~ as calças
+o vestido
+os sapatos
+o casaco
+É muito pequeno. ~ Está muito pequeno. ~ É pequeno demais.
+Posso experimentar?
+Tem em preto? ~ Você tem em preto?
+-
+Esta camisa é bonita. Posso experimentar?
+Claro. Que tamanho?
+M, eu acho.
+Os provadores ficam à direita.
+#18
+o sol
+a chuva
+a neve
+o vento
+Como está o tempo?
+Está calor. ~ Faz calor.
+Está frio. ~ Faz frio.
+Está chovendo. ~ Chove. ~ Está a chover.
+-
+Como está o tempo em Paris?
+Está chovendo e está frio. E aí?
+Está calor e faz sol.
+Que sorte!
+#19
+a música
+o livro
+o filme
+Eu gosto de ler. ~ Gosto de ler.
+Eu jogo futebol. ~ Jogo futebol.
+Eu adoro cozinhar. ~ Adoro cozinhar.
+O que você gosta de fazer?
+juntos ~ juntas
+-
+O que você gosta de fazer?
+Eu gosto de ler e ouvir música. E você?
+Eu adoro cozinhar.
+Então vamos cozinhar juntos!
+#20
+onze
+doze
+vinte
+trinta
+cinquenta
+cem
+mil
+Quantos anos você tem? ~ Quantos anos tens?
+Eu tenho trinta anos. ~ Tenho trinta anos.
+-
+Quantos anos você tem?
+Tenho vinte anos. E você?
+Tenho trinta anos, e minha irmã tem doze anos.
+Ela é jovem!
+#21
+o hotel
+o quarto
+a chave
+o café da manhã ~ o pequeno-almoço
+Eu tenho uma reserva. ~ Tenho uma reserva.
+A que horas é o café da manhã?
+O chuveiro não funciona.
+para duas noites ~ por duas noites
+-
+Boa noite, tenho uma reserva.
+Em que nome?
+Martin. Um quarto para duas noites.
+Aqui está a sua chave. Quarto doze.
+#22
+o passaporte
+a mala
+o voo
+a saída
+Meu voo está atrasado. ~ O meu voo está atrasado.
+Perdi minha mala. ~ Perdi a minha mala. ~ Eu perdi minha mala.
+um lugar perto da janela ~ um lugar na janela ~ um assento na janela
+Boa viagem!
+-
+Seu passaporte, por favor.
+Aqui está. Eu queria um lugar perto da janela.
+Claro. Você tem uma mala?
+Sim, só uma.
+#23
+Estou perdido. ~ Estou perdida.
+É longe? ~ Fica longe?
+É bem perto. ~ É muito perto. ~ É aqui perto.
+Vire à esquerda.
+Atravesse a rua.
+a ponte
+a praça
+Pode me mostrar no mapa? ~ Você pode me mostrar no mapa? ~ Pode mostrar-me no mapa?
+-
+Com licença, estou perdida. Procuro o museu.
+Atravesse a ponte e vire à direita.
+Posso ir a pé?
+Sim, fica a dez minutos.
+#24
+o médico ~ a médica
+o hospital
+o remédio ~ o medicamento
+Estou com dor de cabeça. ~ Tenho dor de cabeça.
+Estou com dor de barriga. ~ Tenho dor de barriga. ~ Estou com dor de estômago.
+Estou com febre. ~ Tenho febre.
+Não me sinto bem. ~ Não estou me sentindo bem.
+Sou alérgico a nozes. ~ Sou alérgica a nozes. ~ Eu sou alérgico a nozes.
+-
+O que você tem?
+Estou com dor de cabeça e com febre.
+Desde quando?
+Desde ontem à noite.
+#25
+a cabeça
+a mão
+o pé
+o olho
+a orelha ~ o ouvido
+o braço
+a perna
+Lave as mãos.
+-
+O que você tem?
+Estou com dor no braço.
+Você consegue mexer a mão?
+Sim, mas dói.
+#26
+Eu me levanto às sete horas. ~ Eu acordo às sete horas. ~ Levanto-me às sete horas. ~ Me levanto às sete horas.
+Eu tomo banho. ~ Tomo banho. ~ Eu tomo um banho.
+Eu vou para o trabalho. ~ Vou para o trabalho. ~ Eu vou trabalhar.
+Eu volto para casa. ~ Volto para casa.
+Eu me deito tarde. ~ Eu vou dormir tarde. ~ Deito-me tarde. ~ Vou dormir tarde.
+sempre
+muitas vezes ~ frequentemente
+nunca
+-
+A que horas você se levanta?
+Às seis horas. Vou para o trabalho de bicicleta.
+E à noite?
+Eu sempre me deito cedo.
+#27
+os legumes ~ as verduras
+o tomate
+a batata
+a cebola
+o arroz
+o sal
+Eu queria um quilo de tomates. ~ Queria um quilo de tomates.
+É só isso, obrigado. ~ É só isso, obrigada. ~ É tudo, obrigado.
+-
+O que vai ser?
+Um quilo de batatas, por favor.
+Mais alguma coisa?
+Não, é só isso. Obrigado.
+#28
+o cachorro ~ o cão
+o gato
+o pássaro
+a árvore
+a flor
+o mar
+a montanha
+a praia
+-
+Você prefere o mar ou a montanha?
+A montanha. Eu gosto de caminhar com meu cachorro.
+Eu gosto da praia.
+Vamos à praia neste verão!
+#29
+Alô? ~ Estou?
+Quem fala? ~ Quem está falando?
+Um momento, por favor. ~ Um instante, por favor.
+Posso deixar um recado? ~ Posso deixar uma mensagem?
+Qual é o seu número? ~ Qual é o seu número de telefone?
+Eu ligo de volta amanhã. ~ Ligo de volta amanhã. ~ Eu ligo amanhã.
+o telefone ~ o celular ~ o telemóvel
+Não estou ouvindo bem. ~ Não ouço bem. ~ Estou ouvindo mal.
+-
+Alô, bom dia. Eu queria falar com a Lena.
+Ela não está. Quer deixar um recado?
+Não, obrigado, eu ligo mais tarde.
+Está bem. Tchau!
+#30
+o amigo ~ a amiga
+a festa
+Você quer ir ao cinema? ~ Queres ir ao cinema?
+Com prazer! ~ Com muito prazer!
+Desculpe, não posso. ~ Desculpa, não posso.
+Onde a gente se encontra? ~ Onde nos encontramos?
+Eu convido. ~ Eu te convido. ~ É por minha conta.
+Até sábado!
+-
+Você quer ir ao cinema hoje à noite?
+Desculpe, não posso. Amanhã, talvez?
+Está bem. Onde a gente se encontra?
+Em frente à estação, às oito horas.
+#31
+ontem
+a semana passada ~ na semana passada ~ semana passada
+há dois dias ~ dois dias atrás
+O que você fez ontem? ~ O que fizeste ontem?
+Eu trabalhei o dia todo. ~ Trabalhei o dia todo. ~ Eu trabalhei o dia inteiro.
+Nós comemos no restaurante. ~ Comemos no restaurante. ~ Comemos num restaurante.
+Eu fui à praia. ~ Fui à praia.
+Foi ótimo! ~ Foi muito bom!
+-
+O que você fez neste fim de semana?
+Fui à praia com uns amigos.
+O tempo estava bom?
+Sim, foi ótimo!
+#32
+a próxima semana ~ na próxima semana ~ a semana que vem
+o próximo ano ~ no próximo ano ~ o ano que vem
+em breve ~ logo
+O que você vai fazer amanhã?
+Eu vou visitar minha mãe. ~ Vou visitar minha mãe. ~ Vou visitar a minha mãe.
+Nós vamos viajar no verão. ~ Vamos viajar no verão.
+Estou aprendendo uma nova língua. ~ Eu aprendo uma nova língua. ~ Estou aprendendo uma língua nova.
+Espero que tudo corra bem. ~ Espero que dê tudo certo.
+-
+O que você vai fazer na próxima semana?
+Eu vou viajar para a Itália.
+A trabalho?
+Não, de férias!
+#33
+o trabalho
+o escritório
+o colega ~ a colega
+a reunião
+O que você faz? ~ Com o que você trabalha? ~ O que faz da vida?
+Eu trabalho em um hospital. ~ Trabalho num hospital. ~ Eu trabalho num hospital.
+Tenho uma reunião às nove horas. ~ Eu tenho uma reunião às nove horas. ~ Tenho uma reunião às nove.
+Estou procurando trabalho. ~ Procuro trabalho. ~ Estou procurando emprego.
+-
+O que você faz?
+Eu sou engenheiro. E você?
+Eu trabalho em uma escola.
+Que interessante!
+#34
+Prezados senhores, ~ Prezado senhor, prezada senhora,
+Obrigado pela sua mensagem. ~ Obrigada pela sua mensagem.
+Eu tenho uma pergunta. ~ Tenho uma pergunta.
+Segue o documento em anexo. ~ O documento segue em anexo.
+Aguardo sua resposta. ~ Aguardo a sua resposta.
+Atenciosamente, ~ Cordialmente,
+o compromisso ~ a reunião ~ o encontro
+confirmar
+-
+Você recebeu meu e-mail?
+Sim, obrigado. Tenho uma pergunta.
+Pode falar.
+Você pode confirmar o compromisso de segunda-feira?
+#35
+alto ~ grande
+jovem
+velho ~ idoso
+gentil ~ simpático
+engraçado
+Ela tem cabelo comprido. ~ Ela tem cabelos compridos. ~ Ela tem o cabelo comprido.
+Ele usa óculos.
+Ela se parece com a mãe. ~ Ela parece com a mãe.
+-
+Como é o seu novo vizinho?
+Ele é alto e muito gentil.
+Ele usa óculos?
+Sim, e tem cabelo curto.
+#36
+feliz ~ contente
+triste
+com raiva ~ zangado
+preocupado
+Estou com medo. ~ Tenho medo.
+Não se preocupe. ~ Não te preocupes.
+O que está acontecendo? ~ O que aconteceu? ~ O que se passa?
+Tenho orgulho de você. ~ Estou orgulhoso de você. ~ Estou orgulhosa de você.
+-
+Você parece triste. O que está acontecendo?
+Estou preocupado com a minha prova.
+Não se preocupe, você estudou muito.
+Obrigado, você é muito gentil.
+#37
+O trem é mais rápido que o ônibus. ~ O trem é mais rápido do que o ônibus.
+Este hotel é mais barato. ~ Este hotel é menos caro.
+É o melhor restaurante da cidade.
+É a mesma coisa.
+tão alto quanto eu ~ tão grande quanto eu ~ tão alto como eu
+melhor
+pior
+demais ~ muito
+-
+Vamos de trem ou de ônibus?
+O trem é mais rápido.
+Mas o ônibus é mais barato.
+Então vamos de ônibus!
+#38
+o apartamento
+a cozinha
+o banheiro ~ a casa de banho
+a sala ~ a sala de estar
+o aluguel
+Estou procurando um apartamento. ~ Procuro um apartamento.
+Tem varanda? ~ Há uma varanda? ~ Tem uma varanda?
+O bairro é tranquilo. ~ O bairro é calmo.
+-
+Bom dia, o apartamento ainda está livre?
+Sim. Tem dois quartos e uma varanda.
+Quanto é o aluguel?
+Oitocentos euros por mês.
+#39
+a carta
+o formulário
+o documento de identidade ~ a carteira de identidade ~ a identidade
+Onde devo assinar? ~ Onde eu assino? ~ Onde tenho que assinar?
+Eu queria abrir uma conta. ~ Queria abrir uma conta. ~ Eu gostaria de abrir uma conta.
+Eu queria enviar um pacote. ~ Queria enviar um pacote. ~ Eu gostaria de enviar um pacote.
+Eu preciso marcar um horário. ~ Preciso marcar um horário. ~ Preciso de uma marcação.
+Preencha este formulário.
+-
+Bom dia, eu queria abrir uma conta.
+Você tem um documento de identidade?
+Sim, aqui está o meu passaporte.
+Obrigado. Assine aqui, por favor.
+#40
+Socorro!
+Chame a polícia! ~ Chamem a polícia!
+Chame uma ambulância! ~ Chamem uma ambulância!
+Roubaram a minha bolsa. ~ Roubaram minha bolsa.
+Perdi meu telefone. ~ Perdi o meu telefone. ~ Perdi meu celular.
+Houve um acidente. ~ Aconteceu um acidente.
+É urgente.
+Eu preciso de ajuda. ~ Preciso de ajuda.
+-
+Socorro! Roubaram a minha bolsa!
+Fique calma. Onde foi?
+Em frente à estação, há cinco minutos.
+Vou chamar a polícia.
+#41
+Na minha opinião, é uma boa ideia.
+Eu acho que você tem razão. ~ Acho que você tem razão. ~ Penso que você tem razão.
+Eu concordo com você. ~ Concordo com você. ~ Estou de acordo com você.
+Eu não concordo. ~ Não concordo. ~ Não estou de acordo.
+Depende.
+por exemplo
+no entanto ~ porém ~ contudo
+É importante para mim.
+-
+O que você acha?
+Na minha opinião, é muito caro.
+Eu não concordo, a qualidade é boa.
+Depende do seu orçamento.
+#42
+Se eu tivesse tempo, viajaria mais. ~ Se eu tivesse tempo, eu viajaria mais.
+No seu lugar, eu falaria com ele. ~ No seu lugar, eu falaria com ela.
+Eu deveria dormir mais. ~ Deveria dormir mais. ~ Eu devia dormir mais.
+Seria maravilhoso! ~ Seria ótimo!
+talvez
+provavelmente
+Eu gostaria de aprender a nadar. ~ Gostaria de aprender a nadar.
+Se chover, vamos ficar em casa. ~ Se chover, ficaremos em casa.
+-
+O que você faria se ganhasse na loteria?
+Eu compraria uma casa à beira-mar.
+E você pararia de trabalhar?
+Talvez, mas eu ficaria entediado!
+#43
+a experiência
+o salário
+o contrato
+Eu tenho cinco anos de experiência. ~ Tenho cinco anos de experiência.
+Quais são os seus pontos fortes? ~ Quais são seus pontos fortes?
+Eu gosto de trabalhar em equipe. ~ Gosto de trabalhar em equipe.
+Eu aprendo rápido. ~ Aprendo rápido. ~ Eu aprendo depressa.
+Quando você pode começar? ~ Quando pode começar?
+-
+Por que você quer trabalhar aqui?
+A sua empresa tem uma boa reputação.
+Quais são os seus pontos fortes?
+Eu sou organizado e aprendo rápido.
+#44
+Você deveria descansar. ~ Você devia descansar.
+Eu faço esporte duas vezes por semana. ~ Faço esporte duas vezes por semana. ~ Eu pratico esporte duas vezes por semana.
+Eu parei de fumar. ~ Parei de fumar.
+a receita
+três vezes por dia ~ três vezes ao dia
+Eu me sinto melhor. ~ Estou me sentindo melhor. ~ Sinto-me melhor.
+Faz bem para a saúde. ~ Faz bem à saúde. ~ É bom para a saúde.
+Cuide-se! ~ Se cuide! ~ Se cuida!
+-
+Você está melhor?
+Sim, durmo bem e faço esporte.
+Perfeito. E o remédio?
+Eu tomo três vezes por dia.
+#45
+o computador
+a tela ~ o ecrã
+a senha ~ a palavra-passe
+Esqueci minha senha. ~ Esqueci a minha senha. ~ Eu esqueci minha senha.
+A bateria acabou. ~ A bateria está descarregada. ~ Acabou a bateria.
+A internet não funciona. ~ A internet não está funcionando.
+baixar ~ fazer download
+Me mande uma mensagem. ~ Mande-me uma mensagem. ~ Me manda uma mensagem.
+-
+Meu computador não funciona.
+Você tentou reiniciar?
+Sim, mas a tela continua preta.
+Então talvez a bateria tenha acabado.
+#46
+o meio ambiente
+o lixo ~ os resíduos
+reciclar
+a energia
+as mudanças climáticas ~ a mudança climática
+É preciso proteger a natureza. ~ Temos que proteger a natureza.
+Nós devemos economizar água. ~ Devemos economizar água. ~ Temos que economizar água.
+Eu compro produtos locais. ~ Compro produtos locais.
+-
+Você recicla o seu lixo?
+Sim, e tento economizar energia.
+Eu vou de bicicleta em vez de carro.
+Cada gesto conta.
+#47
+o jornal
+as notícias
+o teatro
+a exposição
+O que você achou do filme?
+Eu gostei muito da história. ~ Gostei muito da história.
+Foi chato. ~ Era chato. ~ Foi entediante.
+Eu recomendo. ~ Recomendo. ~ Eu te recomendo.
+-
+Você viu o novo filme?
+Sim, ontem à noite. Foi emocionante.
+Os atores são bons?
+Excelentes. Eu recomendo!
+#48
+Há um problema. ~ Tem um problema.
+Não funciona. ~ Não está funcionando.
+o recibo ~ a nota fiscal
+Eu queria um reembolso. ~ Queria um reembolso. ~ Eu gostaria de um reembolso.
+Não é isso que eu pedi. ~ Não foi isso que eu pedi. ~ Isto não é o que eu pedi.
+Eu queria falar com o responsável. ~ Queria falar com o responsável. ~ Eu queria falar com o gerente.
+trocar
+Obrigado pela compreensão. ~ Obrigada pela compreensão. ~ Obrigado pela sua compreensão.
+-
+Bom dia, este aparelho não funciona.
+Você tem o recibo?
+Sim, aqui está. Eu queria um reembolso.
+Podemos trocar ou devolver o dinheiro.
+#49
+Quando eu era criança, morava no campo. ~ Quando eu era criança, eu morava no campo.
+Eu me lembro da minha escola. ~ Lembro-me da minha escola. ~ Me lembro da minha escola.
+Eu sempre sonhei em viajar. ~ Sempre sonhei em viajar.
+daqui a cinco anos ~ em cinco anos
+antes
+depois
+Eu moro aqui há três anos. ~ Moro aqui há três anos.
+Meu objetivo é falar fluentemente. ~ O meu objetivo é falar fluentemente.
+-
+Onde você cresceu?
+Em um vilarejo. E você?
+Na cidade. Eu sonhava em ser piloto.
+E daqui a cinco anos, onde você estará?
+#50
+Fica frio!|Reste calme ! Pas de stress !|Reste froid !
+Quebrar um galho.|Dépanner quelqu'un.|Casser une branche.
+Custa os olhos da cara.|Ça coûte les yeux de la tête.|Ça coûte les yeux du visage.
+Chutar o balde.|Tout envoyer promener.|Donner un coup de pied dans le seau.
+Antes tarde do que nunca.|Mieux vaut tard que jamais.|Plutôt tard que jamais.
+matar dois coelhos com uma cajadada só|faire d'une pierre deux coups|tuer deux lapins d'un seul coup de bâton
+É moleza!|C'est très facile !|C'est de la mollesse !
+estar com a cabeça nas nuvens|être dans la lune|avoir la tête dans les nuages
+-
+Você pode quebrar um galho para mim?|Tu peux me dépanner ?
+Claro! O que foi?|Bien sûr ! Qu'est-ce qu'il y a ?
+Preciso consertar minha bicicleta.|J'ai besoin de réparer mon vélo.
+Fica frio, é moleza!|Pas de stress, c'est très facile !

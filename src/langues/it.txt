@@ -1,0 +1,704 @@
+#1
+Buongiorno! ~ Salve!
+Buonasera!
+Ciao!
+Arrivederci!
+grazie
+per favore ~ per piacere ~ prego
+sì
+no
+-
+Ciao!
+Buongiorno! Un caffè?
+Sì, per favore. Grazie!
+Arrivederci!
+#2
+Come ti chiami?
+Mi chiamo Lena. ~ Sono Lena.
+Piacere!
+Vengo dalla Francia. ~ Sono della Francia.
+Abito a Parigi. ~ Vivo a Parigi.
+Sono francese.
+E tu?
+Parli francese?
+-
+Ciao! Come ti chiami?
+Mi chiamo Alex. E tu?
+Mi chiamo Lena. Piacere!
+Piacere mio! Di dove sei?
+#3
+Come va? ~ Come stai?
+Come sta? ~ Come sta Lei?
+Sto bene, grazie. ~ Bene, grazie. ~ Va bene, grazie.
+Non c'è male.
+Sono stanco. ~ Sono stanca.
+Sono contento. ~ Sono contenta.
+Sono malato. ~ Sono malata. ~ Sto male.
+A presto!
+-
+Ciao Alex! Come va?
+Sto bene, grazie. E tu?
+Non c'è male, ma sono stanca.
+Riposati. A presto!
+#4
+uno
+due
+tre
+quattro
+cinque
+sei
+sette
+otto
+nove
+dieci
+-
+Quanti caffè?
+Due, per favore.
+E quanti cornetti?
+Tre. Grazie!
+#5
+il caffè
+il tè
+l'acqua
+il latte
+lo zucchero
+Vorrei un caffè.
+senza zucchero
+Il conto, per favore.
+-
+Buongiorno! Cosa desidera?
+Vorrei un tè, per favore.
+Con il latte?
+No grazie, senza latte.
+#6
+la madre ~ la mamma
+il padre ~ il papà
+la sorella
+il fratello
+la figlia
+il figlio
+Ho un fratello.
+Ecco la mia famiglia. ~ Questa è la mia famiglia.
+-
+Hai fratelli o sorelle?
+Sì, ho un fratello e due sorelle.
+Come si chiama tuo fratello?
+Si chiama Max.
+#7
+rosso
+blu
+verde
+giallo
+nero
+bianco
+La macchina è rossa. ~ L'auto è rossa. ~ L'automobile è rossa.
+Qual è il tuo colore preferito?
+-
+Qual è il tuo colore preferito?
+Il blu. E il tuo?
+Mi piace il verde.
+La mia macchina è verde!
+#8
+il pane
+il formaggio
+la mela
+l'uovo
+il pesce
+la carne
+Ho fame.
+Mangio una mela. ~ Sto mangiando una mela.
+-
+Ho fame!
+C'è del pane e del formaggio.
+Non mangio formaggio.
+Allora mangia una mela!
+#9
+la casa
+la porta
+la finestra
+il tavolo ~ la tavola
+la sedia
+il letto
+Dov'è la chiave?
+La casa è grande.
+-
+Dov'è la chiave?
+È sul tavolo.
+E dov'è il tavolo?
+Accanto alla finestra!
+#10
+Mi scusi. ~ Scusi. ~ Scusami.
+Non capisco.
+Più lentamente, per favore. ~ Più piano, per favore.
+Può ripetere?
+Come si dice «merci» in italiano?
+Parlo un po' di italiano. ~ Parlo un po' italiano. ~ Parlo un poco di italiano.
+Non lo so. ~ Non so.
+Prego. ~ Di niente.
+-
+Mi scusi, parla francese?
+No, mi dispiace. Non parlo francese.
+Parlo un po' di italiano.
+Parla molto bene!
+#11
+lunedì
+martedì
+mercoledì
+giovedì
+venerdì
+sabato
+domenica
+oggi
+domani
+-
+Che giorno è oggi?
+Oggi è venerdì.
+Ci vediamo domani?
+Sì, a sabato!
+#12
+Che ore sono? ~ Che ora è?
+Sono le tre.
+Sono le otto e mezza. ~ Sono le otto e mezzo.
+la mattina ~ il mattino
+il pomeriggio
+la sera
+adesso ~ ora
+più tardi ~ dopo
+-
+Mi scusi, che ore sono?
+Sono le nove.
+A che ora apre il museo?
+Alle dieci.
+#13
+la stazione
+la strada ~ la via
+la farmacia
+il supermercato
+la banca
+a sinistra
+a destra
+sempre dritto ~ dritto ~ diritto
+-
+Mi scusi, dov'è la stazione?
+Sempre dritto, poi a sinistra.
+È lontano?
+No, cinque minuti.
+#14
+il treno
+l'autobus ~ il bus
+l'aereo
+la macchina ~ l'auto ~ l'automobile
+la bicicletta ~ la bici
+il biglietto
+Vorrei due biglietti.
+Il treno parte alle dieci.
+-
+Un biglietto per Berlino, per favore.
+Solo andata o andata e ritorno?
+Andata e ritorno. A che ora parte il treno?
+Alle dieci, binario tre.
+#15
+Un tavolo per due, per favore.
+il menù ~ il menu
+il vino
+la birra
+la zuppa ~ la minestra
+il dolce ~ il dessert
+Sono vegetariano. ~ Sono vegetariana.
+È delizioso! ~ È buonissimo!
+-
+Avete scelto?
+Sì, vorrei la zuppa e del pesce.
+E da bere?
+Dell'acqua, per favore.
+#16
+Quanto costa? ~ Quant'è?
+È troppo caro. ~ Costa troppo.
+il negozio
+i soldi ~ il denaro
+la carta di credito ~ la carta ~ il bancomat
+Sto solo guardando. ~ Do solo un'occhiata.
+Lo prendo.
+Il negozio è chiuso.
+-
+Posso aiutarla?
+Quanto costa questa borsa?
+Venti euro.
+Bene, la prendo.
+#17
+la camicia
+i pantaloni
+il vestito ~ l'abito
+le scarpe
+il cappotto
+È troppo piccolo.
+Posso provarlo? ~ Lo posso provare?
+Ce l'ha in nero? ~ Lo avete in nero? ~ Lo ha in nero?
+-
+Questa camicia è bella. Posso provarla?
+Certo. Che taglia?
+La M, credo.
+I camerini sono a destra.
+#18
+il sole
+la pioggia
+la neve
+il vento
+Che tempo fa?
+Fa caldo.
+Fa freddo.
+Piove. ~ Sta piovendo.
+-
+Che tempo fa a Parigi?
+Piove e fa freddo. E da te?
+Fa caldo e c'è il sole.
+Che fortuna!
+#19
+la musica
+il libro
+il film
+Mi piace leggere.
+Gioco a calcio.
+Adoro cucinare. ~ Amo cucinare.
+Cosa ti piace fare? ~ Che cosa ti piace fare?
+insieme
+-
+Cosa ti piace fare?
+Mi piace leggere e ascoltare musica. E a te?
+Adoro cucinare.
+Allora cuciniamo insieme!
+#20
+undici
+dodici
+venti
+trenta
+cinquanta
+cento
+mille
+Quanti anni hai?
+Ho trent'anni. ~ Ho trenta anni.
+-
+Quanti anni hai?
+Ho vent'anni. E tu?
+Ho trent'anni, e mia sorella ha dodici anni.
+È giovane!
+#21
+l'hotel ~ l'albergo
+la camera ~ la stanza
+la chiave
+la colazione
+Ho una prenotazione.
+A che ora è la colazione?
+La doccia non funziona.
+per due notti
+-
+Buonasera, ho una prenotazione.
+A che nome?
+Martin. Una camera per due notti.
+Ecco la sua chiave. Camera dodici.
+#22
+il passaporto
+la valigia
+il volo
+l'uscita
+Il mio volo è in ritardo.
+Ho perso la valigia. ~ Ho perso la mia valigia.
+un posto vicino al finestrino ~ un posto accanto al finestrino
+Buon viaggio!
+-
+Il passaporto, per favore.
+Ecco. Vorrei un posto vicino al finestrino.
+Certo. Ha una valigia?
+Sì, una sola.
+#23
+Mi sono perso. ~ Mi sono persa.
+È lontano?
+È qui vicino. ~ È vicino. ~ È molto vicino.
+Giri a sinistra.
+Attraversi la strada.
+il ponte
+la piazza
+Può mostrarmelo sulla mappa? ~ Me lo può mostrare sulla mappa? ~ Può indicarmelo sulla mappa?
+-
+Mi scusi, mi sono persa. Cerco il museo.
+Attraversi il ponte e giri a destra.
+Posso andarci a piedi?
+Sì, è a dieci minuti.
+#24
+il medico ~ il dottore
+l'ospedale
+la medicina ~ il farmaco ~ il medicinale
+Ho mal di testa. ~ Mi fa male la testa.
+Ho mal di pancia. ~ Mi fa male la pancia. ~ Ho mal di stomaco.
+Ho la febbre.
+Non mi sento bene. ~ Non sto bene.
+Sono allergico alle noci. ~ Sono allergica alle noci.
+-
+Che cosa c'è che non va?
+Ho mal di testa e ho la febbre.
+Da quando?
+Da ieri sera.
+#25
+la testa
+la mano
+il piede
+l'occhio
+l'orecchio
+il braccio
+la gamba
+Lavati le mani.
+-
+Che cos'hai?
+Mi fa male il braccio.
+Riesci a muovere la mano?
+Sì, ma mi fa male.
+#26
+Mi alzo alle sette.
+Faccio la doccia. ~ Faccio una doccia.
+Vado al lavoro. ~ Vado a lavorare.
+Torno a casa.
+Vado a letto tardi.
+sempre
+spesso
+mai
+-
+A che ora ti alzi?
+Alle sei. Vado al lavoro in bicicletta.
+E la sera?
+Vado sempre a letto presto.
+#27
+le verdure ~ la verdura
+il pomodoro
+la patata
+la cipolla
+il riso
+il sale
+Vorrei un chilo di pomodori.
+Basta così, grazie. ~ È tutto, grazie.
+-
+Che cosa le do?
+Un chilo di patate, per favore.
+Altro?
+No, basta così. Grazie.
+#28
+il cane
+il gatto
+l'uccello
+l'albero
+il fiore
+il mare
+la montagna
+la spiaggia
+-
+Preferisci il mare o la montagna?
+La montagna. Mi piace camminare con il mio cane.
+A me piace la spiaggia.
+Andiamo al mare quest'estate!
+#29
+Pronto?
+Chi parla? ~ Con chi parlo?
+Un momento, per favore. ~ Un attimo, per favore.
+Posso lasciare un messaggio?
+Qual è il suo numero? ~ Qual è il suo numero di telefono?
+La richiamo domani.
+il telefono ~ il cellulare
+Non la sento bene. ~ La sento male.
+-
+Pronto, buongiorno. Vorrei parlare con Lena.
+Non c'è. Vuole lasciare un messaggio?
+No grazie, richiamo più tardi.
+Va bene. Arrivederci!
+#30
+l'amico ~ l'amica
+la festa
+Vuoi andare al cinema?
+Con piacere! ~ Volentieri!
+Mi dispiace, non posso.
+Dove ci vediamo? ~ Dove ci troviamo? ~ Dove ci incontriamo?
+Offro io. ~ Ti invito io. ~ Ti invito.
+A sabato!
+-
+Vuoi andare al cinema stasera?
+Mi dispiace, non posso. Domani, forse?
+Va bene. Dove ci vediamo?
+Davanti alla stazione, alle otto.
+#31
+ieri
+la settimana scorsa ~ la scorsa settimana
+due giorni fa
+Cosa hai fatto ieri? ~ Che cosa hai fatto ieri? ~ Cos'hai fatto ieri?
+Ho lavorato tutto il giorno.
+Abbiamo mangiato al ristorante.
+Sono andato in spiaggia. ~ Sono andata in spiaggia. ~ Sono andato alla spiaggia.
+È stato fantastico! ~ Era fantastico!
+-
+Cosa hai fatto questo fine settimana?
+Sono andato al mare con degli amici.
+Faceva bel tempo?
+Sì, è stato fantastico!
+#32
+la settimana prossima ~ la prossima settimana
+l'anno prossimo ~ il prossimo anno
+presto
+Cosa farai domani? ~ Che cosa farai domani? ~ Cosa fai domani?
+Vado a trovare mia madre. ~ Andrò a trovare mia madre.
+Viaggeremo in estate. ~ Viaggeremo d'estate.
+Sto imparando una nuova lingua. ~ Imparo una nuova lingua. ~ Imparo una lingua nuova.
+Spero che vada tutto bene. ~ Spero che tutto vada bene.
+-
+Cosa fai la settimana prossima?
+Farò un viaggio in Italia.
+Per lavoro?
+No, per le vacanze!
+#33
+il lavoro
+l'ufficio
+il collega ~ la collega
+la riunione
+Che lavoro fa? ~ Cosa fa nella vita?
+Lavoro in un ospedale. ~ Lavoro in ospedale.
+Ho una riunione alle nove.
+Cerco lavoro. ~ Sto cercando lavoro.
+-
+Che lavoro fa?
+Sono ingegnere. E Lei?
+Lavoro in una scuola.
+Interessante!
+#34
+Gentili Signori, ~ Gentile Signora, Gentile Signore,
+Grazie per il suo messaggio. ~ Grazie del suo messaggio.
+Ho una domanda.
+Trova il documento in allegato. ~ In allegato trova il documento.
+Attendo una sua risposta. ~ Aspetto la sua risposta. ~ Attendo la sua risposta.
+Cordiali saluti, ~ Distinti saluti,
+l'appuntamento
+confermare
+-
+Ha ricevuto la mia e-mail?
+Sì, grazie. Ho una domanda.
+Mi dica.
+Può confermare l'appuntamento di lunedì?
+#35
+alto ~ grande
+giovane
+vecchio ~ anziano
+gentile ~ simpatico
+divertente ~ buffo
+Ha i capelli lunghi. ~ Lei ha i capelli lunghi.
+Porta gli occhiali. ~ Lui porta gli occhiali.
+Assomiglia a sua madre. ~ Somiglia a sua madre.
+-
+Com'è il tuo nuovo vicino?
+È alto e molto gentile.
+Porta gli occhiali?
+Sì, e ha i capelli corti.
+#36
+felice ~ contento
+triste
+arrabbiato
+preoccupato
+Ho paura.
+Non ti preoccupare. ~ Non preoccuparti.
+Che cosa succede? ~ Cosa succede? ~ Che succede?
+Sono fiero di te. ~ Sono fiera di te. ~ Sono orgoglioso di te.
+-
+Sembri triste. Che cosa succede?
+Sono preoccupato per il mio esame.
+Non ti preoccupare, hai lavorato tanto.
+Grazie, sei gentile.
+#37
+Il treno è più veloce dell'autobus.
+Questo hotel è meno caro. ~ Questo hotel è più economico. ~ Questo albergo è meno caro.
+È il miglior ristorante della città.
+È la stessa cosa.
+alto come me ~ grande come me
+meglio
+peggio
+troppo
+-
+Prendiamo il treno o l'autobus?
+Il treno è più veloce.
+Ma l'autobus è meno caro.
+Allora prendiamo l'autobus!
+#38
+l'appartamento
+la cucina
+il bagno
+il soggiorno ~ il salotto
+l'affitto
+Cerco un appartamento.
+C'è un balcone?
+Il quartiere è tranquillo.
+-
+Buongiorno, l'appartamento è ancora libero?
+Sì. Ha due camere e un balcone.
+Quanto è l'affitto?
+Ottocento euro al mese.
+#39
+la lettera
+il modulo
+il documento d'identità ~ la carta d'identità
+Dove devo firmare?
+Vorrei aprire un conto.
+Vorrei spedire un pacco. ~ Vorrei inviare un pacco.
+Ho bisogno di un appuntamento.
+Compili questo modulo.
+-
+Buongiorno, vorrei aprire un conto.
+Ha un documento d'identità?
+Sì, ecco il mio passaporto.
+Grazie. Firmi qui, per favore.
+#40
+Aiuto!
+Chiami la polizia! ~ Chiamate la polizia!
+Chiami un'ambulanza! ~ Chiamate un'ambulanza!
+Mi hanno rubato la borsa.
+Ho perso il telefono. ~ Ho perso il mio telefono. ~ Ho perso il cellulare.
+C'è stato un incidente.
+È urgente.
+Ho bisogno di aiuto. ~ Ho bisogno d'aiuto.
+-
+Aiuto! Mi hanno rubato la borsa!
+Stia calma. Dove è successo?
+Davanti alla stazione, cinque minuti fa.
+Chiamo la polizia.
+#41
+Secondo me, è una buona idea. ~ A mio parere, è una buona idea.
+Penso che tu abbia ragione. ~ Credo che tu abbia ragione.
+Sono d'accordo con te.
+Non sono d'accordo.
+Dipende.
+per esempio ~ ad esempio
+tuttavia ~ però
+È importante per me.
+-
+Che ne pensi?
+Secondo me, è troppo caro.
+Non sono d'accordo, la qualità è buona.
+Dipende dal tuo budget.
+#42
+Se avessi tempo, viaggerei di più.
+Al posto tuo, gli parlerei. ~ Al posto tuo, le parlerei. ~ Al tuo posto, gli parlerei.
+Dovrei dormire di più.
+Sarebbe fantastico!
+forse
+probabilmente
+Mi piacerebbe imparare a nuotare. ~ Vorrei imparare a nuotare.
+Se piove, resteremo a casa. ~ Se piove, restiamo a casa.
+-
+Che faresti se vincessi alla lotteria?
+Comprerei una casa al mare.
+E smetteresti di lavorare?
+Forse, ma mi annoierei!
+#43
+l'esperienza
+lo stipendio
+il contratto
+Ho cinque anni di esperienza.
+Quali sono i suoi punti di forza? ~ Quali sono i suoi punti forti?
+Mi piace lavorare in squadra. ~ Mi piace lavorare in gruppo.
+Imparo in fretta. ~ Imparo velocemente.
+Quando può iniziare? ~ Quando può cominciare?
+-
+Perché vuole lavorare qui?
+La vostra azienda ha una buona reputazione.
+Quali sono i suoi punti di forza?
+Sono organizzato e imparo in fretta.
+#44
+Dovrebbe riposarsi. ~ Dovrebbe riposare.
+Faccio sport due volte a settimana. ~ Faccio sport due volte alla settimana.
+Ho smesso di fumare.
+la ricetta
+tre volte al giorno
+Mi sento meglio. ~ Sto meglio.
+Fa bene alla salute.
+Abbia cura di sé! ~ Si riguardi!
+-
+Sta meglio?
+Sì, dormo bene e faccio sport.
+Perfetto. E la medicina?
+La prendo tre volte al giorno.
+#45
+il computer
+lo schermo
+la password
+Ho dimenticato la password. ~ Ho dimenticato la mia password.
+La batteria è scarica.
+Internet non funziona.
+scaricare
+Mandami un messaggio. ~ Inviami un messaggio.
+-
+Il mio computer non funziona.
+Hai provato a riavviarlo?
+Sì, ma lo schermo resta nero.
+Allora forse la batteria è scarica.
+#46
+l'ambiente
+i rifiuti
+riciclare
+l'energia
+il cambiamento climatico
+Bisogna proteggere la natura.
+Dobbiamo risparmiare acqua. ~ Dobbiamo risparmiare l'acqua.
+Compro prodotti locali.
+-
+Ricicli i rifiuti?
+Sì, e cerco di risparmiare energia.
+Io prendo la bici invece della macchina.
+Ogni gesto conta.
+#47
+il giornale
+le notizie ~ il telegiornale
+il teatro
+la mostra
+Che cosa ne pensi del film? ~ Cosa hai pensato del film? ~ Cosa ne pensi del film?
+La storia mi è piaciuta molto. ~ Mi è piaciuta molto la storia.
+Era noioso. ~ È stato noioso.
+Te lo consiglio. ~ Te lo raccomando.
+-
+Hai visto il nuovo film?
+Sì, ieri sera. Era appassionante.
+Gli attori sono bravi?
+Bravissimi. Te lo consiglio!
+#48
+C'è un problema.
+Non funziona.
+lo scontrino ~ la ricevuta
+Vorrei un rimborso. ~ Vorrei essere rimborsato. ~ Vorrei essere rimborsata.
+Non è quello che ho ordinato. ~ Non è ciò che ho ordinato.
+Vorrei parlare con il responsabile.
+cambiare ~ scambiare
+Grazie per la comprensione. ~ Grazie per la sua comprensione.
+-
+Buongiorno, questo apparecchio non funziona.
+Ha lo scontrino?
+Sì, eccolo. Vorrei un rimborso.
+Possiamo cambiarlo o rimborsarla.
+#49
+Da bambino abitavo in campagna. ~ Da bambina abitavo in campagna. ~ Quando ero bambino, abitavo in campagna.
+Mi ricordo della mia scuola. ~ Ricordo la mia scuola. ~ Mi ricordo la mia scuola.
+Ho sempre sognato di viaggiare.
+tra cinque anni ~ fra cinque anni
+prima
+dopo
+Abito qui da tre anni. ~ Vivo qui da tre anni.
+Il mio obiettivo è parlare fluentemente. ~ Il mio obiettivo è parlare correntemente.
+-
+Dove sei cresciuto?
+In un piccolo paese. E tu?
+In città. Sognavo di diventare pilota.
+E tra cinque anni, dove sarai?
+#50
+In bocca al lupo!|Bonne chance !|Dans la gueule du loup !
+Non vedo l'ora!|J'ai hâte !|Je ne vois pas l'heure !
+È un gioco da ragazzi.|C'est un jeu d'enfant.|C'est un jeu de gamins.
+Costa un occhio della testa.|Ça coûte les yeux de la tête.|Ça coûte un œil de la tête.
+Acqua in bocca!|Motus et bouche cousue !|De l'eau dans la bouche !
+avere le mani in pasta|être bien introduit, avoir la main dans une affaire|avoir les mains dans la pâte
+Meglio tardi che mai.|Mieux vaut tard que jamais.|Mieux tard que jamais.
+Piove a catinelle.|Il pleut des cordes.|Il pleut à cuvettes.
+-
+Domani ho l'esame.|Demain, j'ai l'examen.
+In bocca al lupo!|Bonne chance !
+Crepi! E sabato si festeggia.|Merci ! Et samedi, on fait la fête.
+Non vedo l'ora!|J'ai hâte !

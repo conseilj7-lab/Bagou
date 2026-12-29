@@ -1,0 +1,704 @@
+#1
+God dag! ~ Hej! ~ God morgon!
+God kväll!
+Hej! ~ Tjena!
+Hej då! ~ Adjö!
+tack
+snälla ~ tack ~ är du snäll
+ja
+nej
+-
+Hej!
+Hej! En kaffe?
+Ja, tack. Tack så mycket!
+Hej då!
+#2
+Vad heter du?
+Jag heter Lena.
+Trevligt att träffas! ~ Trevligt!
+Jag kommer från Frankrike.
+Jag bor i Paris.
+Jag är fransman. ~ Jag är fransk. ~ Jag är fransyska.
+Och du?
+Pratar du franska? ~ Talar du franska?
+-
+Hej! Vad heter du?
+Jag heter Alex. Och du?
+Jag heter Lena. Trevligt att träffas!
+Trevligt att träffas! Varifrån kommer du?
+#3
+Hur är det? ~ Hur mår du? ~ Läget?
+Hur står det till? ~ Hur mår ni?
+Jag mår bra, tack. ~ Det är bra, tack. ~ Bra, tack.
+Inte så illa. ~ Inte dåligt.
+Jag är trött.
+Jag är glad.
+Jag är sjuk.
+Vi ses snart! ~ Vi ses!
+-
+Hej Alex! Hur är det?
+Jag mår bra, tack. Och du?
+Inte så illa, men jag är trött.
+Vila dig. Vi ses snart!
+#4
+ett ~ en
+två
+tre
+fyra
+fem
+sex
+sju
+åtta
+nio
+tio
+-
+Hur många kaffe?
+Två, tack.
+Och hur många croissanter?
+Tre. Tack!
+#5
+ett kaffe ~ en kaffe
+ett te ~ en te
+vatten
+mjölk
+socker
+Jag skulle vilja ha en kaffe. ~ Jag vill ha en kaffe. ~ Jag tar en kaffe.
+utan socker
+Notan, tack.
+-
+Hej! Vad vill du ha?
+Jag skulle vilja ha en te, tack.
+Med mjölk?
+Nej tack, utan mjölk.
+#6
+en mamma ~ en mor
+en pappa ~ en far
+en syster
+en bror
+en dotter
+en son
+Jag har en bror.
+Det här är min familj. ~ Här är min familj.
+-
+Har du några syskon?
+Ja, jag har en bror och två systrar.
+Vad heter din bror?
+Han heter Max.
+#7
+röd
+blå
+grön
+gul
+svart
+vit
+Bilen är röd.
+Vilken är din favoritfärg? ~ Vad är din favoritfärg?
+-
+Vilken är din favoritfärg?
+Blå. Och din?
+Jag tycker om grönt.
+Min bil är grön!
+#8
+bröd ~ ett bröd
+ost ~ en ost
+ett äpple
+ett ägg
+fisk ~ en fisk
+kött
+Jag är hungrig.
+Jag äter ett äpple.
+-
+Jag är hungrig!
+Det finns bröd och ost.
+Jag äter inte ost.
+Ät ett äpple då!
+#9
+ett hus ~ ett hem
+en dörr
+ett fönster
+ett bord
+en stol
+en säng
+Var är nyckeln?
+Huset är stort.
+-
+Var är nyckeln?
+Den ligger på bordet.
+Och var är bordet?
+Bredvid fönstret!
+#10
+Ursäkta. ~ Ursäkta mig. ~ Förlåt.
+Jag förstår inte.
+Långsammare, tack.
+Kan du upprepa? ~ Kan du upprepa det? ~ Kan du säga det igen?
+Hur säger man ”merci” på svenska?
+Jag pratar lite svenska. ~ Jag talar lite svenska.
+Jag vet inte.
+Varsågod. ~ Ingen orsak.
+-
+Ursäkta, pratar du franska?
+Nej, tyvärr. Jag pratar inte franska.
+Jag pratar lite svenska.
+Du pratar mycket bra!
+#11
+måndag
+tisdag
+onsdag
+torsdag
+fredag
+lördag
+söndag
+i dag ~ idag
+i morgon ~ imorgon
+-
+Vilken dag är det i dag?
+I dag är det fredag.
+Ses vi i morgon?
+Ja, vi ses på lördag!
+#12
+Vad är klockan? ~ Hur mycket är klockan?
+Klockan är tre. ~ Den är tre.
+Klockan är halv nio. ~ Den är halv nio.
+en morgon ~ morgonen ~ på morgonen
+en eftermiddag ~ eftermiddagen ~ på eftermiddagen
+en kväll ~ kvällen ~ på kvällen
+nu
+senare
+-
+Ursäkta, vad är klockan?
+Klockan är nio.
+När öppnar museet?
+Klockan tio.
+#13
+en station ~ en järnvägsstation ~ stationen
+en gata
+ett apotek
+en mataffär ~ ett snabbköp ~ en stormarknad
+en bank
+till vänster ~ vänster
+till höger ~ höger
+rakt fram
+-
+Ursäkta, var ligger stationen?
+Rakt fram, sedan till vänster.
+Är det långt?
+Nej, fem minuter.
+#14
+ett tåg
+en buss
+ett flygplan ~ ett flyg
+en bil
+en cykel
+en biljett
+Jag skulle vilja ha två biljetter. ~ Jag vill ha två biljetter.
+Tåget går klockan tio. ~ Tåget avgår klockan tio.
+-
+En biljett till Berlin, tack.
+Enkel eller tur och retur?
+Tur och retur. När går tåget?
+Klockan tio, spår tre.
+#15
+Ett bord för två, tack.
+en meny ~ menyn
+ett vin ~ vin
+en öl ~ ett öl ~ öl
+en soppa ~ soppa
+en efterrätt ~ en dessert
+Jag är vegetarian.
+Det är jättegott! ~ Det är utsökt! ~ Det smakar jättegott!
+-
+Har ni bestämt er?
+Ja, jag skulle vilja ha soppan och fisken.
+Och att dricka?
+Vatten, tack.
+#16
+Vad kostar det? ~ Hur mycket kostar det?
+Det är för dyrt.
+en affär ~ en butik
+pengar
+ett bankkort ~ ett kort ~ ett kreditkort
+Jag tittar bara. ~ Jag bara tittar.
+Jag tar den. ~ Jag tar det.
+Affären är stängd. ~ Butiken är stängd.
+-
+Kan jag hjälpa dig?
+Vad kostar den här väskan?
+Tjugo euro.
+Bra, jag tar den.
+#17
+en skjorta
+byxor ~ ett par byxor
+en klänning
+skor ~ ett par skor
+en kappa ~ en rock ~ en jacka
+Den är för liten. ~ Det är för litet.
+Får jag prova den? ~ Kan jag prova den?
+Har ni den i svart? ~ Finns den i svart? ~ Har du den i svart?
+-
+Den här skjortan är fin. Får jag prova den?
+Självklart. Vilken storlek?
+M, tror jag.
+Provhytterna är till höger.
+#18
+sol ~ solen
+regn ~ regnet
+snö ~ snön
+vind ~ vinden
+Hur är vädret? ~ Vad är det för väder?
+Det är varmt.
+Det är kallt.
+Det regnar.
+-
+Hur är vädret i Paris?
+Det regnar och det är kallt. Och hos dig?
+Det är varmt och solen skiner.
+Vilken tur!
+#19
+musik
+en bok
+en film
+Jag tycker om att läsa. ~ Jag gillar att läsa.
+Jag spelar fotboll.
+Jag älskar att laga mat.
+Vad tycker du om att göra? ~ Vad gillar du att göra?
+tillsammans
+-
+Vad tycker du om att göra?
+Jag tycker om att läsa och lyssna på musik. Och du?
+Jag älskar att laga mat.
+Då lagar vi mat tillsammans!
+#20
+elva
+tolv
+tjugo
+trettio
+femtio
+hundra ~ ett hundra
+tusen ~ ett tusen
+Hur gammal är du?
+Jag är trettio år. ~ Jag är trettio. ~ Jag är trettio år gammal.
+-
+Hur gammal är du?
+Jag är tjugo år. Och du?
+Jag är trettio, och min syster är tolv.
+Hon är ung!
+#21
+ett hotell
+ett rum
+en nyckel
+frukost ~ en frukost
+Jag har en bokning. ~ Jag har en reservation. ~ Jag har bokat.
+När serveras frukosten? ~ När är det frukost? ~ Hur dags är det frukost?
+Duschen fungerar inte.
+för två nätter ~ i två nätter
+-
+God kväll, jag har en bokning.
+I vilket namn?
+Martin. Ett rum för två nätter.
+Här är din nyckel. Rum tolv.
+#22
+ett pass
+en resväska ~ en väska
+ett flyg ~ en flygning
+en utgång
+Mitt flyg är försenat.
+Jag har tappat bort min resväska. ~ Jag har förlorat min resväska. ~ Jag har tappat min resväska.
+en plats vid fönstret ~ en fönsterplats
+Trevlig resa! ~ Ha en trevlig resa!
+-
+Passet, tack.
+Varsågod. Jag skulle vilja ha en plats vid fönstret.
+Självklart. Har du en resväska?
+Ja, bara en.
+#23
+Jag har gått vilse. ~ Jag är vilse.
+Är det långt?
+Det är nära. ~ Det är alldeles i närheten. ~ Det är mycket nära.
+Sväng till vänster. ~ Sväng vänster. ~ Ta till vänster.
+Gå över gatan. ~ Korsa gatan.
+en bro
+ett torg
+Kan du visa mig på kartan? ~ Kan du visa det på kartan?
+-
+Ursäkta, jag har gått vilse. Jag letar efter museet.
+Gå över bron och sväng till höger.
+Kan jag gå dit?
+Ja, det tar tio minuter.
+#24
+en läkare ~ en doktor
+ett sjukhus
+en medicin ~ ett läkemedel
+Jag har ont i huvudet. ~ Jag har huvudvärk.
+Jag har ont i magen.
+Jag har feber.
+Jag mår inte bra. ~ Jag känner mig inte bra.
+Jag är allergisk mot nötter.
+-
+Vad är det för fel?
+Jag har ont i huvudet och jag har feber.
+Sedan när?
+Sedan i går kväll.
+#25
+ett huvud
+en hand
+en fot
+ett öga
+ett öra
+en arm
+ett ben
+Tvätta händerna.
+-
+Vad är det med dig?
+Jag har ont i armen.
+Kan du röra handen?
+Ja, men det gör ont.
+#26
+Jag går upp klockan sju. ~ Jag stiger upp klockan sju.
+Jag duschar. ~ Jag tar en dusch.
+Jag går till jobbet. ~ Jag åker till jobbet. ~ Jag går till arbetet.
+Jag går hem. ~ Jag åker hem. ~ Jag kommer hem.
+Jag går och lägger mig sent. ~ Jag lägger mig sent.
+alltid
+ofta
+aldrig
+-
+När går du upp?
+Klockan sex. Jag cyklar till jobbet.
+Och på kvällen?
+Jag går alltid och lägger mig tidigt.
+#27
+grönsaker
+en tomat
+en potatis
+en lök
+ris
+salt
+Jag skulle vilja ha ett kilo tomater. ~ Jag vill ha ett kilo tomater.
+Det är allt, tack. ~ Det var allt, tack.
+-
+Vad får det vara?
+Ett kilo potatis, tack.
+Något annat?
+Nej, det är allt. Tack.
+#28
+en hund
+en katt
+en fågel
+ett träd
+en blomma
+ett hav ~ havet
+ett berg
+en strand
+-
+Föredrar du havet eller bergen?
+Bergen. Jag tycker om att promenera med min hund.
+Jag tycker om stranden.
+Vi åker till havet i sommar!
+#29
+Hallå? ~ Hej?
+Vem är det som ringer? ~ Vem är det? ~ Vem talar jag med?
+Ett ögonblick, tack.
+Kan jag lämna ett meddelande? ~ Får jag lämna ett meddelande?
+Vad har du för nummer? ~ Vad är ditt nummer? ~ Vilket är ditt telefonnummer?
+Jag ringer tillbaka i morgon. ~ Jag ringer upp dig i morgon.
+en telefon ~ en mobil
+Jag hör dig dåligt. ~ Jag hör dig inte så bra.
+-
+Hej, jag skulle vilja prata med Lena.
+Hon är inte här. Vill du lämna ett meddelande?
+Nej tack, jag ringer tillbaka senare.
+Okej. Hej då!
+#30
+en vän ~ en kompis
+en fest
+Vill du gå på bio?
+Gärna! ~ Med nöje!
+Tyvärr, jag kan inte. ~ Förlåt, jag kan inte. ~ Tyvärr kan jag inte.
+Var ska vi träffas? ~ Var ses vi? ~ Var träffas vi?
+Jag bjuder. ~ Jag bjuder dig.
+Vi ses på lördag!
+-
+Vill du gå på bio i kväll?
+Tyvärr, jag kan inte. I morgon kanske?
+Okej. Var ska vi träffas?
+Framför stationen, klockan åtta.
+#31
+i går ~ igår
+förra veckan
+för två dagar sedan
+Vad gjorde du i går? ~ Vad gjorde du igår?
+Jag jobbade hela dagen. ~ Jag arbetade hela dagen.
+Vi åt på restaurang. ~ Vi åt på en restaurang.
+Jag gick till stranden. ~ Jag åkte till stranden.
+Det var jättebra! ~ Det var toppen! ~ Det var jätteroligt!
+-
+Vad gjorde du i helgen?
+Jag åkte till havet med några vänner.
+Var det fint väder?
+Ja, det var jättebra!
+#32
+nästa vecka
+nästa år
+snart
+Vad ska du göra i morgon? ~ Vad ska du göra imorgon?
+Jag ska hälsa på min mamma. ~ Jag ska besöka min mamma.
+Vi ska resa i sommar. ~ Vi ska resa på sommaren.
+Jag lär mig ett nytt språk.
+Jag hoppas att allt går bra.
+-
+Vad ska du göra nästa vecka?
+Jag ska resa till Italien.
+I jobbet?
+Nej, på semester!
+#33
+ett arbete ~ ett jobb
+ett kontor
+en kollega
+ett möte
+Vad jobbar du med? ~ Vad arbetar du med?
+Jag jobbar på ett sjukhus. ~ Jag arbetar på ett sjukhus.
+Jag har ett möte klockan nio.
+Jag söker jobb. ~ Jag söker arbete. ~ Jag letar efter jobb.
+-
+Vad jobbar du med?
+Jag är ingenjör. Och du?
+Jag jobbar på en skola.
+Vad intressant!
+#34
+Hej, ~ Bästa mottagare,
+Tack för ditt meddelande. ~ Tack för ert meddelande.
+Jag har en fråga.
+Dokumentet är bifogat. ~ Jag bifogar dokumentet. ~ Du hittar dokumentet i bilagan.
+Jag väntar på ditt svar. ~ Jag ser fram emot ditt svar.
+Med vänliga hälsningar, ~ Vänliga hälsningar,
+en tid ~ ett möte ~ en bokad tid
+bekräfta ~ att bekräfta
+-
+Har du fått mitt mejl?
+Ja, tack. Jag har en fråga.
+Jag lyssnar.
+Kan du bekräfta mötet på måndag?
+#35
+lång ~ stor
+ung
+gammal
+snäll ~ vänlig ~ trevlig
+rolig
+Hon har långt hår.
+Han har glasögon. ~ Han bär glasögon.
+Hon liknar sin mamma. ~ Hon är lik sin mamma.
+-
+Hur är din nya granne?
+Han är lång och mycket snäll.
+Har han glasögon?
+Ja, och han har kort hår.
+#36
+lycklig ~ glad
+ledsen
+arg
+orolig
+Jag är rädd.
+Oroa dig inte. ~ Var inte orolig.
+Vad är det som händer? ~ Vad händer? ~ Vad har hänt?
+Jag är stolt över dig.
+-
+Du ser ledsen ut. Vad är det som händer?
+Jag är orolig för min tenta.
+Oroa dig inte, du har pluggat mycket.
+Tack, du är snäll.
+#37
+Tåget är snabbare än bussen.
+Det här hotellet är billigare.
+Det är den bästa restaurangen i stan. ~ Det är stadens bästa restaurang. ~ Det är den bästa restaurangen i staden.
+Det är samma sak.
+lika lång som jag ~ lika stor som jag
+bättre
+sämre ~ värre
+för ~ för mycket ~ alltför
+-
+Ska vi ta tåget eller bussen?
+Tåget är snabbare.
+Men bussen är billigare.
+Då tar vi bussen!
+#38
+en lägenhet
+ett kök
+ett badrum
+ett vardagsrum
+en hyra ~ hyran
+Jag letar efter en lägenhet. ~ Jag söker en lägenhet.
+Finns det en balkong? ~ Finns det balkong?
+Området är lugnt. ~ Kvarteret är lugnt.
+-
+Hej, är lägenheten fortfarande ledig?
+Ja. Den har två sovrum och en balkong.
+Hur hög är hyran?
+Åtta hundra euro i månaden.
+#39
+ett brev
+en blankett ~ ett formulär
+en legitimation ~ ett id-kort
+Var ska jag skriva under? ~ Var ska jag signera?
+Jag skulle vilja öppna ett konto. ~ Jag vill öppna ett konto.
+Jag skulle vilja skicka ett paket. ~ Jag vill skicka ett paket.
+Jag behöver boka en tid. ~ Jag behöver en tid.
+Fyll i den här blanketten. ~ Fyll i det här formuläret.
+-
+Hej, jag skulle vilja öppna ett konto.
+Har du legitimation?
+Ja, här är mitt pass.
+Tack. Skriv under här, tack.
+#40
+Hjälp!
+Ring polisen!
+Ring en ambulans! ~ Ring efter en ambulans!
+Någon har stulit min väska. ~ Min väska har blivit stulen. ~ De har stulit min väska.
+Jag har tappat bort min telefon. ~ Jag har tappat min telefon. ~ Jag har förlorat min telefon.
+Det har hänt en olycka.
+Det är brådskande. ~ Det är bråttom. ~ Det är akut.
+Jag behöver hjälp.
+-
+Hjälp! Någon har stulit min väska!
+Ta det lugnt. Var hände det?
+Framför stationen, för fem minuter sedan.
+Jag ringer polisen.
+#41
+Enligt min åsikt är det en bra idé. ~ Jag tycker att det är en bra idé. ~ Enligt mig är det en bra idé.
+Jag tycker att du har rätt. ~ Jag tror att du har rätt.
+Jag håller med dig.
+Jag håller inte med.
+Det beror på.
+till exempel
+däremot ~ dock ~ emellertid
+Det är viktigt för mig.
+-
+Vad tycker du om det?
+Jag tycker att det är för dyrt.
+Jag håller inte med, kvaliteten är bra.
+Det beror på din budget.
+#42
+Om jag hade tid skulle jag resa mer.
+Om jag vore du skulle jag prata med honom. ~ I ditt ställe skulle jag prata med honom. ~ Om jag vore du skulle jag prata med henne.
+Jag borde sova mer.
+Det vore underbart! ~ Det skulle vara underbart! ~ Det vore fantastiskt!
+kanske
+förmodligen ~ troligen ~ antagligen
+Jag skulle vilja lära mig att simma. ~ Jag skulle vilja lära mig simma.
+Om det regnar stannar vi hemma.
+-
+Vad skulle du göra om du vann på lotto?
+Jag skulle köpa ett hus vid havet.
+Och skulle du sluta jobba?
+Kanske, men jag skulle ha tråkigt!
+#43
+erfarenhet ~ en erfarenhet
+en lön ~ lönen
+ett kontrakt ~ ett avtal
+Jag har fem års erfarenhet.
+Vilka är dina styrkor? ~ Vilka är dina starka sidor?
+Jag tycker om att arbeta i team. ~ Jag gillar att jobba i team. ~ Jag tycker om att jobba i lag.
+Jag lär mig snabbt.
+När kan du börja?
+-
+Varför vill du arbeta här?
+Ert företag har ett gott rykte.
+Vilka är dina styrkor?
+Jag är organiserad och lär mig snabbt.
+#44
+Du borde vila. ~ Du borde vila dig.
+Jag tränar två gånger i veckan.
+Jag har slutat röka.
+ett recept
+tre gånger om dagen ~ tre gånger per dag
+Jag mår bättre. ~ Jag känner mig bättre.
+Det är bra för hälsan.
+Ta hand om dig!
+-
+Mår du bättre?
+Ja, jag sover bra och jag tränar.
+Utmärkt. Och medicinen?
+Jag tar den tre gånger om dagen.
+#45
+en dator
+en skärm
+ett lösenord
+Jag har glömt mitt lösenord.
+Batteriet är slut. ~ Batteriet är tomt.
+Internet fungerar inte.
+ladda ner ~ ladda ned
+Skicka ett meddelande till mig. ~ Skicka mig ett meddelande.
+-
+Min dator fungerar inte.
+Har du försökt starta om den?
+Ja, men skärmen är fortfarande svart.
+Då är kanske batteriet slut.
+#46
+miljö ~ miljön ~ en miljö
+avfall ~ sopor
+återvinna ~ att återvinna
+energi ~ energin
+klimatförändringen ~ klimatförändringar ~ klimatförändringarna
+Man måste skydda naturen. ~ Vi måste skydda naturen.
+Vi måste spara vatten.
+Jag köper lokala produkter. ~ Jag köper närproducerat.
+-
+Återvinner du ditt avfall?
+Ja, och jag försöker spara energi.
+Jag tar cykeln i stället för bilen.
+Varje insats räknas.
+#47
+en tidning
+nyheter ~ nyheterna
+en teater
+en utställning
+Vad tyckte du om filmen?
+Jag tyckte mycket om historien. ~ Jag gillade verkligen historien.
+Den var tråkig. ~ Det var tråkigt.
+Jag rekommenderar den. ~ Jag rekommenderar den till dig. ~ Jag rekommenderar det.
+-
+Har du sett den nya filmen?
+Ja, i går kväll. Den var spännande.
+Är skådespelarna bra?
+Utmärkta. Jag rekommenderar den!
+#48
+Det finns ett problem. ~ Det är ett problem.
+Det fungerar inte. ~ Den fungerar inte.
+ett kvitto
+Jag skulle vilja ha pengarna tillbaka. ~ Jag vill ha pengarna tillbaka.
+Det här är inte vad jag beställde. ~ Det är inte det jag beställde. ~ Det här är inte det jag beställde.
+Jag skulle vilja prata med chefen. ~ Jag vill prata med chefen. ~ Jag skulle vilja tala med den ansvariga.
+byta ~ byta ut
+Tack för din förståelse. ~ Tack för er förståelse. ~ Tack för visad förståelse.
+-
+Hej, den här apparaten fungerar inte.
+Har du kvittot?
+Ja, här är det. Jag skulle vilja ha pengarna tillbaka.
+Vi kan byta den eller ge dig pengarna tillbaka.
+#49
+När jag var barn bodde jag på landet.
+Jag minns min skola. ~ Jag kommer ihåg min skola.
+Jag har alltid drömt om att resa.
+om fem år
+före ~ innan ~ tidigare
+efter ~ efteråt ~ sedan
+Jag har bott här i tre år.
+Mitt mål är att prata flytande. ~ Mitt mål är att tala flytande.
+-
+Var växte du upp?
+I en liten by. Och du?
+I stan. Jag drömde om att bli pilot.
+Och var är du om fem år?
+#50
+Ingen ko på isen.|Rien ne presse, pas de panique.|Pas de vache sur la glace.
+Det är ingen fara på taket.|Pas de danger, tout va bien.|Il n'y a pas de danger sur le toit.
+glida in på en räkmacka|arriver quelque part sans effort|glisser sur un sandwich aux crevettes
+Lycka till!|Bonne chance !|Bonheur à toi !
+Bättre sent än aldrig.|Mieux vaut tard que jamais.|Mieux tard que jamais.
+Nu ska vi fika!|C'est l'heure de la pause café !|Maintenant, on va « fika » !
+köpa grisen i säcken|acheter les yeux fermés|acheter le cochon dans le sac
+Borta bra men hemma bäst.|On n'est bien que chez soi.|Loin c'est bien, mais à la maison c'est mieux.
+-
+Vi är sena!|On est en retard !
+Ingen ko på isen. Vi har tid.|Rien ne presse. On a le temps.
+Ska vi fika då?|On prend un café, alors ?
+Gärna!|Avec plaisir !

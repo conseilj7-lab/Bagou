@@ -1,0 +1,208 @@
+@L ç ğ ı ö ş ü İ â
+@G
+>5|L'harmonie des voyelles
+Les terminaisons s'adaptent à la dernière voyelle du mot : ev, evde (à la maison) ; okul, okulda (à l'école). Après e, i, ö, ü : -de. Après a, ı, o, u : -da.
+=evde|à la maison
+=okulda|à l'école
+=Paris'te|à Paris
+?Ev___yim.|de|da|dü|Je suis à la maison.
+?Okul___yım.|da|de|dı|Je suis à l'école.
+>3|Être, c'est une terminaison
+Le verbe « être » se colle au mot : -im, -ım, -um, -üm pour « je suis ». À la troisième personne, on n'ajoute rien.
+=Yorgunum.|Je suis fatigué.
+=Ben Fransızım.|Je suis français.
+=Ev büyük.|La maison est grande.
+?Ben yorgun___.|um|sun|uz|Je suis fatigué.
+?Sen çok güzel___.|sin|im|iz|Tu es très beau.
+>6|Var et yok
+« Var » veut dire il y a, « yok » il n'y a pas. Pour dire « j'ai », on met un possessif sur le nom : kardeşim var.
+=Bir kardeşim var.|J'ai un frère.
+=Param yok.|Je n'ai pas d'argent.
+=Su var mı?|Il y a de l'eau ?
+?Bir kardeşim ___.|var|yok mu|ben|J'ai un frère.
+?Zamanım ___.|yok|var değil|değil|Je n'ai pas le temps.
+>6|Le possessif se colle au nom
+-im pour « mon », -in pour « ton », -i ou -si pour « son ». La voyelle s'adapte.
+=annem|ma mère
+=annen|ta mère
+=annesi|sa mère
+?Bu benim ___.|arabam|araban|arabası|C'est ma voiture.
+?Senin ___ ne?|adın|adım|adı|Comment t'appelles-tu ?
+>8|Le verbe à la fin
+L'ordre habituel est sujet, objet, verbe. Le verbe vient en dernier.
+=Ben elma yiyorum.|Je mange une pomme.
+=Lena kahve içiyor.|Lena boit un café.
+?Ben ekmek ___.|yiyorum|yiyor|yiyorsun|Je mange du pain.
+?Lena kahve ___.|içiyor|içiyorum|içiyorlar|Lena boit un café.
+>10|Le présent en -iyor
+On ajoute -iyor au radical, puis la personne : geliyorum, geliyorsun, geliyor. Pour nier, on glisse -mi- : gelmiyorum.
+=Anlıyorum.|Je comprends.
+=Anlamıyorum.|Je ne comprends pas.
+?Seni anla___.|mıyorum|yorum değil|yor|Je ne te comprends pas.
+?Nereye gidi___?|yorsun|yorum|yoruz mu|Où vas-tu ?
+>10|Poser une question avec mi
+La petite particule mi, mı, mu, mü suit le mot sur lequel porte la question, et s'écrit à part.
+=Türkçe biliyor musun?|Tu parles turc ?
+=Uzak mı?|C'est loin ?
+?Uzak ___?|mı|mi|mu|C'est loin ?
+?Hazır ___?|mısın|misin|musun|Tu es prêt ?
+>13|Vers, dans, depuis
+Trois terminaisons situent tout : -e ou -a pour « vers », -de ou -da pour « dans », -den ou -dan pour « depuis ».
+=eve|vers la maison
+=evde|à la maison
+=evden|de la maison
+?Okul___ gidiyorum.|a|da|dan|Je vais à l'école.
+?Ev___ geliyorum.|den|de|e|Je viens de la maison.
+>31|Le passé en -di
+On ajoute -di, -dı, -du, -dü (ou -ti...) puis la personne : geldim, geldin, geldi.
+=Dün çalıştım.|J'ai travaillé hier.
+=Plaja gittik.|Nous sommes allés à la plage.
+?Dün plaja ___.|gittim|gidiyorum|gideceğim|Hier, je suis allé à la plage.
+?Dün ne ___?|yaptın|yapıyorsun|yapacaksın|Qu'est-ce que tu as fait hier ?
+>32|Le futur en -ecek
+On ajoute -ecek ou -acak, puis la personne : geleceğim, geleceksin.
+=Yarın çalışacağım.|Demain, je travaillerai.
+=Ne yapacaksın?|Que vas-tu faire ?
+?Yarın annemi ziyaret ___.|edeceğim|ettim|ediyordum|Demain, je rendrai visite à ma mère.
+?Yazın seyahat ___.|edeceğiz|ettik|etmek|Nous voyagerons en été.
+>37|Comparer avec daha
+« Daha » veut dire plus, « en » le plus. L'élément comparé prend -den ou -dan.
+=Tren daha hızlı.|Le train est plus rapide.
+=Tren otobüsten daha hızlı.|Le train est plus rapide que le bus.
+?Tren otobüs___ daha hızlı.|ten|te|e|Le train est plus rapide que le bus.
+?Bu şehrin ___ iyi restoranı.|en|daha|çok daha|C'est le meilleur restaurant de la ville.
+>42|Si : la terminaison -sa
+On ajoute -se ou -sa pour une condition. Pour l'imaginaire, on combine -saydı et -rdı.
+=Yağmur yağarsa evde kalırız.|S'il pleut, nous restons à la maison.
+=Vaktim olsaydı gelirdim.|Si j'avais le temps, je viendrais.
+?Yağmur ___ evde kalırız.|yağarsa|yağdı|yağıyor|S'il pleut, nous restons à la maison.
+?Vaktim ___ seyahat ederdim.|olsaydı|olacak|var|Si j'avais le temps, je voyagerais.
+@V
+:P|ben|sen|o|biz|siz|onlar
+gitmek|aller|gidiyorum|gidiyorsun|gidiyor|gidiyoruz|gidiyorsunuz|gidiyorlar
+gelmek|venir|geliyorum|geliyorsun|geliyor|geliyoruz|geliyorsunuz|geliyorlar
+yapmak|faire|yapıyorum|yapıyorsun|yapıyor|yapıyoruz|yapıyorsunuz|yapıyorlar
+konuşmak|parler|konuşuyorum|konuşuyorsun|konuşuyor|konuşuyoruz|konuşuyorsunuz|konuşuyorlar
+yemek|manger|yiyorum|yiyorsun|yiyor|yiyoruz|yiyorsunuz|yiyorlar
+içmek|boire|içiyorum|içiyorsun|içiyor|içiyoruz|içiyorsunuz|içiyorlar
+bilmek|savoir|biliyorum|biliyorsun|biliyor|biliyoruz|biliyorsunuz|biliyorlar
+istemek|vouloir|istiyorum|istiyorsun|istiyor|istiyoruz|istiyorsunuz|istiyorlar
+çalışmak|travailler|çalışıyorum|çalışıyorsun|çalışıyor|çalışıyoruz|çalışıyorsunuz|çalışıyorlar
+yaşamak|vivre, habiter|yaşıyorum|yaşıyorsun|yaşıyor|yaşıyoruz|yaşıyorsunuz|yaşıyorlar
+@R
+>
+İyi günler! Ne alırsınız?|Bir kahve istiyorum, lütfen.|Bir çay, lütfen.
+Sütlü mü?|Evet, lütfen.|Hayır, teşekkürler, sütsüz.
+Yiyecek bir şey ister misiniz?|Evet, bir kruvasan.|Hayır, teşekkürler, bu kadar.
+Burada mı, paket mi?|Burada.|Paket, lütfen.
+Dört avro.|Buyurun. Teşekkürler!|Kartla ödeyebilir miyim?
+Teşekkürler, iyi günler!
+>
+Selam! Adın ne?|Benim adım Lena.|Ben Lena.
+Memnun oldum! Nerelisin?|Fransa'dan geliyorum.|Parisliyim.
+Ne iş yapıyorsun?|Bir ofiste çalışıyorum.|Öğrenciyim.
+Peki ne yapmayı seversin?|Kitap okumayı ve yemek yapmayı severim.|Müziği severim.
+Yarın kahve içelim mi?|Memnuniyetle!|Üzgünüm, gelemem.
+Harika, yakında görüşürüz!
+>
+İyi akşamlar, hoş geldiniz! Rezervasyonunuz var mı?|Evet, rezervasyonum var.|Hayır, boş odanız var mı?
+Kaç gece için?|İki gece için.|Sadece bir gece.
+Büyük yatak mı, iki yatak mı?|Büyük yatak, lütfen.|İki yatak, lütfen.
+Sorunuz var mı?|Kahvaltı saat kaçta?|Wi-Fi var mı?
+İşte anahtarınız. On iki numaralı oda.|Teşekkürler, iyi akşamlar!|Teşekkürler. Asansör nerede?
+İyi konaklamalar!
+>
+İyi günler, yardımcı olabilir miyim?|Berlin'e bir bilet istiyorum.|Bir sonraki tren saat kaçta?
+Hangi gün için?|Yarın sabah için.|Bugün için.
+Tek yön mü, gidiş dönüş mü?|Tek yön.|Gidiş dönüş.
+Otuz avro. Nasıl ödeyeceksiniz?|Kartla.|Nakit.
+İşte biletiniz. Başka bir şey?|Tren hangi perondan kalkıyor?|Hayır, bu kadar, teşekkürler.
+İyi yolculuklar!
+>
+İyi günler. Şikâyetiniz nedir?|Başım ağrıyor.|Kendimi iyi hissetmiyorum.
+Ne zamandan beri?|Dünden beri.|Üç gündür.
+Ateşiniz var mı?|Evet, biraz.|Hayır, sanmıyorum.
+Bir ilaca alerjiniz var mı?|Hayır, yok.|Evet, penisiline.
+Dinlenin ve bol su için.|Teşekkürler, doktor bey.|Ne zaman tekrar geleyim?
+Geçmiş olsun!
+>
+İyi günler. Kendinizden bahsedin.|Beş yıllık deneyimim var.|Mühendisim ve öğrenmeyi severim.
+Neden burada çalışmak istiyorsunuz?|Şirketiniz çok ilgimi çekiyor.|Yeni bir meydan okuma arıyorum.
+Güçlü yönleriniz neler?|Düzenli ve sabırlıyım.|Takım içinde iyi çalışırım.
+Ne zaman başlayabilirsiniz?|Gelecek ay.|Hemen.
+Sorularınız var mı?|Kaç gün izin var?|Bir iş günü nasıl geçiyor?
+Teşekkürler, sizi arayacağız.
+@H
+>Kafedeki kedi
+Lena her sabah aynı yerde kahve içiyor.
+Bir gün masasının altında küçük, siyah bir kedi görüyor.
+"Merhaba! Aç mısın?" diye soruyor.
+Ona biraz süt veriyor.
+Ertesi gün kedi yine orada.
+Garson gülümsüyor: "Sizi bekliyor."
+Artık Lena kahvesini tek başına içmiyor.
+Kedinin de sonunda bir adı var: Şeker.
+>Mavi bavul
+Alex çok yorgun bir şekilde Lizbon Havalimanı'na varıyor.
+Mavi bir bavul alıyor ve otele gidiyor.
+Odada bavulu açıyor: içi kitap dolu!
+Bu onun bavulu değil.
+Bir telefon numarası buluyor ve arıyor.
+Bir kadın gülerek "Kıyafetleriniz bende, kitaplarım da sizde" diyor.
+Bir kafede buluşuyorlar ve üç saat konuşuyorlar.
+O günden beri Alex bir daha hiç yalnız seyahat etmiyor.
+>Kapının altındaki mektup
+Nina yeni dairesine taşındığında kapının altında bir mektup buldu.
+"Hoş geldiniz! Bir şeye ihtiyacınız olursa yedi numaranın kapısını çalın."
+Nina çekingendi, bu yüzden iki hafta bekledi.
+Bir akşam binada elektrik yoktu.
+Bir mum aldı ve yedi numaranın kapısını çaldı.
+Yaşlı bir adam kapıyı açtı: "Nihayet! Çayı çoktan hazırladım."
+Gece yarısına kadar seyahatlerinden konuştular.
+Ertesi gün Nina bir sonraki komşu için bir mektup yazdı.
+@E
+>Les sons du turc|ı, ğ, c et ş
+Bonne nouvelle : le turc s'écrit comme il se prononce, une lettre pour un son.
+Le « ı » sans point se dit au fond de la bouche, entre « i » et « eu ».
+=ışık, kapı|lumière, porte
+Le « ğ » ne se prononce pas : il allonge la voyelle d'avant.
+=dağ, yağmur|montagne, pluie
+Le « c » se dit « dj », et le « ç » se dit « tch ».
+=cam, çay|verre, thé
+Le « ş » se dit « ch ».
+=şeker, teşekkürler|sucre, merci
+Le « ö » et le « ü » se disent comme « eu » et « u » en français.
+=göz, gün|œil, jour
+>Un mot entier dans une phrase|Coller les terminaisons
+En turc, on ajoute des morceaux au bout du mot. Suivons une maison.
+La maison.
+=ev|maison
+Les maisons.
+=evler|les maisons
+Mes maisons.
+=evlerim|mes maisons
+Dans mes maisons.
+=evlerimde|dans mes maisons
+Et la question complète.
+=Evlerimde misiniz?|Êtes-vous dans mes maisons ?
+>Les formules du quotidien|Une phrase pour chaque occasion
+Le turc a une formule toute faite pour presque chaque situation.
+À quelqu'un qui travaille.
+=Kolay gelsin!|Bon courage !
+À quelqu'un qui est malade ou qui a eu un souci.
+=Geçmiş olsun!|Bon rétablissement !
+À la personne qui a cuisiné.
+=Ellerine sağlık!|Bravo pour ce repas !
+Avant ou après le repas.
+=Afiyet olsun!|Bon appétit !
+Et pour accueillir quelqu'un, avec sa réponse.
+=Hoş geldiniz! Hoş bulduk!|Bienvenue ! Merci de l'accueil !
+@C
+>🫖|Le thé, à toute heure
+Le thé noir se boit dans de petits verres en forme de tulipe, sans lait. On t'en offrira chez des amis, dans une boutique ou chez le coiffeur. Pour dire stop, pose ta cuillère sur le verre.
+>🙂|Le non silencieux
+En Turquie, un petit mouvement de tête vers le haut, parfois avec un claquement de langue, veut dire non. Ce n'est pas impoli.
+>👞|Les chaussures à la porte
+On enlève ses chaussures avant d'entrer chez quelqu'un, et l'hôte propose souvent des pantoufles. Apporter une pâtisserie est toujours une bonne idée.
+>🙏|Abla et abi
+On appelle souvent « abla » (grande sœur) ou « abi » (grand frère) des personnes un peu plus âgées que soi, même inconnues. C'est chaleureux et respectueux.

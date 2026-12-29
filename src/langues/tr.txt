@@ -1,0 +1,704 @@
+#1
+İyi günler! ~ Merhaba! ~ Günaydın!
+İyi akşamlar!
+Selam! ~ Merhaba!
+Hoşça kalın! ~ Hoşça kal! ~ Güle güle!
+teşekkürler ~ teşekkür ederim ~ sağ ol
+lütfen
+evet
+hayır
+-
+Selam!
+İyi günler! Kahve?
+Evet, lütfen. Teşekkürler!
+Güle güle!
+#2
+Adın ne? ~ İsmin ne? ~ Senin adın ne?
+Benim adım Lena. ~ Adım Lena.
+Memnun oldum!
+Ben Fransa'dan geliyorum. ~ Fransa'dan geliyorum. ~ Fransa'danım.
+Paris'te yaşıyorum. ~ Ben Paris'te yaşıyorum. ~ Paris'te oturuyorum.
+Ben Fransızım. ~ Fransızım.
+Ya sen? ~ Peki sen?
+Fransızca biliyor musun? ~ Fransızca konuşuyor musun?
+-
+Selam! Adın ne?
+Benim adım Alex. Ya senin?
+Benim adım Lena. Memnun oldum!
+Ben de memnun oldum! Nerelisin?
+#3
+Nasılsın? ~ Nasıl gidiyor?
+Nasılsınız?
+İyiyim, teşekkürler. ~ İyiyim, teşekkür ederim.
+Fena değil.
+Yorgunum. ~ Ben yorgunum.
+Mutluyum. ~ Memnunum. ~ Ben mutluyum.
+Hastayım. ~ Ben hastayım.
+Yakında görüşürüz! ~ Görüşürüz! ~ Görüşmek üzere!
+-
+Selam Alex! Nasılsın?
+İyiyim, teşekkürler. Ya sen?
+Fena değil ama yorgunum.
+İyi dinlen. Yakında görüşürüz!
+#4
+bir
+iki
+üç
+dört
+beş
+altı
+yedi
+sekiz
+dokuz
+on
+-
+Kaç kahve?
+İki, lütfen.
+Peki kaç kruvasan?
+Üç. Teşekkürler!
+#5
+kahve
+çay
+su
+süt
+şeker
+Bir kahve istiyorum. ~ Bir kahve rica ediyorum. ~ Bir kahve alabilir miyim?
+şekersiz
+Hesap, lütfen. ~ Hesabı alabilir miyim?
+-
+İyi günler! Ne arzu edersiniz?
+Bir çay istiyorum, lütfen.
+Sütlü mü?
+Hayır, teşekkürler, sütsüz.
+#6
+anne
+baba
+kız kardeş ~ abla
+erkek kardeş ~ kardeş ~ ağabey
+kız ~ kız çocuğu ~ kız evlat
+oğul ~ erkek çocuk
+Bir erkek kardeşim var. ~ Bir kardeşim var.
+Bu benim ailem. ~ İşte ailem. ~ İşte benim ailem.
+-
+Kardeşin var mı?
+Evet, bir erkek kardeşim ve iki kız kardeşim var.
+Erkek kardeşinin adı ne?
+Onun adı Max.
+#7
+kırmızı
+mavi
+yeşil
+sarı
+siyah
+beyaz
+Araba kırmızı.
+En sevdiğin renk ne? ~ En sevdiğin renk hangisi?
+-
+En sevdiğin renk ne?
+Mavi. Ya seninki?
+Ben yeşili severim.
+Benim arabam yeşil!
+#8
+ekmek
+peynir
+elma
+yumurta
+balık
+et
+Acıktım. ~ Karnım aç. ~ Açım.
+Elma yiyorum. ~ Bir elma yiyorum.
+-
+Acıktım!
+Ekmek ve peynir var.
+Ben peynir yemem.
+O zaman bir elma ye!
+#9
+ev
+kapı
+pencere
+masa
+sandalye
+yatak
+Anahtar nerede?
+Ev büyük.
+-
+Anahtar nerede?
+Masanın üstünde.
+Peki masa nerede?
+Pencerenin yanında!
+#10
+Affedersiniz. ~ Pardon. ~ Özür dilerim.
+Anlamıyorum.
+Daha yavaş, lütfen. ~ Daha yavaş konuşun, lütfen.
+Tekrar eder misiniz? ~ Tekrar edebilir misiniz? ~ Tekrarlar mısınız?
+Türkçede "merci" nasıl denir? ~ "Merci" Türkçe nasıl denir?
+Biraz Türkçe konuşuyorum. ~ Biraz Türkçe biliyorum. ~ Biraz Türkçe konuşabiliyorum.
+Bilmiyorum.
+Rica ederim. ~ Bir şey değil.
+-
+Affedersiniz, Fransızca biliyor musunuz?
+Hayır, üzgünüm. Fransızca bilmiyorum.
+Biraz Türkçe konuşuyorum.
+Çok iyi konuşuyorsunuz!
+#11
+pazartesi
+salı
+çarşamba
+perşembe
+cuma
+cumartesi
+pazar
+bugün
+yarın
+-
+Bugün günlerden ne?
+Bugün cuma.
+Yarın görüşelim mi?
+Evet, cumartesi görüşürüz!
+#12
+Saat kaç?
+Saat üç.
+Saat sekiz buçuk.
+sabah
+öğleden sonra
+akşam
+şimdi
+daha sonra ~ sonra
+-
+Affedersiniz, saat kaç?
+Saat dokuz.
+Müze saat kaçta açılıyor?
+Saat onda.
+#13
+istasyon ~ gar
+sokak ~ cadde
+eczane
+süpermarket ~ market
+banka
+sola ~ solda
+sağa ~ sağda
+düz ~ dümdüz
+-
+Affedersiniz, istasyon nerede?
+Düz gidin, sonra sola dönün.
+Uzak mı?
+Hayır, beş dakika.
+#14
+tren
+otobüs
+uçak
+araba
+bisiklet
+bilet
+İki bilet istiyorum. ~ İki bilet, lütfen.
+Tren saat onda kalkıyor.
+-
+Berlin'e bir bilet, lütfen.
+Tek yön mü, gidiş dönüş mü?
+Gidiş dönüş. Tren saat kaçta kalkıyor?
+Saat onda, üçüncü perondan.
+#15
+İki kişilik bir masa, lütfen.
+menü
+şarap
+bira
+çorba
+tatlı
+Ben vejetaryenim. ~ Vejetaryenim.
+Çok lezzetli! ~ Çok güzel! ~ Nefis!
+-
+Seçtiniz mi?
+Evet, çorba ve balık istiyorum.
+İçecek olarak?
+Su, lütfen.
+#16
+Ne kadar? ~ Kaç para? ~ Bu ne kadar?
+Çok pahalı.
+mağaza ~ dükkân
+para
+banka kartı ~ kart ~ kredi kartı
+Sadece bakıyorum.
+Bunu alıyorum. ~ Alıyorum.
+Mağaza kapalı. ~ Dükkân kapalı.
+-
+Yardımcı olabilir miyim?
+Bu çanta ne kadar?
+Yirmi avro.
+Tamam, bunu alıyorum.
+#17
+gömlek
+pantolon
+elbise
+ayakkabılar ~ ayakkabı
+palto ~ kaban ~ manto
+Çok küçük. ~ Bu çok küçük.
+Deneyebilir miyim? ~ Bunu deneyebilir miyim?
+Siyahı var mı? ~ Bunun siyahı var mı?
+-
+Bu gömlek güzel. Deneyebilir miyim?
+Tabii. Kaç beden?
+Sanırım M.
+Kabinler sağda.
+#18
+güneş
+yağmur
+kar
+rüzgâr
+Hava nasıl?
+Hava sıcak.
+Hava soğuk.
+Yağmur yağıyor.
+-
+Paris'te hava nasıl?
+Yağmur yağıyor ve hava soğuk. Ya orada?
+Hava sıcak ve güneşli.
+Ne şanslısın!
+#19
+müzik
+kitap
+film
+Okumayı severim. ~ Kitap okumayı severim. ~ Okumayı seviyorum.
+Futbol oynuyorum. ~ Futbol oynarım.
+Yemek yapmaya bayılırım. ~ Yemek yapmayı çok severim. ~ Yemek yapmaya bayılıyorum.
+Ne yapmayı seversin? ~ Ne yapmaktan hoşlanırsın?
+birlikte ~ beraber
+-
+Ne yapmayı seversin?
+Kitap okumayı ve müzik dinlemeyi severim. Ya sen?
+Yemek yapmaya bayılırım.
+O zaman birlikte yemek yapalım!
+#20
+on bir
+on iki
+yirmi
+otuz
+elli
+yüz
+bin
+Kaç yaşındasın?
+Otuz yaşındayım. ~ Ben otuz yaşındayım.
+-
+Kaç yaşındasın?
+Yirmi yaşındayım. Ya sen?
+Otuz yaşındayım, kız kardeşim on iki yaşında.
+O çok genç!
+#21
+otel
+oda
+anahtar
+kahvaltı
+Rezervasyonum var.
+Kahvaltı saat kaçta?
+Duş çalışmıyor.
+iki gecelik ~ iki gece için
+-
+İyi akşamlar, rezervasyonum var.
+Kimin adına?
+Martin. İki gecelik bir oda.
+İşte anahtarınız. On iki numaralı oda.
+#22
+pasaport
+bavul ~ valiz
+uçuş
+çıkış
+Uçuşum gecikmeli. ~ Uçağım gecikti. ~ Uçuşum rötarlı.
+Bavulumu kaybettim. ~ Valizimi kaybettim.
+pencere kenarında bir yer ~ pencere kenarı
+İyi yolculuklar!
+-
+Pasaportunuz, lütfen.
+Buyurun. Pencere kenarında bir yer istiyorum.
+Tabii. Bavulunuz var mı?
+Evet, sadece bir tane.
+#23
+Kayboldum.
+Uzak mı?
+Çok yakın.
+Sola dönün.
+Karşıya geçin. ~ Caddeyi geçin. ~ Sokağı geçin.
+köprü
+meydan
+Haritada gösterebilir misiniz? ~ Bana haritada gösterebilir misiniz?
+-
+Affedersiniz, kayboldum. Müzeyi arıyorum.
+Köprüyü geçin ve sağa dönün.
+Yürüyerek gidebilir miyim?
+Evet, on dakika sürer.
+#24
+doktor ~ hekim
+hastane
+ilaç
+Başım ağrıyor.
+Karnım ağrıyor.
+Ateşim var.
+Kendimi iyi hissetmiyorum. ~ İyi hissetmiyorum.
+Kuruyemişe alerjim var. ~ Fındığa alerjim var. ~ Cevize alerjim var.
+-
+Şikâyetiniz nedir?
+Başım ağrıyor ve ateşim var.
+Ne zamandan beri?
+Dün akşamdan beri.
+#25
+baş ~ kafa
+el
+ayak
+göz
+kulak
+kol
+bacak
+Ellerini yıka.
+-
+Neyin var?
+Kolum ağrıyor.
+Elini oynatabiliyor musun?
+Evet ama acıyor.
+#26
+Saat yedide kalkıyorum. ~ Saat yedide kalkarım.
+Duş alıyorum. ~ Duş alırım.
+İşe gidiyorum. ~ İşe giderim.
+Eve dönüyorum. ~ Eve dönerim.
+Geç yatıyorum. ~ Geç yatarım.
+her zaman ~ daima ~ hep
+sık sık
+asla ~ hiçbir zaman ~ hiç
+-
+Saat kaçta kalkıyorsun?
+Saat altıda. İşe bisikletle gidiyorum.
+Ya akşamları?
+Her zaman erken yatıyorum.
+#27
+sebzeler ~ sebze
+domates
+patates
+soğan
+pirinç ~ pilav
+tuz
+Bir kilo domates istiyorum. ~ Bir kilo domates, lütfen.
+Hepsi bu kadar, teşekkürler. ~ Bu kadar, teşekkürler.
+-
+Ne verelim?
+Bir kilo patates, lütfen.
+Başka bir şey?
+Hayır, hepsi bu kadar. Teşekkürler.
+#28
+köpek
+kedi
+kuş
+ağaç
+çiçek
+deniz
+dağ
+plaj ~ sahil ~ kumsal
+-
+Denizi mi tercih edersin, dağları mı?
+Dağları. Köpeğimle yürümeyi severim.
+Ben plajı severim.
+Bu yaz denize gidelim!
+#29
+Alo?
+Kim arıyor? ~ Kiminle görüşüyorum? ~ Kimsiniz?
+Bir dakika, lütfen. ~ Bir saniye, lütfen.
+Mesaj bırakabilir miyim? ~ Bir mesaj bırakabilir miyim?
+Numaranız nedir? ~ Numaranız kaç? ~ Telefon numaranız nedir?
+Sizi yarın ararım. ~ Sizi yarın tekrar ararım. ~ Sizi yarın arayacağım.
+telefon
+Sizi iyi duyamıyorum. ~ Sizi duyamıyorum.
+-
+Alo, iyi günler. Lena'yla görüşmek istiyorum.
+Kendisi burada değil. Mesaj bırakmak ister misiniz?
+Hayır, teşekkürler, sonra ararım.
+Peki. İyi günler!
+#30
+arkadaş ~ dost
+parti ~ bayram ~ kutlama
+Sinemaya gitmek ister misin?
+Memnuniyetle! ~ Seve seve!
+Üzgünüm, gelemem. ~ Kusura bakma, gelemem. ~ Üzgünüm, yapamam.
+Nerede buluşalım? ~ Nerede buluşuyoruz?
+Ben ısmarlıyorum. ~ Benden olsun. ~ Seni davet ediyorum.
+Cumartesi görüşürüz!
+-
+Bu akşam sinemaya gitmek ister misin?
+Üzgünüm, gelemem. Belki yarın?
+Tamam. Nerede buluşalım?
+İstasyonun önünde, saat sekizde.
+#31
+dün
+geçen hafta
+iki gün önce
+Dün ne yaptın?
+Bütün gün çalıştım.
+Restoranda yemek yedik. ~ Lokantada yemek yedik.
+Plaja gittim. ~ Sahile gittim.
+Harikaydı! ~ Çok güzeldi!
+-
+Bu hafta sonu ne yaptın?
+Arkadaşlarımla denize gittim.
+Hava güzel miydi?
+Evet, harikaydı!
+#32
+gelecek hafta ~ önümüzdeki hafta ~ haftaya
+gelecek yıl ~ gelecek sene ~ önümüzdeki yıl
+yakında
+Yarın ne yapacaksın?
+Annemi ziyaret edeceğim.
+Yazın seyahat edeceğiz.
+Yeni bir dil öğreniyorum.
+Umarım her şey yolunda gider. ~ Umarım her şey iyi olur.
+-
+Gelecek hafta ne yapıyorsun?
+İtalya'ya gideceğim.
+İş için mi?
+Hayır, tatil için!
+#33
+iş
+ofis ~ büro
+iş arkadaşı ~ meslektaş
+toplantı
+Ne iş yapıyorsunuz? ~ Mesleğiniz nedir?
+Bir hastanede çalışıyorum. ~ Hastanede çalışıyorum.
+Saat dokuzda toplantım var. ~ Saat dokuzda bir toplantım var.
+İş arıyorum.
+-
+Ne iş yapıyorsunuz?
+Mühendisim. Ya siz?
+Bir okulda çalışıyorum.
+Çok ilginç!
+#34
+Sayın Yetkili, ~ Sayın yetkili,
+Mesajınız için teşekkürler. ~ Mesajınız için teşekkür ederim.
+Bir sorum var.
+Belge ektedir. ~ Belgeyi ekte bulabilirsiniz.
+Cevabınızı bekliyorum. ~ Yanıtınızı bekliyorum.
+Saygılarımla,
+randevu
+onaylamak ~ teyit etmek
+-
+E-postamı aldınız mı?
+Evet, teşekkürler. Bir sorum var.
+Sizi dinliyorum.
+Pazartesi günkü randevuyu onaylayabilir misiniz?
+#35
+uzun boylu ~ uzun ~ büyük
+genç
+yaşlı ~ eski
+nazik ~ kibar
+komik
+Uzun saçları var. ~ Onun saçları uzun. ~ Onun uzun saçları var.
+Gözlük takıyor. ~ O gözlük takıyor.
+Annesine benziyor. ~ O annesine benziyor.
+-
+Yeni komşun nasıl biri?
+Uzun boylu ve çok nazik.
+Gözlük takıyor mu?
+Evet, saçları da kısa.
+#36
+mutlu
+üzgün
+kızgın ~ öfkeli
+endişeli
+Korkuyorum.
+Merak etme. ~ Endişelenme.
+Ne oluyor? ~ Ne oldu?
+Seninle gurur duyuyorum.
+-
+Üzgün görünüyorsun. Ne oluyor?
+Sınavım için endişeliyim.
+Merak etme, çok çalıştın.
+Teşekkürler, çok naziksin.
+#37
+Tren otobüsten daha hızlı.
+Bu otel daha ucuz.
+Burası şehrin en iyi restoranı. ~ Bu, şehrin en iyi restoranı.
+Aynı şey. ~ Bu aynı şey.
+benim kadar uzun ~ benim kadar büyük
+daha iyi
+daha kötü
+çok fazla ~ fazla
+-
+Trene mi binelim, otobüse mi?
+Tren daha hızlı.
+Ama otobüs daha ucuz.
+O zaman otobüse binelim!
+#38
+daire ~ apartman dairesi
+mutfak
+banyo
+oturma odası ~ salon
+kira
+Bir daire arıyorum. ~ Daire arıyorum. ~ Ev arıyorum.
+Balkon var mı? ~ Balkonu var mı?
+Mahalle sakin. ~ Semt sakin.
+-
+İyi günler, daire hâlâ boş mu?
+Evet. İki yatak odası ve bir balkonu var.
+Kirası ne kadar?
+Ayda sekiz yüz avro.
+#39
+mektup
+form
+kimlik ~ kimlik kartı ~ nüfus cüzdanı
+Nereyi imzalamam gerekiyor? ~ Nereyi imzalamalıyım? ~ Nereye imza atmalıyım?
+Hesap açmak istiyorum. ~ Bir hesap açmak istiyorum.
+Bir paket göndermek istiyorum. ~ Paket göndermek istiyorum. ~ Kargo göndermek istiyorum.
+Randevuya ihtiyacım var. ~ Randevu almam lazım. ~ Randevu almam gerekiyor.
+Bu formu doldurun. ~ Lütfen bu formu doldurun.
+-
+İyi günler, hesap açmak istiyorum.
+Kimliğiniz var mı?
+Evet, işte pasaportum.
+Teşekkürler. Burayı imzalayın, lütfen.
+#40
+İmdat!
+Polisi arayın! ~ Polis çağırın!
+Ambulans çağırın! ~ Ambulansı arayın!
+Çantam çalındı. ~ Çantamı çaldılar.
+Telefonumu kaybettim.
+Bir kaza oldu. ~ Kaza oldu.
+Bu acil. ~ Acil.
+Yardıma ihtiyacım var.
+-
+İmdat! Çantam çalındı!
+Sakin olun. Nerede oldu?
+İstasyonun önünde, beş dakika önce.
+Polisi arıyorum.
+#41
+Bence bu iyi bir fikir. ~ Bana göre bu iyi bir fikir. ~ Bence iyi bir fikir.
+Bence haklısın. ~ Haklı olduğunu düşünüyorum.
+Seninle aynı fikirdeyim. ~ Sana katılıyorum.
+Aynı fikirde değilim. ~ Katılmıyorum.
+Duruma göre değişir. ~ Değişir. ~ Duruma bağlı.
+örneğin ~ mesela
+ancak ~ ama ~ fakat
+Bu benim için önemli. ~ Benim için önemli.
+-
+Ne düşünüyorsun?
+Bence çok pahalı.
+Aynı fikirde değilim, kalitesi iyi.
+Bütçene bağlı.
+#42
+Vaktim olsaydı daha çok seyahat ederdim. ~ Zamanım olsaydı daha çok seyahat ederdim.
+Senin yerinde olsam onunla konuşurdum. ~ Yerinde olsam onunla konuşurdum.
+Daha çok uyumalıyım.
+Harika olurdu! ~ Bu harika olurdu!
+belki
+muhtemelen
+Yüzmeyi öğrenmek isterim. ~ Yüzmeyi öğrenmek isterdim.
+Yağmur yağarsa evde kalacağız. ~ Yağmur yağarsa evde kalırız.
+-
+Sana piyango çıksaydı ne yapardın?
+Deniz kenarında bir ev alırdım.
+Peki çalışmayı bırakır mıydın?
+Belki, ama canım sıkılırdı!
+#43
+deneyim ~ tecrübe
+maaş
+sözleşme ~ kontrat
+Beş yıllık deneyimim var. ~ Beş yıllık tecrübem var.
+Güçlü yönleriniz neler? ~ Güçlü yönleriniz nelerdir?
+Ekip çalışmasını severim. ~ Ekip içinde çalışmayı severim. ~ Takım çalışmasını severim.
+Çabuk öğrenirim. ~ Hızlı öğrenirim.
+Ne zaman başlayabilirsiniz?
+-
+Neden burada çalışmak istiyorsunuz?
+Şirketinizin iyi bir itibarı var.
+Güçlü yönleriniz neler?
+Düzenliyim ve çabuk öğrenirim.
+#44
+Dinlenmelisiniz. ~ Dinlenmeniz gerekiyor.
+Haftada iki kez spor yapıyorum. ~ Haftada iki kere spor yapıyorum. ~ Haftada iki kez spor yaparım.
+Sigarayı bıraktım.
+reçete
+günde üç kez ~ günde üç kere ~ günde üç defa
+Kendimi daha iyi hissediyorum. ~ Daha iyiyim.
+Sağlığa iyi gelir. ~ Bu sağlığa iyi gelir. ~ Sağlık için iyidir.
+Kendinize iyi bakın!
+-
+Daha iyi misiniz?
+Evet, iyi uyuyorum ve spor yapıyorum.
+Mükemmel. Ya ilaç?
+Günde üç kez alıyorum.
+#45
+bilgisayar
+ekran
+şifre ~ parola
+Şifremi unuttum. ~ Parolamı unuttum.
+Pil bitti. ~ Şarjım bitti. ~ Şarj bitti. ~ Batarya bitti.
+İnternet çalışmıyor.
+indirmek
+Bana mesaj at. ~ Bana mesaj gönder. ~ Bana bir mesaj gönder.
+-
+Bilgisayarım çalışmıyor.
+Yeniden başlatmayı denedin mi?
+Evet ama ekran siyah kalıyor.
+O zaman belki pili bitmiştir.
+#46
+çevre
+atık ~ atıklar ~ çöp
+geri dönüştürmek
+enerji
+iklim değişikliği
+Doğayı korumalıyız. ~ Doğayı korumak gerekir. ~ Doğayı korumak lazım.
+Sudan tasarruf etmeliyiz. ~ Su tasarrufu yapmalıyız.
+Yerel ürünler alıyorum. ~ Yerel ürünler satın alıyorum.
+-
+Atıklarını geri dönüştürüyor musun?
+Evet ve enerji tasarrufu yapmaya çalışıyorum.
+Ben araba yerine bisiklet kullanıyorum.
+Her katkı önemlidir.
+#47
+gazete
+haberler
+tiyatro
+sergi
+Filmi nasıl buldun? ~ Film hakkında ne düşündün?
+Hikâyeyi çok beğendim. ~ Hikâyesini çok beğendim.
+Sıkıcıydı.
+Sana tavsiye ederim. ~ Tavsiye ederim. ~ Sana öneririm.
+-
+Yeni filmi gördün mü?
+Evet, dün akşam. Çok heyecanlıydı.
+Oyuncular iyi mi?
+Mükemmel. Sana tavsiye ederim!
+#48
+Bir sorun var. ~ Bir problem var.
+Çalışmıyor. ~ Bu çalışmıyor.
+fiş ~ makbuz
+Paramı geri istiyorum. ~ Para iadesi istiyorum.
+Bu benim sipariş ettiğim şey değil. ~ Ben bunu sipariş etmedim.
+Yetkiliyle görüşmek istiyorum. ~ Müdürle görüşmek istiyorum.
+değiştirmek
+Anlayışınız için teşekkürler. ~ Anlayışınız için teşekkür ederim.
+-
+İyi günler, bu cihaz çalışmıyor.
+Fişiniz var mı?
+Evet, işte burada. Paramı geri istiyorum.
+Değiştirebiliriz ya da paranızı iade edebiliriz.
+#49
+Çocukken köyde yaşardım. ~ Çocukken köyde yaşıyordum. ~ Çocukken kırsalda yaşıyordum.
+Okulumu hatırlıyorum.
+Hep seyahat etmeyi hayal ettim. ~ Her zaman seyahat etmeyi hayal ettim.
+beş yıl sonra ~ beş yıl içinde
+önce
+sonra
+Üç yıldır burada yaşıyorum. ~ Üç senedir burada yaşıyorum.
+Amacım akıcı konuşmak. ~ Hedefim akıcı konuşmak. ~ Amacım akıcı bir şekilde konuşmak.
+-
+Nerede büyüdün?
+Küçük bir köyde. Ya sen?
+Şehirde. Pilot olmayı hayal ederdim.
+Peki beş yıl sonra nerede olacaksın?
+#50
+Kolay gelsin!|Bon courage !|Que ça vienne facilement !
+Geçmiş olsun!|Bon rétablissement !|Que ce soit passé !
+Çorbada tuzum olsun.|Je veux apporter ma petite contribution.|Que j'aie du sel dans la soupe.
+Damlaya damlaya göl olur.|Petit à petit, l'oiseau fait son nid.|Goutte à goutte, cela devient un lac.
+Bardaktan boşanırcasına yağıyor.|Il pleut des cordes.|Il pleut comme si on vidait un verre.
+Ellerine sağlık!|Bravo, c'était délicieux ! (au cuisinier)|Santé à tes mains !
+çocuk oyuncağı|un jeu d'enfant|un jouet d'enfant
+Geç olsun, güç olmasın.|Mieux vaut tard que jamais.|Que ce soit tard, mais pas difficile.
+-
+Yemek çok güzeldi, ellerine sağlık!|Le repas était très bon, bravo !
+Afiyet olsun!|Bon appétit ! (réponse d'usage)
+Türkçe öğreniyorum ama zor.|J'apprends le turc, mais c'est difficile.
+Merak etme, damlaya damlaya göl olur!|Ne t'inquiète pas, petit à petit, l'oiseau fait son nid !

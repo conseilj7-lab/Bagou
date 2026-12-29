@@ -1,0 +1,205 @@
+@L ã õ á â à é ê í ó ô ú ç
+@G
+>2|Você, o senhor, a senhora
+Au Brésil, « você » sert de « tu » dans la plupart des régions, avec un verbe à la troisième personne. Pour marquer le respect, on dit « o senhor » ou « a senhora ». Au Portugal, on emploie davantage « tu ».
+=Você fala português?|Tu parles portugais ?
+=A senhora é francesa?|Vous êtes française, madame ?
+?Você ___ francês?|fala|falo|falam|Tu parles français ?
+?Eu ___ em Paris.|moro|mora|moram|J'habite à Paris.
+>3|Ser ou estar : deux verbes « être »
+« Ser » décrit ce qui dure : identité, origine, métier. « Estar » décrit un état du moment : fatigué, malade, il fait chaud.
+=Eu sou francês.|Je suis français.
+=Estou cansado.|Je suis fatigué.
+=Está frio.|Il fait froid.
+?___ cansado.|Estou|Sou|É|Je suis fatigué.
+?Eu ___ da França.|sou|estou|está|Je suis de France.
+>5|Le genre et les articles
+Les noms en -o sont souvent masculins (o carro), ceux en -a féminins (a casa). Pièges fréquents : o problema, o dia, a mão.
+=o livro, os livros|le livre, les livres
+=a mesa, as mesas|la table, les tables
+?___ leite está frio.|O|A|Os|Le lait est froid.
+?___ mão|a|o|os|la main
+>8|Estar com : avoir faim, froid, peur
+Au Brésil, on dit « être avec » faim, soif, froid, peur ou une douleur.
+=Estou com fome.|J'ai faim.
+=Estou com dor de cabeça.|J'ai mal à la tête.
+?Estou ___ fome.|com|de|em|J'ai faim.
+?Você ___ com frio?|está|é|tem|Tu as froid ?
+>13|Les contractions
+Em + o donne « no », de + o « do », a + a « à », por + o « pelo ». C'est obligatoire, comme « du » et « au » en français.
+=no hotel|à l'hôtel, dans l'hôtel
+=do meu pai|de mon père
+=Vou à praia.|Je vais à la plage.
+?Eu gosto ___ praia.|da|na|de a|J'aime la plage.
+?A chave está ___ mesa.|na|no|da|La clé est sur la table.
+>19|Gostar de
+Le verbe « aimer bien » s'emploie toujours avec « de ».
+=Gosto de ler.|J'aime lire.
+=Gosto do verde.|J'aime le vert.
+?Eu gosto ___ cozinhar.|de|a|que|J'aime cuisiner.
+?Você gosta ___ meu carro?|do|de|no|Tu aimes ma voiture ?
+>26|En train de : estar + -ndo
+Pour une action en cours, le Brésil dit « estou falando ». Le Portugal préfère « estou a falar ».
+=Estou trabalhando.|Je suis en train de travailler.
+=Está chovendo.|Il pleut.
+?Está ___.|chovendo|chover|chove|Il pleut.
+?O que você está ___?|fazendo|fazer|faz|Qu'est-ce que tu fais ?
+>31|Le passé simple de tous les jours
+Le « pretérito perfeito » raconte une action terminée. Il correspond à notre passé composé : falei, comi, fui, fiz.
+=Trabalhei o dia todo.|J'ai travaillé toute la journée.
+=Fui à praia.|Je suis allé à la plage.
+?Ontem eu ___ à praia.|fui|vou|ia|Hier, je suis allé à la plage.
+?O que você ___ ontem?|fez|faz|fará|Qu'est-ce que tu as fait hier ?
+>32|Le futur avec ir
+« Vou » + infinitif veut dire « je vais » + infinitif, sans préposition.
+=Vou visitar minha mãe.|Je vais rendre visite à ma mère.
+=Vamos viajar.|Nous allons voyager.
+?Eu ___ viajar amanhã.|vou|vai|fui|Je vais voyager demain.
+?O que você ___ fazer amanhã?|vai|vou|vão|Qu'est-ce que tu vas faire demain ?
+>37|Comparer
+Mais... que, menos... que, tão... quanto. Bom devient melhor, ruim devient pior, grande devient maior.
+=mais rápido que|plus rapide que
+=tão alto quanto eu|aussi grand que moi
+?O trem é ___ rápido que o ônibus.|mais|tão|muito|Le train est plus rapide que le bus.
+?Ele é tão alto ___ eu.|quanto|que|de|Il est aussi grand que moi.
+>41|Por ou para
+« Para » vise un but ou une destination. « Por » exprime une cause, un passage ou une fréquence.
+=É importante para mim.|C'est important pour moi.
+=duas vezes por semana|deux fois par semaine
+=Obrigado pela ajuda.|Merci pour l'aide.
+?Este presente é ___ você.|para|por|pela|Ce cadeau est pour toi.
+?três vezes ___ dia|por|para|em|trois fois par jour
+>42|Se et le subjonctif
+Pour l'imaginaire : se + tivesse, puis le conditionnel en -ia. Pour le futur possible, le portugais a un temps spécial : se chover.
+=Se eu tivesse tempo, viajaria.|Si j'avais le temps, je voyagerais.
+=Se chover, vamos ficar em casa.|S'il pleut, nous resterons à la maison.
+?Se eu ___ tempo, viajaria mais.|tivesse|tenho|terei|Si j'avais le temps, je voyagerais plus.
+?Se ___, vamos ficar em casa.|chover|choveu|chovendo|S'il pleut, nous resterons à la maison.
+@V
+:P|eu|tu (Portugal)|você, ele, ela|nós|vocês, eles, elas
+ser|être (identité)|sou|és|é|somos|são
+estar|être (état)|estou|estás|está|estamos|estão
+ter|avoir|tenho|tens|tem|temos|têm
+ir|aller|vou|vais|vai|vamos|vão
+fazer|faire|faço|fazes|faz|fazemos|fazem
+falar|parler|falo|falas|fala|falamos|falam
+comer|manger|como|comes|come|comemos|comem
+abrir|ouvrir|abro|abres|abre|abrimos|abrem
+querer|vouloir|quero|queres|quer|queremos|querem
+poder|pouvoir|posso|podes|pode|podemos|podem
+@R
+>
+Bom dia! O que vai querer?|Eu queria um café, por favor.|Um chá, por favor.
+Com leite?|Sim, por favor.|Não, obrigada, sem leite.
+Quer comer alguma coisa?|Sim, um croissant.|Não, obrigada, é só isso.
+Para comer aqui ou para levar?|Para comer aqui.|Para levar.
+São quatro euros.|Aqui está. Obrigada!|Posso pagar com cartão?
+Obrigado, tenha um bom dia!
+>
+Oi! Como você se chama?|Eu me chamo Lena.|Eu sou a Lena.
+Prazer! De onde você é?|Eu sou da França.|Eu sou de Paris.
+O que você faz da vida?|Eu trabalho em um escritório.|Eu sou estudante.
+E o que você gosta de fazer?|Eu gosto de ler e cozinhar.|Eu gosto de música.
+Vamos tomar um café amanhã?|Com prazer!|Desculpe, não posso.
+Ótimo, até logo!
+>
+Boa noite e bem-vinda! A senhora tem uma reserva?|Sim, tenho uma reserva.|Não, vocês têm um quarto livre?
+Para quantas noites?|Para duas noites.|Só uma noite.
+Uma cama de casal ou duas camas?|Uma cama de casal, por favor.|Duas camas, por favor.
+Tem alguma pergunta?|A que horas é o café da manhã?|Tem wi-fi?
+Aqui está a sua chave. Quarto doze.|Obrigada, boa noite!|Obrigada. Onde fica o elevador?
+Boa estadia!
+>
+Bom dia, posso ajudar?|Eu queria uma passagem para Berlim.|A que horas parte o próximo trem?
+Para quando?|Para amanhã de manhã.|Para hoje.
+Só ida ou ida e volta?|Só ida.|Ida e volta.
+São trinta euros. Como vai pagar?|Com cartão.|Em dinheiro.
+Aqui está a sua passagem. Mais alguma coisa?|De qual plataforma parte o trem?|Não, é só isso, obrigada.
+Boa viagem!
+>
+Bom dia. O que a senhora tem?|Estou com dor de cabeça.|Não me sinto bem.
+Desde quando?|Desde ontem.|Há três dias.
+Está com febre?|Sim, um pouco.|Não, acho que não.
+A senhora é alérgica a algum remédio?|Não, a nenhum.|Sim, a penicilina.
+Descanse e beba muita água.|Obrigada, doutor.|Quando devo voltar?
+Melhoras!
+>
+Bom dia. Fale um pouco sobre você.|Eu tenho cinco anos de experiência.|Eu sou engenheiro e gosto de aprender.
+Por que você quer trabalhar aqui?|A sua empresa me interessa muito.|Eu procuro um novo desafio.
+Quais são os seus pontos fortes?|Eu sou organizado e paciente.|Eu trabalho bem em equipe.
+Quando você pode começar?|No próximo mês.|Imediatamente.
+Você tem alguma pergunta?|Quantos dias de férias são?|Como é um dia de trabalho?
+Obrigada, entraremos em contato.
+@H
+>O gato do café
+Toda manhã, Lena toma um café no mesmo lugar.
+Um dia, ela vê um gatinho preto debaixo da mesa.
+"Oi, você! Está com fome?", ela pergunta.
+Ela dá um pouco de leite para ele.
+No dia seguinte, o gato está lá de novo.
+O garçom sorri: "Ele está esperando a senhora."
+Agora, Lena não toma mais o seu café sozinha.
+E o gato finalmente tem um nome: Açúcar.
+>A mala azul
+Alex chega ao aeroporto de Lisboa, muito cansado.
+Ele pega uma mala azul e vai para o hotel.
+No quarto, ele abre a mala: ela está cheia de livros!
+Não é a mala dele.
+Ele encontra um número de telefone e liga.
+"Eu tenho as suas roupas, e você tem os meus livros", diz uma mulher rindo.
+Eles se encontram em um café e conversam durante três horas.
+Desde esse dia, Alex nunca mais viaja sozinho.
+>A carta debaixo da porta
+Quando Nina se mudou para o seu novo apartamento, ela encontrou uma carta debaixo da porta.
+"Bem-vinda! Se precisar de alguma coisa, bata no número sete."
+Nina era tímida, então ela esperou duas semanas.
+Uma noite, não havia mais eletricidade no prédio.
+Ela pegou uma vela e bateu no número sete.
+Um homem idoso abriu: "Finalmente! Já preparei o chá."
+Eles conversaram sobre as suas viagens até a meia-noite.
+No dia seguinte, Nina escreveu uma carta para o próximo vizinho.
+@E
+>Les sons du portugais|Nasales, lh et nh
+Le portugais du Brésil chante. Voici ses sons les plus typiques.
+Le « ão » se prononce comme « a-on » dans le nez.
+=o pão, a mão, o irmão|le pain, la main, le frère
+« Lh » se prononce comme le « lli » de million.
+=o filho, a filha|le fils, la fille
+« Nh » se prononce comme notre « gn ».
+=amanhã de manhã|demain matin
+Au Brésil, le d et le t devant i deviennent « dj » et « tch ».
+=Bom dia, tia!|Bonjour, tante !
+Et le l en fin de mot sonne comme « ou ».
+=O Brasil é legal.|Le Brésil, c'est chouette.
+>Les faux amis|Quand le portugais nous trompe
+Le portugais ressemble au français écrit, mais méfie-toi.
+« Puxe », sur une porte, se prononce « pou-chi » et veut dire tirez !
+=Puxe a porta.|Tirez la porte.
+« Esquisito » ne veut pas dire exquis, mais bizarre.
+=Que gosto esquisito!|Quel goût bizarre !
+« Largo » veut dire large, et long se dit « comprido ».
+=Uma rua larga e comprida.|Une rue large et longue.
+« Constipado », au Portugal, veut dire enrhumé.
+=Estou constipado.|Je suis enrhumé.
+« Assinar » n'a rien de violent : cela veut dire signer.
+=Assine aqui, por favor.|Signez ici, s'il vous plaît.
+>Dire bonjour au Brésil|Les formules de tous les jours
+Au Brésil, on se salue avec une question qui sert aussi de réponse.
+=Tudo bem? Tudo bem!|Ça va ? Ça va !
+Un homme dit « obrigado », une femme dit « obrigada ».
+=Muito obrigada!|Merci beaucoup ! (dit une femme)
+Pour attirer l'attention poliment.
+=Com licença.|Excusez-moi, pardon.
+Pour dire que quelque chose est sympa.
+=Que legal!|Super !
+Et pour se quitter chaleureusement.
+=Um abraço!|Je t'embrasse ! (mot à mot : une accolade)
+@C
+>🤗|L'accolade facile
+Au Brésil, on se salue volontiers par une bise ou une accolade, même en se rencontrant pour la première fois. Le nombre de bises change d'une région à l'autre : laisse l'autre commencer.
+>🇵🇹|Brésil ou Portugal ?
+Le train se dit « trem » au Brésil et « comboio » au Portugal, le bus « ônibus » ou « autocarro ». Les cours suivent l'usage brésilien et acceptent aussi les mots du Portugal dans tes réponses.
+>🌿|La saudade
+« Saudade » désigne le manque doux-amer d'une personne, d'un lieu ou d'une époque. Le mot traverse le fado portugais comme la bossa nova brésilienne, et n'a pas d'équivalent exact en français.
+>☕|Le petit café
+« Um cafezinho » est offert partout au Brésil : chez des amis, au bureau, parfois même dans un magasin. Il est petit, chaud et souvent déjà sucré.

@@ -1,0 +1,210 @@
+@L æ ø å é
+@G
+>2|Un seul verbe pour tout le monde
+Le verbe norvégien ne change pas avec la personne : jeg er, du er, vi er. Le présent finit presque toujours par -r.
+=Jeg er trøtt.|Je suis fatigué.
+=Vi bor i Paris.|Nous habitons à Paris.
+=Hun heter Lena.|Elle s'appelle Lena.
+?Jeg ___ trøtt.|er|heter|være|Je suis fatigué.
+?Vi ___ i Paris.|bor|bo|bodd|Nous habitons à Paris.
+>6|En, ei ou et
+Trois genres : « en » (masculin), « ei » (féminin) et « et » (neutre). Beaucoup de noms féminins acceptent aussi « en », ce qui simplifie la vie.
+=en bil, ei bok, et hus|une voiture, un livre, une maison
+=et eple|une pomme
+?___ hus|et|en|ei|une maison
+?___ bil|en|et|den|une voiture
+?___ eple|et|en|det|une pomme
+>9|L'article collé à la fin
+« Le » ou « la » se colle au bout du mot : en bil, bilen ; et hus, huset ; ei bok, boka.
+=nøkkelen|la clé
+=huset|la maison
+=Toget går nå.|Le train part maintenant.
+?Hvor er ___?|bilen|en bil|bilet|Où est la voiture ?
+?___ er stort.|Huset|Husen|Et huset|La maison est grande.
+>7|L'adjectif s'accorde
+Avec un nom en « et », l'adjectif prend souvent un -t. Au pluriel, il prend un -e.
+=en grønn bil|une voiture verte
+=et grønt hus|une maison verte
+=grønne hus|des maisons vertes
+?et ___ hus|stort|stor|store|une grande maison
+?en ___ bil|rød|rødt|røde|une voiture rouge
+>10|Dire non avec ikke
+« Ikke » se place juste après le verbe conjugué.
+=Jeg forstår ikke.|Je ne comprends pas.
+=Jeg spiser ikke ost.|Je ne mange pas de fromage.
+?Jeg forstår ___.|ikke|ingen|nei|Je ne comprends pas.
+?Jeg ___ ost.|spiser ikke|ikke spiser|er ikke|Je ne mange pas de fromage.
+>12|Le verbe en deuxième position
+Si la phrase commence par un autre mot que le sujet, le sujet passe après le verbe.
+=I dag er det fredag.|Aujourd'hui, c'est vendredi.
+=I morgen jobber jeg.|Demain, je travaille.
+?I morgen ___ til Oslo.|drar jeg|jeg drar|dra jeg|Demain, je vais à Oslo.
+?I dag ___ hjemme.|er jeg|jeg er|er|Aujourd'hui, je suis à la maison.
+>19|Å like : aimer bien
+« Liker » s'emploie devant un nom, ou devant un verbe avec « å ».
+=Jeg liker musikk.|J'aime la musique.
+=Jeg liker å lese.|J'aime lire.
+?Jeg liker ___ lese.|å|og|at|J'aime lire.
+?Hva ___ du å gjøre?|liker|like|likt|Qu'est-ce que tu aimes faire ?
+>31|Raconter au passé
+Le passé simple finit souvent par -et, -te ou -de : jobbet, spiste, bodde. Des verbes courants sont irréguliers : var, gikk, dro, gjorde.
+=Jeg jobbet i går.|J'ai travaillé hier.
+=Vi spiste på restaurant.|Nous avons mangé au restaurant.
+?I går ___ jeg hele dagen.|jobbet|jobber|jobbe|Hier, j'ai travaillé toute la journée.
+?Hva ___ du i går?|gjorde|gjør|gjøre|Qu'est-ce que tu as fait hier ?
+?Det ___ kjempebra!|var|er|være|C'était super !
+>32|Parler du futur
+« Skal » + infinitif annonce un projet, « vil » une volonté, « kommer til å » une prévision.
+=Jeg skal reise til Italia.|Je vais voyager en Italie.
+=Det kommer til å regne.|Il va pleuvoir.
+?Jeg ___ besøke moren min.|skal|er|har|Je vais rendre visite à ma mère.
+?Hva skal du ___ i morgen?|gjøre|gjør|gjorde|Que vas-tu faire demain ?
+>37|Comparer
+On ajoute -ere, puis « enn ». God devient bedre, dårlig devient verre.
+=raskere enn|plus rapide que
+=like høy som meg|aussi grand que moi
+?Toget er ___ enn bussen.|raskere|rask|raskest|Le train est plus rapide que le bus.
+?Hun er like høy ___ meg.|som|enn|at|Elle est aussi grande que moi.
+>49|Har + participe
+Pour une action qui compte encore aujourd'hui, on emploie « har » + participe : har bodd, har spist.
+=Jeg har bodd her i tre år.|J'habite ici depuis trois ans.
+=Har du spist?|Tu as mangé ?
+?Jeg har ___ her i tre år.|bodd|bodde|bor|J'habite ici depuis trois ans.
+?Har du ___ den nye filmen?|sett|så|ser|Tu as vu le nouveau film ?
+>42|Ville : souhait et hypothèse
+« Vil gjerne » sert à demander poliment. « Ville » + infinitif exprime le conditionnel.
+=Jeg vil gjerne ha en kaffe.|Je voudrais un café.
+=Hvis jeg hadde tid, ville jeg reise.|Si j'avais le temps, je voyagerais.
+?Jeg vil ___ ha en kaffe.|gjerne|bra|mye|Je voudrais un café.
+?Hvis jeg ___ tid, ville jeg reise mer.|hadde|har|ha|Si j'avais le temps, je voyagerais plus.
+@V
+:T|Infinitif|Présent|Passé|Après har
+være|être|er|var|vært
+ha|avoir|har|hadde|hatt
+gå|aller à pied, marcher|går|gikk|gått
+dra|partir, aller|drar|dro|dratt
+gjøre|faire|gjør|gjorde|gjort
+komme|venir|kommer|kom|kommet
+spise|manger|spiser|spiste|spist
+drikke|boire|drikker|drakk|drukket
+snakke|parler|snakker|snakket|snakket
+skrive|écrire|skriver|skrev|skrevet
+se|voir|ser|så|sett
+ta|prendre|tar|tok|tatt
+@R
+>
+Hei! Hva skal det være?|Jeg vil gjerne ha en kaffe, takk.|En te, takk.
+Med melk?|Ja, takk.|Nei takk, uten melk.
+Vil du ha noe å spise?|Ja, en croissant.|Nei takk, det var alt.
+Spise her eller ta med?|Spise her.|Ta med, takk.
+Det blir fire euro.|Vær så god. Takk!|Kan jeg betale med kort?
+Takk, ha en fin dag!
+>
+Hei! Hva heter du?|Jeg heter Lena.|Jeg er Lena.
+Hyggelig å møte deg! Hvor kommer du fra?|Jeg kommer fra Frankrike.|Jeg er fra Paris.
+Hva jobber du med?|Jeg jobber på et kontor.|Jeg er student.
+Og hva liker du å gjøre?|Jeg liker å lese og lage mat.|Jeg liker musikk.
+Skal vi ta en kaffe i morgen?|Ja, gjerne!|Beklager, jeg kan ikke.
+Supert, vi ses snart!
+>
+God kveld og velkommen! Har du en reservasjon?|Ja, jeg har en reservasjon.|Nei, har dere et ledig rom?
+For hvor mange netter?|For to netter.|Bare en natt.
+En dobbeltseng eller to senger?|En dobbeltseng, takk.|To senger, takk.
+Har du noen spørsmål?|Når er det frokost?|Er det wifi?
+Her er nøkkelen din. Rom tolv.|Takk, ha en fin kveld!|Takk. Hvor er heisen?
+Ha et hyggelig opphold!
+>
+Hei, kan jeg hjelpe deg?|Jeg vil gjerne ha en billett til Berlin.|Når går neste tog?
+Til når?|Til i morgen tidlig.|Til i dag.
+Enveis eller tur-retur?|Enveis, takk.|Tur-retur, takk.
+Det blir tretti euro. Hvordan vil du betale?|Med kort.|Kontant.
+Her er billetten din. Noe annet?|Fra hvilket spor går toget?|Nei, det var alt, takk.
+God tur!
+>
+Hei. Hva er i veien?|Jeg har vondt i hodet.|Jeg føler meg ikke bra.
+Siden når?|Siden i går.|I tre dager.
+Har du feber?|Ja, litt.|Nei, jeg tror ikke det.
+Er du allergisk mot noen medisin?|Nei, ikke mot noen.|Ja, mot penicillin.
+Hvil deg og drikk mye vann.|Takk, doktor.|Når skal jeg komme tilbake?
+God bedring!
+>
+Hei. Fortell litt om deg selv.|Jeg har fem års erfaring.|Jeg er ingeniør og liker å lære.
+Hvorfor vil du jobbe her?|Bedriften deres interesserer meg mye.|Jeg ser etter en ny utfordring.
+Hva er dine sterke sider?|Jeg er organisert og tålmodig.|Jeg jobber godt i team.
+Når kan du begynne?|Neste måned.|Med en gang.
+Har du noen spørsmål?|Hvor mange feriedager er det?|Hvordan ser en arbeidsdag ut?
+Takk, vi ringer deg.
+@H
+>Katten på kafeen
+Hver morgen drikker Lena en kaffe på samme sted.
+En dag ser hun en liten svart katt under bordet sitt.
+«Hei, du! Er du sulten?» spør hun.
+Hun gir den litt melk.
+Neste dag er katten der igjen.
+Kelneren smiler: «Den venter på deg.»
+Nå drikker Lena ikke lenger kaffen sin alene.
+Og katten har endelig et navn: Sukker.
+>Den blå kofferten
+Alex kommer til flyplassen i Lisboa, veldig trøtt.
+Han tar en blå koffert og drar til hotellet.
+På rommet åpner han kofferten: den er full av bøker!
+Det er ikke hans koffert.
+Han finner et telefonnummer og ringer.
+«Jeg har klærne dine, og du har bøkene mine», sier en kvinne og ler.
+De møtes på en kafé og snakker i tre timer.
+Siden den dagen reiser Alex aldri mer alene.
+>Brevet under døren
+Da Nina flyttet inn i den nye leiligheten sin, fant hun et brev under døren.
+«Velkommen! Hvis du trenger noe, bank på nummer sju.»
+Nina var sjenert, så hun ventet i to uker.
+En kveld var det ikke lenger strøm i bygningen.
+Hun tok et stearinlys og banket på nummer sju.
+En gammel mann åpnet: «Endelig! Jeg har allerede laget te.»
+De snakket om reisene sine til midnatt.
+Neste dag skrev Nina et brev til den neste naboen.
+@E
+>Les sons du norvégien|kj, ø et la mélodie
+Le norvégien a une mélodie qui monte et descend. Imite-la sans gêne, c'est elle qui fait l'accent.
+Le « ø » se prononce comme « eu ».
+=grønn, søster|vert, sœur
+Le « å » se dit comme un « o ».
+=Vi går nå.|On part maintenant.
+« Kj » est un « ch » très doux.
+=kjøtt, kjøkken|viande, cuisine
+« Skj » et « sj » donnent un vrai « ch ».
+=skjorte, sjø|chemise, mer
+« Hv » se prononce « v » : le h est muet.
+=Hva? Hvor? Hvem?|Quoi ? Où ? Qui ?
+>Tur|La promenade, un art de vivre
+Le mot « tur » veut dire balade, sortie ou voyage. En Norvège, on part « på tur » par tous les temps.
+Pour proposer une sortie.
+=Skal vi gå på tur?|On va se balader ?
+Pour souhaiter une bonne balade.
+=God tur!|Bonne balade !
+Avec une barre chocolatée, le « kvikklunsj », et une orange dans le sac.
+=en appelsin i sekken|une orange dans le sac à dos
+Le proverbe national sur la météo.
+=Det finnes ikke dårlig vær, bare dårlige klær.|Il n'y a pas de mauvais temps, seulement de mauvais vêtements.
+Et au retour.
+=Takk for turen!|Merci pour la balade !
+>Takk sous toutes ses formes|Remercier comme là-bas
+Les Norvégiens remercient beaucoup, et pour presque tout.
+Mille mercis.
+=Tusen takk!|Mille mercis !
+Merci pour le repas : on le dit en sortant de table.
+=Takk for maten!|Merci pour le repas !
+La réponse de la personne qui a cuisiné.
+=Vel bekomme!|Bon appétit, de rien !
+Merci pour la dernière fois.
+=Takk for sist!|Merci pour la dernière fois !
+Et pour dire de rien.
+=Bare hyggelig!|Avec plaisir !
+@C
+>🎿|Né avec des skis aux pieds
+Les Norvégiens aiment dire qu'ils naissent avec des skis aux pieds. En hiver, des pistes de ski de fond éclairées passent parfois juste à côté des quartiers d'Oslo.
+>🇳🇴|Le 17 mai
+Le jour de la Constitution, le 17 mai, les enfants défilent avec des drapeaux, on porte le « bunad », le costume traditionnel, et on mange des glaces sans compter.
+>📝|Deux norvégiens écrits
+La Norvège a deux écritures officielles : le bokmål, le plus répandu, que tu apprends ici, et le nynorsk. Dans la vie, chacun parle surtout son dialecte.
+>☕|Du café tout le temps
+Le café filtre accompagne toute la journée, et les Norvégiens font partie des plus grands buveurs de café du monde. On le prend souvent noir, avec une gaufre et de la confiture.

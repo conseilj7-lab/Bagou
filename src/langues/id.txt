@@ -1,0 +1,704 @@
+#1
+Selamat pagi! ~ Selamat siang! ~ Halo!
+Selamat malam! ~ Selamat sore!
+Hai! ~ Halo!
+Sampai jumpa! ~ Selamat tinggal! ~ Dadah!
+terima kasih ~ makasih
+tolong ~ silakan
+ya ~ iya
+tidak
+-
+Hai!
+Selamat pagi! Mau kopi?
+Ya, boleh. Terima kasih!
+Sampai jumpa!
+#2
+Siapa namamu? ~ Siapa nama kamu? ~ Nama kamu siapa?
+Nama saya Lena. ~ Saya Lena.
+Senang bertemu denganmu! ~ Senang berkenalan denganmu! ~ Salam kenal!
+Saya dari Prancis. ~ Saya berasal dari Prancis.
+Saya tinggal di Paris.
+Saya orang Prancis.
+Dan kamu? ~ Kalau kamu? ~ Kamu?
+Apakah kamu bisa bahasa Prancis? ~ Kamu bisa bahasa Prancis? ~ Apakah kamu berbicara bahasa Prancis?
+-
+Hai! Siapa namamu?
+Nama saya Alex. Dan kamu?
+Nama saya Lena. Senang bertemu denganmu!
+Senang bertemu denganmu! Kamu dari mana?
+#3
+Apa kabar?
+Bagaimana kabar Anda? ~ Apa kabar Anda?
+Baik, terima kasih. ~ Kabar baik, terima kasih. ~ Saya baik, terima kasih.
+Lumayan. ~ Tidak buruk.
+Saya lelah. ~ Saya capek.
+Saya senang.
+Saya sakit.
+Sampai nanti! ~ Sampai jumpa lagi! ~ Sampai ketemu lagi!
+-
+Hai Alex! Apa kabar?
+Baik, terima kasih. Dan kamu?
+Lumayan, tapi saya lelah.
+Istirahatlah. Sampai nanti!
+#4
+satu
+dua
+tiga
+empat
+lima
+enam
+tujuh
+delapan
+sembilan
+sepuluh
+-
+Berapa kopi?
+Dua, tolong.
+Dan berapa croissant?
+Tiga. Terima kasih!
+#5
+kopi
+teh
+air
+susu
+gula
+Saya mau kopi. ~ Saya ingin kopi. ~ Saya mau pesan kopi. ~ Saya mau satu kopi.
+tanpa gula
+Minta bonnya. ~ Tolong bonnya. ~ Minta bon.
+-
+Selamat pagi! Mau pesan apa?
+Saya mau teh.
+Dengan susu?
+Tidak, terima kasih, tanpa susu.
+#6
+ibu ~ mama
+ayah ~ bapak ~ papa
+saudara perempuan ~ kakak perempuan ~ adik perempuan
+saudara laki-laki ~ kakak laki-laki ~ adik laki-laki
+anak perempuan ~ putri
+anak laki-laki ~ putra
+Saya punya satu saudara laki-laki. ~ Saya punya saudara laki-laki. ~ Saya punya seorang saudara laki-laki.
+Ini keluarga saya. ~ Ini keluargaku.
+-
+Apakah kamu punya saudara?
+Ya, satu saudara laki-laki dan dua saudara perempuan.
+Siapa nama saudara laki-lakimu?
+Namanya Max.
+#7
+merah
+biru
+hijau
+kuning
+hitam
+putih
+Mobil itu merah. ~ Mobilnya merah.
+Apa warna kesukaanmu? ~ Apa warna favoritmu?
+-
+Apa warna kesukaanmu?
+Biru. Dan kamu?
+Saya suka hijau.
+Mobil saya hijau!
+#8
+roti
+keju
+apel
+telur
+ikan
+daging
+Saya lapar.
+Saya makan apel. ~ Saya makan sebuah apel. ~ Saya sedang makan apel.
+-
+Saya lapar!
+Ada roti dan keju.
+Saya tidak makan keju.
+Kalau begitu, makan apel!
+#9
+rumah
+pintu
+jendela
+meja
+kursi
+tempat tidur ~ ranjang
+Di mana kuncinya? ~ Di mana kunci? ~ Kuncinya di mana?
+Rumah itu besar. ~ Rumahnya besar.
+-
+Di mana kuncinya?
+Di atas meja.
+Dan di mana mejanya?
+Di samping jendela!
+#10
+Permisi. ~ Maaf.
+Saya tidak mengerti. ~ Saya tidak paham.
+Tolong lebih pelan. ~ Lebih pelan, tolong. ~ Pelan-pelan saja.
+Bisa diulang? ~ Bisa ulangi? ~ Bisakah Anda mengulanginya?
+Bagaimana mengatakan "merci" dalam bahasa Indonesia? ~ Apa bahasa Indonesianya "merci"?
+Saya bisa sedikit bahasa Indonesia. ~ Saya berbicara sedikit bahasa Indonesia.
+Saya tidak tahu.
+Sama-sama. ~ Kembali.
+-
+Permisi, apakah Anda bisa bahasa Prancis?
+Tidak, maaf. Saya tidak bisa bahasa Prancis.
+Saya bisa sedikit bahasa Indonesia.
+Bahasa Anda bagus sekali!
+#11
+Senin ~ hari Senin
+Selasa ~ hari Selasa
+Rabu ~ hari Rabu
+Kamis ~ hari Kamis
+Jumat ~ hari Jumat
+Sabtu ~ hari Sabtu
+Minggu ~ hari Minggu
+hari ini
+besok
+-
+Hari ini hari apa?
+Hari ini hari Jumat.
+Besok kita bertemu?
+Ya, sampai hari Sabtu!
+#12
+Jam berapa sekarang? ~ Pukul berapa sekarang?
+Jam tiga. ~ Sekarang jam tiga. ~ Pukul tiga.
+Jam setengah sembilan. ~ Sekarang jam setengah sembilan. ~ Pukul setengah sembilan.
+pagi ~ pagi hari
+siang ~ sore ~ siang hari
+malam ~ sore ~ malam hari
+sekarang
+nanti
+-
+Permisi, jam berapa sekarang?
+Jam sembilan.
+Jam berapa museum buka?
+Jam sepuluh.
+#13
+stasiun ~ stasiun kereta
+jalan
+apotek
+supermarket ~ swalayan
+bank
+ke kiri ~ di kiri ~ kiri
+ke kanan ~ di kanan ~ kanan
+lurus ~ terus lurus
+-
+Permisi, di mana stasiun?
+Lurus, lalu ke kiri.
+Apakah jauh?
+Tidak, lima menit.
+#14
+kereta ~ kereta api
+bus ~ bis
+pesawat ~ pesawat terbang
+mobil
+sepeda
+tiket ~ karcis
+Saya mau dua tiket. ~ Saya ingin dua tiket.
+Kereta berangkat jam sepuluh. ~ Keretanya berangkat jam sepuluh.
+-
+Satu tiket ke Berlin, tolong.
+Sekali jalan atau pulang pergi?
+Pulang pergi. Jam berapa kereta berangkat?
+Jam sepuluh, jalur tiga.
+#15
+Meja untuk dua orang, tolong. ~ Tolong, meja untuk dua orang.
+menu ~ daftar menu
+anggur ~ wine
+bir
+sup
+makanan penutup ~ hidangan penutup
+Saya vegetarian.
+Enak sekali! ~ Lezat sekali! ~ Lezat!
+-
+Sudah siap memesan?
+Ya, saya mau sup dan ikan.
+Dan minumnya?
+Air putih, tolong.
+#16
+Berapa harganya? ~ Harganya berapa?
+Terlalu mahal. ~ Itu terlalu mahal.
+toko
+uang
+kartu bank ~ kartu debit ~ kartu kredit
+Saya hanya melihat-lihat. ~ Saya cuma melihat-lihat. ~ Lihat-lihat saja.
+Saya ambil yang ini. ~ Saya ambil ini. ~ Saya ambil.
+Toko itu tutup. ~ Tokonya tutup.
+-
+Ada yang bisa saya bantu?
+Berapa harga tas ini?
+Dua puluh euro.
+Baik, saya ambil yang ini.
+#17
+kemeja
+celana
+gaun ~ rok terusan
+sepatu
+mantel ~ jaket
+Terlalu kecil. ~ Ini terlalu kecil.
+Boleh saya coba? ~ Bisa saya coba?
+Ada yang warna hitam? ~ Ada warna hitam?
+-
+Kemeja ini bagus. Boleh saya coba?
+Tentu saja. Ukuran apa?
+Kira-kira M.
+Kamar pas ada di sebelah kanan.
+#18
+matahari
+hujan
+salju
+angin
+Bagaimana cuacanya?
+Cuacanya panas. ~ Panas.
+Cuacanya dingin. ~ Dingin.
+Sedang hujan. ~ Hujan.
+-
+Bagaimana cuaca di Paris?
+Sedang hujan dan dingin. Di sana bagaimana?
+Panas dan cerah.
+Beruntung sekali!
+#19
+musik
+buku
+film
+Saya suka membaca. ~ Saya senang membaca.
+Saya bermain sepak bola. ~ Saya main sepak bola.
+Saya suka sekali memasak. ~ Saya sangat suka memasak.
+Kamu suka melakukan apa? ~ Apa yang kamu suka lakukan? ~ Apa hobimu?
+bersama ~ bersama-sama
+-
+Kamu suka melakukan apa?
+Saya suka membaca dan mendengarkan musik. Dan kamu?
+Saya suka sekali memasak.
+Kalau begitu, ayo memasak bersama!
+#20
+sebelas
+dua belas
+dua puluh
+tiga puluh
+lima puluh
+seratus
+seribu
+Berapa umurmu? ~ Umurmu berapa? ~ Berapa usiamu?
+Umur saya tiga puluh tahun. ~ Saya berumur tiga puluh tahun.
+-
+Berapa umurmu?
+Umur saya dua puluh tahun. Dan kamu?
+Saya tiga puluh, dan adik perempuan saya dua belas.
+Dia masih muda!
+#21
+hotel
+kamar
+kunci
+sarapan
+Saya sudah memesan kamar. ~ Saya punya reservasi. ~ Saya sudah reservasi.
+Jam berapa sarapannya? ~ Sarapan jam berapa?
+Pancurannya rusak. ~ Showernya tidak berfungsi. ~ Pancurannya tidak berfungsi.
+untuk dua malam
+-
+Selamat malam, saya sudah memesan kamar.
+Atas nama siapa?
+Martin. Satu kamar untuk dua malam.
+Ini kunci Anda. Kamar dua belas.
+#22
+paspor
+koper
+penerbangan
+pintu keluar ~ jalan keluar
+Penerbangan saya terlambat. ~ Penerbangan saya tertunda.
+Koper saya hilang. ~ Saya kehilangan koper.
+tempat duduk dekat jendela ~ kursi dekat jendela
+Selamat jalan! ~ Semoga perjalanannya menyenangkan!
+-
+Tolong paspornya.
+Ini. Saya mau tempat duduk dekat jendela.
+Tentu. Apakah Anda punya koper?
+Ya, hanya satu.
+#23
+Saya tersesat.
+Apakah jauh? ~ Jauh?
+Dekat sekali. ~ Sangat dekat.
+Belok kiri. ~ Belok ke kiri.
+Seberangi jalan. ~ Menyeberang jalan.
+jembatan
+alun-alun ~ lapangan
+Bisa tunjukkan di peta? ~ Bisakah Anda menunjukkannya di peta? ~ Bisa tunjukkan kepada saya di peta?
+-
+Permisi, saya tersesat. Saya mencari museum.
+Seberangi jembatan dan belok kanan.
+Bisa jalan kaki?
+Bisa, sepuluh menit dari sini.
+#24
+dokter
+rumah sakit
+obat
+Saya sakit kepala. ~ Kepala saya sakit.
+Saya sakit perut. ~ Perut saya sakit.
+Saya demam.
+Saya merasa tidak enak badan. ~ Saya tidak enak badan. ~ Saya kurang enak badan.
+Saya alergi kacang.
+-
+Apa keluhannya?
+Saya sakit kepala dan demam.
+Sejak kapan?
+Sejak tadi malam.
+#25
+kepala
+tangan
+kaki ~ telapak kaki
+mata
+telinga ~ kuping
+lengan
+tungkai ~ kaki
+Cuci tanganmu. ~ Cucilah tanganmu.
+-
+Kamu kenapa?
+Lengan saya sakit.
+Bisa gerakkan tanganmu?
+Bisa, tapi sakit.
+#26
+Saya bangun jam tujuh. ~ Saya bangun pukul tujuh.
+Saya mandi.
+Saya pergi kerja. ~ Saya pergi bekerja. ~ Saya berangkat kerja.
+Saya pulang ke rumah. ~ Saya pulang.
+Saya tidur larut malam. ~ Saya tidur larut.
+selalu
+sering
+tidak pernah
+-
+Jam berapa kamu bangun?
+Jam enam. Saya pergi kerja naik sepeda.
+Kalau malam?
+Saya selalu tidur lebih awal.
+#27
+sayuran ~ sayur ~ sayur-sayuran
+tomat
+kentang
+bawang ~ bawang bombai
+beras ~ nasi
+garam
+Saya mau satu kilo tomat. ~ Saya mau sekilo tomat.
+Itu saja, terima kasih. ~ Sudah cukup, terima kasih.
+-
+Mau beli apa?
+Satu kilo kentang, tolong.
+Ada lagi?
+Tidak, itu saja. Terima kasih.
+#28
+anjing
+kucing
+burung
+pohon
+bunga
+laut
+gunung ~ pegunungan
+pantai
+-
+Kamu lebih suka laut atau gunung?
+Gunung. Saya suka berjalan-jalan dengan anjing saya.
+Kalau saya, suka pantai.
+Ayo ke laut liburan ini!
+#29
+Halo?
+Siapa ini? ~ Dengan siapa ini? ~ Ini siapa?
+Tunggu sebentar. ~ Sebentar, ya. ~ Mohon tunggu sebentar.
+Boleh titip pesan? ~ Bisa titip pesan? ~ Boleh saya titip pesan?
+Berapa nomor Anda? ~ Nomor Anda berapa? ~ Berapa nomor telepon Anda?
+Saya akan menelepon lagi besok. ~ Saya akan menelepon Anda besok. ~ Besok saya telepon lagi.
+telepon ~ ponsel ~ HP
+Suara Anda tidak jelas. ~ Suara Anda kurang jelas.
+-
+Halo, selamat siang. Bisa bicara dengan Lena?
+Dia tidak ada. Mau titip pesan?
+Tidak, terima kasih, nanti saya telepon lagi.
+Baik. Sampai jumpa!
+#30
+teman ~ kawan ~ sahabat
+pesta
+Mau pergi ke bioskop? ~ Mau ke bioskop? ~ Kamu mau pergi ke bioskop?
+Dengan senang hati!
+Maaf, saya tidak bisa.
+Kita bertemu di mana? ~ Di mana kita bertemu? ~ Kita ketemu di mana?
+Saya yang traktir. ~ Saya traktir.
+Sampai hari Sabtu! ~ Sampai Sabtu!
+-
+Mau pergi ke bioskop malam ini?
+Maaf, saya tidak bisa. Mungkin besok?
+Oke. Kita bertemu di mana?
+Di depan stasiun, jam delapan.
+#31
+kemarin
+minggu lalu
+dua hari yang lalu ~ dua hari lalu
+Apa yang kamu lakukan kemarin? ~ Kamu melakukan apa kemarin?
+Saya bekerja sepanjang hari. ~ Saya bekerja seharian. ~ Saya bekerja sehari penuh.
+Kami makan di restoran. ~ Kita makan di restoran.
+Saya pergi ke pantai.
+Seru sekali! ~ Menyenangkan sekali! ~ Hebat sekali!
+-
+Apa yang kamu lakukan akhir pekan ini?
+Saya pergi ke laut dengan teman-teman.
+Cuacanya bagus?
+Ya, seru sekali!
+#32
+minggu depan
+tahun depan
+sebentar lagi ~ segera
+Apa yang akan kamu lakukan besok? ~ Besok kamu akan melakukan apa?
+Saya akan mengunjungi ibu saya.
+Kami akan bepergian musim panas ini. ~ Kami akan bepergian di musim panas. ~ Kami akan bepergian pada musim panas.
+Saya sedang belajar bahasa baru. ~ Saya belajar bahasa baru.
+Semoga semuanya berjalan lancar. ~ Saya harap semuanya berjalan lancar.
+-
+Apa rencanamu minggu depan?
+Saya akan pergi ke Italia.
+Untuk kerja?
+Tidak, untuk liburan!
+#33
+pekerjaan ~ kerja
+kantor
+rekan kerja ~ kolega ~ teman kerja
+rapat ~ pertemuan
+Apa pekerjaan Anda? ~ Pekerjaan Anda apa?
+Saya bekerja di rumah sakit.
+Saya ada rapat jam sembilan. ~ Saya punya rapat jam sembilan.
+Saya mencari pekerjaan. ~ Saya sedang mencari pekerjaan.
+-
+Apa pekerjaan Anda?
+Saya insinyur. Dan Anda?
+Saya bekerja di sekolah.
+Menarik sekali!
+#34
+Dengan hormat, ~ Yang terhormat Bapak/Ibu,
+Terima kasih atas pesan Anda.
+Saya punya pertanyaan. ~ Saya ada pertanyaan. ~ Saya mau bertanya.
+Dokumennya terlampir. ~ Terlampir dokumennya. ~ Dokumen terlampir.
+Saya menunggu jawaban Anda. ~ Saya menunggu balasan Anda.
+Hormat saya, ~ Salam hormat, ~ Salam,
+janji ~ janji temu
+mengonfirmasi ~ konfirmasi
+-
+Apakah Anda sudah menerima email saya?
+Sudah, terima kasih. Saya punya pertanyaan.
+Silakan.
+Bisa konfirmasi janji hari Senin?
+#35
+tinggi ~ besar
+muda
+tua
+baik hati ~ baik ~ ramah
+lucu
+Rambutnya panjang. ~ Dia berambut panjang.
+Dia memakai kacamata. ~ Dia pakai kacamata.
+Dia mirip ibunya. ~ Dia mirip dengan ibunya.
+-
+Seperti apa tetangga barumu?
+Dia tinggi dan baik hati.
+Dia memakai kacamata?
+Ya, dan rambutnya pendek.
+#36
+bahagia ~ senang
+sedih
+marah
+khawatir ~ cemas
+Saya takut.
+Jangan khawatir.
+Ada apa? ~ Apa yang terjadi?
+Saya bangga padamu. ~ Aku bangga padamu.
+-
+Kamu kelihatan sedih. Ada apa?
+Saya khawatir tentang ujian saya.
+Jangan khawatir, kamu sudah belajar keras.
+Terima kasih, kamu baik sekali.
+#37
+Kereta lebih cepat daripada bus. ~ Kereta lebih cepat dari bus.
+Hotel ini lebih murah.
+Ini restoran terbaik di kota. ~ Ini restoran terbaik di kota ini.
+Sama saja. ~ Itu sama saja.
+setinggi saya ~ sama tinggi dengan saya ~ sebesar saya
+lebih baik
+lebih buruk
+terlalu
+-
+Kita naik kereta atau bus?
+Kereta lebih cepat.
+Tapi bus lebih murah.
+Kalau begitu, kita naik bus!
+#38
+apartemen
+dapur
+kamar mandi
+ruang tamu ~ ruang keluarga
+uang sewa ~ sewa ~ biaya sewa
+Saya mencari apartemen. ~ Saya sedang mencari apartemen.
+Ada balkonnya? ~ Apakah ada balkon? ~ Ada balkon?
+Lingkungannya tenang. ~ Daerahnya tenang.
+-
+Selamat pagi, apakah apartemennya masih kosong?
+Masih. Ada dua kamar tidur dan balkon.
+Berapa uang sewanya?
+Delapan ratus euro per bulan.
+#39
+surat
+formulir
+kartu identitas ~ KTP ~ kartu tanda penduduk
+Di mana saya harus tanda tangan? ~ Saya harus tanda tangan di mana?
+Saya mau membuka rekening. ~ Saya ingin membuka rekening.
+Saya mau mengirim paket. ~ Saya ingin mengirim paket.
+Saya perlu membuat janji. ~ Saya perlu janji temu.
+Isi formulir ini. ~ Silakan isi formulir ini. ~ Tolong isi formulir ini.
+-
+Selamat pagi, saya mau membuka rekening.
+Apakah Anda punya kartu identitas?
+Ya, ini paspor saya.
+Terima kasih. Silakan tanda tangan di sini.
+#40
+Tolong!
+Panggil polisi! ~ Telepon polisi!
+Panggil ambulans! ~ Telepon ambulans!
+Tas saya dicuri.
+Telepon saya hilang. ~ Ponsel saya hilang. ~ HP saya hilang.
+Ada kecelakaan. ~ Telah terjadi kecelakaan. ~ Terjadi kecelakaan.
+Ini mendesak. ~ Ini darurat.
+Saya butuh bantuan. ~ Saya perlu bantuan.
+-
+Tolong! Tas saya dicuri!
+Tenang. Di mana kejadiannya?
+Di depan stasiun, lima menit yang lalu.
+Saya panggil polisi.
+#41
+Menurut saya, itu ide yang bagus. ~ Menurut saya itu ide bagus.
+Saya pikir kamu benar. ~ Menurut saya kamu benar.
+Saya setuju denganmu. ~ Saya setuju dengan kamu.
+Saya tidak setuju.
+Tergantung.
+misalnya ~ contohnya
+namun ~ tetapi ~ akan tetapi
+Itu penting bagi saya. ~ Ini penting bagi saya. ~ Itu penting untuk saya.
+-
+Bagaimana menurutmu?
+Menurut saya, itu terlalu mahal.
+Saya tidak setuju, kualitasnya bagus.
+Tergantung anggaranmu.
+#42
+Kalau punya waktu, saya akan lebih sering bepergian. ~ Kalau saya punya waktu, saya akan lebih sering bepergian.
+Kalau saya jadi kamu, saya akan bicara dengannya. ~ Kalau aku jadi kamu, aku akan bicara dengannya.
+Saya seharusnya tidur lebih banyak. ~ Saya harus tidur lebih banyak.
+Itu akan luar biasa! ~ Pasti luar biasa!
+mungkin ~ barangkali
+kemungkinan besar
+Saya ingin belajar berenang. ~ Saya mau belajar berenang.
+Kalau hujan, kami akan tinggal di rumah. ~ Kalau hujan, kita akan tinggal di rumah. ~ Jika hujan, kami akan tinggal di rumah.
+-
+Apa yang akan kamu lakukan kalau menang lotre?
+Saya akan membeli rumah di tepi laut.
+Dan kamu akan berhenti bekerja?
+Mungkin, tapi saya akan bosan!
+#43
+pengalaman
+gaji
+kontrak
+Saya punya pengalaman lima tahun. ~ Saya memiliki pengalaman lima tahun.
+Apa kelebihan Anda?
+Saya suka bekerja dalam tim. ~ Saya senang bekerja dalam tim.
+Saya cepat belajar.
+Kapan Anda bisa mulai? ~ Kapan Anda bisa mulai bekerja?
+-
+Mengapa Anda ingin bekerja di sini?
+Perusahaan Anda punya reputasi yang baik.
+Apa kelebihan Anda?
+Saya teratur dan cepat belajar.
+#44
+Anda sebaiknya beristirahat. ~ Sebaiknya Anda beristirahat. ~ Anda harus istirahat.
+Saya berolahraga dua kali seminggu. ~ Saya olahraga dua kali seminggu.
+Saya sudah berhenti merokok. ~ Saya berhenti merokok.
+resep ~ resep dokter
+tiga kali sehari
+Saya merasa lebih baik. ~ Saya merasa lebih sehat.
+Itu baik untuk kesehatan. ~ Ini baik untuk kesehatan. ~ Bagus untuk kesehatan.
+Jaga diri Anda! ~ Jaga kesehatan Anda!
+-
+Sudah lebih baik?
+Ya, saya tidur nyenyak dan berolahraga.
+Bagus sekali. Obatnya bagaimana?
+Saya minum tiga kali sehari.
+#45
+komputer
+layar
+kata sandi ~ password
+Saya lupa kata sandi saya. ~ Saya lupa kata sandi. ~ Saya lupa password.
+Baterainya habis.
+Internetnya tidak berfungsi. ~ Internet mati. ~ Internetnya mati.
+mengunduh ~ unduh
+Kirimi saya pesan. ~ Kirim pesan kepada saya. ~ Kirimkan saya pesan.
+-
+Komputer saya tidak berfungsi.
+Sudah coba dinyalakan ulang?
+Sudah, tapi layarnya tetap hitam.
+Mungkin baterainya habis.
+#46
+lingkungan ~ lingkungan hidup
+sampah ~ limbah
+mendaur ulang ~ daur ulang
+energi
+perubahan iklim
+Kita harus melindungi alam. ~ Kita harus menjaga alam.
+Kita harus menghemat air. ~ Kita harus hemat air.
+Saya membeli produk lokal.
+-
+Apakah kamu mendaur ulang sampahmu?
+Ya, dan saya berusaha menghemat energi.
+Kalau saya, naik sepeda daripada mobil.
+Setiap tindakan berarti.
+#47
+koran ~ surat kabar
+berita
+teater
+pameran
+Bagaimana pendapatmu tentang film itu? ~ Bagaimana menurutmu film itu?
+Saya sangat suka ceritanya. ~ Saya suka sekali ceritanya.
+Membosankan. ~ Itu membosankan.
+Saya merekomendasikannya. ~ Saya rekomendasikan.
+-
+Sudah nonton film baru itu?
+Sudah, tadi malam. Seru sekali.
+Aktornya bagus?
+Luar biasa. Saya merekomendasikannya!
+#48
+Ada masalah.
+Ini tidak berfungsi. ~ Tidak berfungsi. ~ Ini rusak.
+struk ~ kuitansi ~ nota
+Saya mau uang saya kembali. ~ Saya ingin uang saya kembali.
+Ini bukan pesanan saya. ~ Bukan ini yang saya pesan. ~ Ini bukan yang saya pesan.
+Saya mau bicara dengan manajer. ~ Saya ingin bicara dengan manajer.
+menukar ~ tukar
+Terima kasih atas pengertiannya. ~ Terima kasih atas pengertian Anda.
+-
+Selamat pagi, alat ini tidak berfungsi.
+Ada struknya?
+Ada, ini. Saya mau uang saya kembali.
+Kami bisa menukarnya atau mengembalikan uang Anda.
+#49
+Waktu kecil, saya tinggal di desa. ~ Ketika saya kecil, saya tinggal di desa. ~ Waktu saya kecil, saya tinggal di desa.
+Saya ingat sekolah saya.
+Saya selalu bermimpi untuk bepergian. ~ Saya selalu bermimpi bepergian.
+dalam lima tahun ~ lima tahun lagi
+sebelum ~ sebelumnya
+setelah ~ sesudah ~ setelahnya
+Saya sudah tiga tahun tinggal di sini. ~ Saya tinggal di sini sudah tiga tahun. ~ Saya sudah tinggal di sini selama tiga tahun.
+Tujuan saya berbicara dengan lancar. ~ Tujuan saya adalah berbicara dengan lancar.
+-
+Kamu besar di mana?
+Di sebuah desa kecil. Dan kamu?
+Di kota. Dulu saya bercita-cita menjadi pilot.
+Lima tahun lagi, kamu akan ada di mana?
+#50
+Sambil menyelam minum air.|Faire d'une pierre deux coups.|Boire de l'eau tout en plongeant.
+Sedikit demi sedikit, lama-lama menjadi bukit.|Petit à petit, l'oiseau fait son nid.|Peu à peu, cela finit par faire une colline.
+Tidak apa-apa!|Ce n'est pas grave !|Il n'y a pas de quoi !
+kepala dingin|la tête froide, le calme|tête froide
+Air beriak tanda tak dalam.|Ce sont ceux qui parlent le plus qui en savent le moins.|L'eau qui clapote n'est pas profonde.
+panjang tangan|voleur, qui a les doigts crochus|à la main longue
+Lebih baik terlambat daripada tidak sama sekali.|Mieux vaut tard que jamais.|Mieux en retard que pas du tout.
+jalan-jalan|se balader|rue-rue
+-
+Maaf, saya terlambat!|Désolé, je suis en retard !
+Tidak apa-apa. Mau jalan-jalan?|Ce n'est pas grave. On va se balader ?
+Mau! Sambil latihan bahasa Indonesia.|Oui ! Et on en profite pour pratiquer l'indonésien.
+Bagus! Sambil menyelam minum air.|Parfait ! On fait d'une pierre deux coups.

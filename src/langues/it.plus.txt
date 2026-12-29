@@ -1,0 +1,208 @@
+@L à è é ì ò ù
+@G
+>2|Se passer du pronom
+La terminaison du verbe indique la personne : « parlo » veut déjà dire « je parle ». « Io » ou « tu » servent à insister.
+=Parlo italiano.|Je parle italien.
+=Abiti a Roma?|Tu habites à Rome ?
+?___ a Parigi.|Abito|Abiti|Abita|J'habite à Paris.
+?___ francese?|Parli|Parlo|Parliamo|Tu parles français ?
+>3|Essere et stare
+« Essere » sert pour l'identité et la plupart des états. « Stare » sert pour dire comment on va, et pour une action en cours : sto mangiando.
+=Sono francese.|Je suis français.
+=Sto bene.|Je vais bien.
+=Sto mangiando.|Je suis en train de manger.
+?___ bene, grazie.|Sto|Sono|Ho|Je vais bien, merci.
+?___ stanco.|Sono|Sto|Ho|Je suis fatigué.
+>5|Les articles : il, lo, la, l'
+« Il » devient « lo » devant z, ou s suivi d'une consonne, et « l' » devant une voyelle. Au féminin : « la » ou « l' ».
+=il caffè, lo zucchero|le café, le sucre
+=l'acqua, la mela|l'eau, la pomme
+?___ zucchero|lo|il|la|le sucre
+?___ pane|il|lo|l'|le pain
+?___ acqua|l'|la|lo|l'eau
+>8|Le pluriel par la voyelle
+Pas de -s en italien : on change la dernière lettre. -o devient -i, -a devient -e, -e devient -i.
+=il libro, i libri|le livre, les livres
+=la mela, le mele|la pomme, les pommes
+=il fiore, i fiori|la fleur, les fleurs
+?due ___|mele|mela|melas|deux pommes
+?tre ___|libri|libro|libre|trois livres
+>8|Avere : avoir
+On « a » faim, soif, sommeil et un âge, comme en français.
+=Ho fame.|J'ai faim.
+=Ho trent'anni.|J'ai trente ans.
+?___ fame.|Ho|Sono|Sto|J'ai faim.
+?Quanti anni ___?|hai|sei|stai|Quel âge as-tu ?
+>9|C'è et ci sono
+« C'è » veut dire « il y a » pour une seule chose, « ci sono » pour plusieurs.
+=C'è un problema.|Il y a un problème.
+=Ci sono due camere.|Il y a deux chambres.
+?___ un balcone?|C'è|Ci sono|È|Il y a un balcon ?
+?___ due camere.|Ci sono|C'è|Sono ci|Il y a deux chambres.
+>13|Les prépositions collées à l'article
+A + il donne « al », da + il « dal », in + il « nel », su + il « sul », di + il « del ». Le même mélange se fait avec la, lo, i, le.
+=Vado al lavoro.|Je vais au travail.
+=È sul tavolo.|C'est sur la table.
+=accanto alla finestra|à côté de la fenêtre
+?La chiave è ___ tavolo.|sul|su|nella|La clé est sur la table.
+?Vado ___ stazione.|alla|al|a lo|Je vais à la gare.
+>19|Piacere : ça me plaît
+« Mi piace » veut dire « ça me plaît ». Avec un pluriel, on dit « mi piacciono ».
+=Mi piace leggere.|J'aime lire.
+=Mi piacciono i gatti.|J'aime les chats.
+?Mi ___ i gatti.|piacciono|piace|piaccio|J'aime les chats.
+?Ti ___ cucinare?|piace|piacciono|piaci|Tu aimes cuisiner ?
+>31|Le passé composé
+Il se forme avec « avere » ou « essere » + participe. Comme en français, les verbes de mouvement prennent « essere » et s'accordent.
+=Ho mangiato.|J'ai mangé.
+=Sono andato, sono andata.|Je suis allé, je suis allée.
+?Ieri ___ lavorato.|ho|sono|sto|Hier, j'ai travaillé.
+?Lena è ___ al mare.|andata|andato|andare|Lena est allée à la mer.
+>32|Parler du futur
+Le présent suffit souvent : « domani vado ». Le futur se forme avec -rò, -rai, -rà.
+=Domani lavoro.|Demain, je travaille.
+=Viaggeremo in estate.|Nous voyagerons en été.
+?Domani ___ mia madre.|visiterò|visitavo|visitato|Demain, je rendrai visite à ma mère.
+?Cosa ___ domani?|farai|facevi|hai fatto|Que feras-tu demain ?
+>37|Comparer : di ou che
+On compare deux personnes ou deux choses avec « di » : più alto di me. Entre deux verbes ou deux adjectifs, on emploie « che ».
+=più veloce dell'autobus|plus rapide que le bus
+=meno caro|moins cher
+=il migliore|le meilleur
+?Il treno è più veloce ___ autobus.|dell'|che|come|Le train est plus rapide que le bus.
+?Lui è più alto ___ me.|di|che|da|Il est plus grand que moi.
+>42|Souhait et hypothèse
+Le conditionnel adoucit une demande : « vorrei ». Pour l'imaginaire : se + avessi, puis le conditionnel.
+=Vorrei un caffè.|Je voudrais un café.
+=Se avessi tempo, viaggerei.|Si j'avais le temps, je voyagerais.
+?Se ___ tempo, viaggerei di più.|avessi|ho|avrei|Si j'avais le temps, je voyagerais plus.
+?___ parlare con il responsabile.|Vorrei|Volevi|Voglia|Je voudrais parler au responsable.
+@V
+:P|io|tu|lui, lei|noi|voi|loro
+essere|être|sono|sei|è|siamo|siete|sono
+avere|avoir|ho|hai|ha|abbiamo|avete|hanno
+andare|aller|vado|vai|va|andiamo|andate|vanno
+fare|faire|faccio|fai|fa|facciamo|fate|fanno
+stare|aller, rester|sto|stai|sta|stiamo|state|stanno
+parlare|parler|parlo|parli|parla|parliamo|parlate|parlano
+prendere|prendre|prendo|prendi|prende|prendiamo|prendete|prendono
+dormire|dormir|dormo|dormi|dorme|dormiamo|dormite|dormono
+volere|vouloir|voglio|vuoi|vuole|vogliamo|volete|vogliono
+potere|pouvoir|posso|puoi|può|possiamo|potete|possono
+@R
+>
+Buongiorno! Cosa le porto?|Vorrei un caffè, per favore.|Un tè, per favore.
+Con il latte?|Sì, per favore.|No grazie, senza latte.
+Vuole mangiare qualcosa?|Sì, un cornetto.|No grazie, basta così.
+Lo prende qui o da portare via?|Lo prendo qui.|Da portare via.
+Sono quattro euro.|Ecco. Grazie!|Posso pagare con la carta?
+Grazie, buona giornata!
+>
+Ciao! Come ti chiami?|Mi chiamo Lena.|Io sono Lena.
+Piacere! Di dove sei?|Vengo dalla Francia.|Sono di Parigi.
+Che lavoro fai?|Lavoro in un ufficio.|Sono studentessa.
+E cosa ti piace fare?|Mi piace leggere e cucinare.|Mi piace la musica.
+Prendiamo un caffè domani?|Con piacere!|Mi dispiace, non posso.
+Benissimo, a presto!
+>
+Buonasera e benvenuta! Ha una prenotazione?|Sì, ho una prenotazione.|No, avete una camera libera?
+Per quante notti?|Per due notti.|Una notte sola.
+Un letto matrimoniale o due letti?|Un letto matrimoniale, per favore.|Due letti, per favore.
+Ha qualche domanda?|A che ora è la colazione?|C'è il wifi?
+Ecco la sua chiave. Camera dodici.|Grazie, buona serata!|Grazie. Dov'è l'ascensore?
+Buon soggiorno!
+>
+Buongiorno, posso aiutarla?|Vorrei un biglietto per Berlino.|A che ora parte il prossimo treno?
+Per quando?|Per domani mattina.|Per oggi.
+Solo andata o andata e ritorno?|Solo andata.|Andata e ritorno.
+Sono trenta euro. Come paga?|Con la carta.|In contanti.
+Ecco il suo biglietto. Altro?|Da che binario parte il treno?|No, basta così, grazie.
+Buon viaggio!
+>
+Buongiorno. Che cosa c'è che non va?|Ho mal di testa.|Non mi sento bene.
+Da quando?|Da ieri.|Da tre giorni.
+Ha la febbre?|Sì, un po'.|No, non credo.
+È allergica a qualche medicina?|No, a nessuna.|Sì, alla penicillina.
+Si riposi e beva molta acqua.|Grazie, dottore.|Quando devo tornare?
+Buona guarigione!
+>
+Buongiorno. Mi parli di lei.|Ho cinque anni di esperienza.|Sono ingegnere e mi piace imparare.
+Perché vuole lavorare qui?|La vostra azienda mi interessa molto.|Cerco una nuova sfida.
+Quali sono i suoi punti di forza?|Sono organizzato e paziente.|Lavoro bene in squadra.
+Quando può iniziare?|Il mese prossimo.|Subito.
+Ha delle domande?|Quanti giorni di ferie ci sono?|Com'è una giornata di lavoro?
+Grazie, la richiameremo.
+@H
+>Il gatto del bar
+Ogni mattina Lena beve un caffè nello stesso posto.
+Un giorno vede un gattino nero sotto il suo tavolo.
+«Ciao, tu! Hai fame?» chiede.
+Gli dà un po' di latte.
+Il giorno dopo il gatto è ancora lì.
+Il cameriere sorride: «La aspetta».
+Adesso Lena non beve più il suo caffè da sola.
+E il gatto ha finalmente un nome: Zucchero.
+>La valigia blu
+Alex arriva all'aeroporto di Lisbona, molto stanco.
+Prende una valigia blu e va in hotel.
+In camera apre la valigia: è piena di libri!
+Non è la sua valigia.
+Trova un numero di telefono e chiama.
+«Io ho i suoi vestiti, e lei ha i miei libri», dice una donna ridendo.
+Si incontrano in un bar e parlano per tre ore.
+Da quel giorno Alex non viaggia mai più da solo.
+>La lettera sotto la porta
+Quando Nina si è trasferita nel suo nuovo appartamento, ha trovato una lettera sotto la porta.
+«Benvenuta! Se ha bisogno di qualcosa, bussi al numero sette.»
+Nina era timida, così ha aspettato due settimane.
+Una sera non c'era più elettricità nel palazzo.
+Ha preso una candela e ha bussato al numero sette.
+Un uomo anziano ha aperto: «Finalmente! Ho già preparato il tè.»
+Hanno parlato dei loro viaggi fino a mezzanotte.
+Il giorno dopo Nina ha scritto una lettera per il prossimo vicino.
+@E
+>Les sons de l'italien|Doubles consonnes, c et g
+L'italien se lit presque comme il s'écrit. Quelques règles suffisent.
+Le c devant e ou i se prononce « tch ».
+=Ciao, dieci cene.|Salut, dix dîners.
+« Ch » se prononce toujours « k ».
+=Che chiave?|Quelle clé ?
+« Gli » ressemble au « lli » de million.
+=la famiglia, gli amici|la famille, les amis
+Une consonne double se tient plus longtemps. Écoute la différence entre stylo et plume, puis entre soif et sept.
+=sete, sette|soif, sept
+L'accent tombe le plus souvent sur l'avant-dernière syllabe.
+=Domani mangiamo una mela.|Demain, nous mangeons une pomme.
+>Les faux amis|Quand l'italien trompe le francophone
+L'italien nous semble familier, et c'est là qu'il nous piège.
+« Salire » veut dire monter.
+=Salgo sul treno.|Je monte dans le train.
+« Guardare » veut dire regarder, et garder se dit « tenere ».
+=Guardo il mare.|Je regarde la mer.
+« Il nonno » n'a rien d'une nonne : c'est le grand-père.
+=Mio nonno ha ottant'anni.|Mon grand-père a quatre-vingts ans.
+« Caldo » veut dire chaud, malgré les apparences.
+=L'acqua è calda.|L'eau est chaude.
+« Fermare » veut dire arrêter. Fermer se dit « chiudere ».
+=Il treno si ferma qui.|Le train s'arrête ici.
+>Le café à l'italienne|Commander au comptoir
+En Italie, « un caffè » désigne un espresso, court et serré, souvent bu debout au comptoir.
+Pour commander, une phrase suffit.
+=Un caffè, per favore.|Un espresso, s'il vous plaît.
+Avec un nuage de lait, on demande un « macchiato ».
+=Un caffè macchiato.|Un café noisette.
+Le cappuccino se boit plutôt le matin.
+=Un cappuccino e un cornetto.|Un cappuccino et un croissant.
+Attention : « latte » tout seul veut dire lait.
+=un bicchiere di latte|un verre de lait
+Et on paie souvent à la caisse, avant ou après.
+=Quant'è?|Ça fait combien ?
+@C
+>☕|Le cappuccino, une affaire de matin
+En Italie, on boit volontiers le cappuccino au petit-déjeuner, et rarement après un repas. Personne ne te le refusera l'après-midi, mais tu passeras pour un touriste.
+>🍽️|Les étapes du repas
+Un repas complet suit un ordre : antipasto, primo (pâtes ou riz), secondo (viande ou poisson) avec un contorno, puis dolce. Rien n'oblige à tout prendre.
+>💶|Le coperto
+Sur beaucoup d'additions figure le « coperto », un petit forfait par personne pour le couvert et le pain. Ce n'est pas un pourboire, et il doit être indiqué sur la carte.
+>🤌|Parler avec les mains
+Les doigts réunis vers le haut veulent dire « mais qu'est-ce que tu racontes ? ». Les gestes italiens sont si nombreux qu'on en a fait des dictionnaires illustrés.

@@ -1,0 +1,210 @@
+@L é
+@G
+>2|Des verbes qui ne changent jamais
+Ni conjugaison, ni temps : le verbe reste le même pour tout le monde.
+=Saya makan.|Je mange.
+=Dia makan.|Il mange.
+=Kami makan.|Nous mangeons.
+?Saya ___ di Paris.|tinggal|tinggali|ditinggal|J'habite à Paris.
+?Dia ___ roti.|makan|makannya|dimakan|Il mange du pain.
+>3|Pas de verbe être
+On place simplement les deux mots côte à côte. « Adalah » existe, mais surtout à l'écrit.
+=Saya lelah.|Je suis fatigué.
+=Rumah itu besar.|Cette maison est grande.
+=Saya orang Prancis.|Je suis français.
+?Saya ___.|lelah|ada lelah|di lelah|Je suis fatigué.
+?Rumah itu ___.|besar|adalah|di besar|La maison est grande.
+>5|Pas d'article ni de genre
+« Kopi » veut dire café, un café ou le café. Pour préciser, on ajoute « ini » (ce... ci) ou « itu » (ce... là) après le nom.
+=kopi|un café, le café
+=kopi ini|ce café-ci
+=mobil itu|cette voiture-là
+?Saya suka kopi ___.|ini|adalah|di|J'aime ce café.
+?Mobil ___ merah.|itu|di|ke|Cette voiture est rouge.
+>6|Le possessif se place après
+Le nom d'abord, la personne ensuite : nama saya, mon nom. À l'oral, -ku, -mu et -nya se collent au nom.
+=nama saya|mon nom
+=namamu|ton nom
+=mobilnya|sa voiture
+?Nama ___ Lena.|saya|saya punya|ku|Je m'appelle Lena.
+?Ini keluarga ___.|saya|ke saya|adalah|Voici ma famille.
+>8|Tidak et bukan
+« Tidak » nie un verbe ou un adjectif. « Bukan » nie un nom.
+=Saya tidak tahu.|Je ne sais pas.
+=Ini bukan kopi.|Ce n'est pas du café.
+?Saya ___ makan daging.|tidak|bukan|jangan|Je ne mange pas de viande.
+?Ini ___ tas saya.|bukan|tidak|jangan|Ce n'est pas mon sac.
+>8|Le pluriel par répétition
+On répète le nom si le pluriel n'est pas évident. Après un nombre, on ne répète pas.
+=teman-teman|des amis
+=dua teman|deux amis
+?dua ___|tiket|tiket-tiket|tikets|deux billets
+?Anak-anak ___.|bermain|bermain-bermain|main-anak|Les enfants jouent.
+>10|Poser une question
+« Apakah » ouvre une question fermée. À l'oral, l'intonation suffit.
+=Apakah Anda bisa bahasa Prancis?|Parlez-vous français ?
+=Di mana stasiun?|Où est la gare ?
+?___ Anda punya koper?|Apakah|Siapa|Di mana|Avez-vous une valise ?
+?___ harganya?|Berapa|Siapa|Kapan|Combien ça coûte ?
+>13|Di, ke, dari
+« Di » situe, « ke » indique où l'on va, « dari » d'où l'on vient.
+=di rumah|à la maison
+=ke rumah|vers la maison
+=dari rumah|de la maison
+?Saya pergi ___ pantai.|ke|di|dari|Je vais à la plage.
+?Saya ___ Prancis.|dari|ke|di|Je viens de France.
+>31|Le temps avec de petits mots
+« Sudah » : c'est fait. « Sedang » : c'est en cours. « Akan » : c'est pour plus tard. « Belum » : pas encore.
+=Saya sudah makan.|J'ai mangé.
+=Saya sedang makan.|Je suis en train de manger.
+=Saya akan makan.|Je vais manger.
+?Saya ___ makan.|sudah|akan|sedang|J'ai déjà mangé.
+?Besok saya ___ bekerja.|akan|sudah|tadi|Demain, je vais travailler.
+?Saya ___ makan.|belum|bukan|sudah|Je n'ai pas encore mangé.
+>30|Kita ou kami
+Deux « nous » : « kita » inclut la personne à qui l'on parle, « kami » l'exclut.
+=Kita pergi!|On y va ! (toi aussi)
+=Kami makan di restoran.|Nous avons mangé au restaurant. (sans toi)
+?Ayo, ___ pergi ke bioskop!|kita|kami|mereka|Allez, on va au cinéma !
+?Maaf, ___ sudah penuh.|kami|kita|kamu|Désolé, nous sommes complets.
+>37|Comparer
+« Lebih... daripada » : plus que. « Paling » ou le préfixe ter- : le plus.
+=lebih cepat daripada|plus rapide que
+=terbaik|le meilleur
+?Kereta ___ cepat daripada bus.|lebih|paling|sangat|Le train est plus rapide que le bus.
+?Ini restoran ___ di kota.|terbaik|lebih baik|baik sangat|C'est le meilleur restaurant de la ville.
+>42|Si : kalau
+« Kalau » ouvre une condition, réelle ou imaginaire. « Akan » suit dans la seconde partie.
+=Kalau hujan, kita di rumah.|S'il pleut, on reste à la maison.
+=Kalau saya jadi kamu...|Si j'étais toi...
+?___ hujan, kami akan tinggal di rumah.|Kalau|Karena|Tetapi|S'il pleut, nous resterons à la maison.
+?Kalau punya waktu, saya ___ pergi.|akan|sudah|tidak pernah|Si j'ai le temps, j'irai.
+@V
+:T|Radical|Avec préfixe|En cours|Déjà fait
+makan|manger|makan|sedang makan|sudah makan
+minum|boire|minum|sedang minum|sudah minum
+tulis|écrire|menulis|sedang menulis|sudah menulis
+baca|lire|membaca|sedang membaca|sudah membaca
+kerja|travailler|bekerja|sedang bekerja|sudah bekerja
+ajar|apprendre|belajar|sedang belajar|sudah belajar
+beli|acheter|membeli|sedang membeli|sudah membeli
+cari|chercher|mencari|sedang mencari|sudah mencari
+jalan|marcher|berjalan|sedang berjalan|sudah berjalan
+tidur|dormir|tidur|sedang tidur|sudah tidur
+@R
+>
+Selamat pagi! Mau pesan apa?|Saya mau kopi.|Saya mau teh.
+Dengan susu?|Ya, boleh.|Tidak, terima kasih, tanpa susu.
+Mau makan sesuatu?|Ya, satu croissant.|Tidak, terima kasih, itu saja.
+Makan di sini atau dibawa pulang?|Makan di sini.|Dibawa pulang.
+Semuanya empat euro.|Ini. Terima kasih!|Bisa bayar dengan kartu?
+Terima kasih, selamat menikmati!
+>
+Hai! Siapa namamu?|Nama saya Lena.|Saya Lena.
+Senang bertemu denganmu! Kamu dari mana?|Saya dari Prancis.|Saya dari Paris.
+Apa pekerjaanmu?|Saya bekerja di kantor.|Saya mahasiswa.
+Dan kamu suka melakukan apa?|Saya suka membaca dan memasak.|Saya suka musik.
+Besok kita minum kopi?|Dengan senang hati!|Maaf, saya tidak bisa.
+Bagus, sampai nanti!
+>
+Selamat malam dan selamat datang! Sudah punya reservasi?|Ya, saya sudah memesan kamar.|Belum, ada kamar kosong?
+Untuk berapa malam?|Untuk dua malam.|Hanya satu malam.
+Satu tempat tidur besar atau dua tempat tidur?|Satu tempat tidur besar.|Dua tempat tidur.
+Ada pertanyaan?|Jam berapa sarapannya?|Ada wifi?
+Ini kunci Anda. Kamar dua belas.|Terima kasih, selamat malam!|Terima kasih. Di mana liftnya?
+Selamat beristirahat!
+>
+Selamat pagi, ada yang bisa saya bantu?|Saya mau tiket ke Berlin.|Jam berapa kereta berikutnya?
+Untuk kapan?|Untuk besok pagi.|Untuk hari ini.
+Sekali jalan atau pulang pergi?|Sekali jalan.|Pulang pergi.
+Semuanya tiga puluh euro. Mau bayar bagaimana?|Dengan kartu.|Tunai.
+Ini tiket Anda. Ada lagi?|Keretanya dari jalur berapa?|Tidak, itu saja, terima kasih.
+Selamat jalan!
+>
+Selamat pagi. Apa keluhannya?|Saya sakit kepala.|Saya tidak enak badan.
+Sejak kapan?|Sejak kemarin.|Sudah tiga hari.
+Apakah Anda demam?|Ya, sedikit.|Tidak, saya rasa tidak.
+Apakah Anda alergi obat tertentu?|Tidak, tidak ada.|Ya, penisilin.
+Istirahatlah dan minum banyak air.|Terima kasih, Dokter.|Kapan saya harus kembali?
+Semoga cepat sembuh!
+>
+Selamat pagi. Ceritakan tentang diri Anda.|Saya punya pengalaman lima tahun.|Saya insinyur dan suka belajar.
+Mengapa Anda ingin bekerja di sini?|Saya sangat tertarik pada perusahaan Anda.|Saya mencari tantangan baru.
+Apa kelebihan Anda?|Saya teratur dan sabar.|Saya bisa bekerja dalam tim.
+Kapan Anda bisa mulai?|Bulan depan.|Segera.
+Ada pertanyaan?|Berapa hari cuti yang ada?|Seperti apa hari kerja di sini?
+Terima kasih, kami akan menghubungi Anda.
+@H
+>Kucing di kafe
+Setiap pagi, Lena minum kopi di tempat yang sama.
+Suatu hari, dia melihat seekor kucing hitam kecil di bawah mejanya.
+"Halo, kamu! Kamu lapar?" tanyanya.
+Dia memberinya sedikit susu.
+Keesokan harinya, kucing itu ada di sana lagi.
+Pelayan tersenyum: "Dia menunggu Anda."
+Sekarang, Lena tidak lagi minum kopi sendirian.
+Dan kucing itu akhirnya punya nama: Gula.
+>Koper biru
+Alex tiba di bandara Lisbon, sangat lelah.
+Dia mengambil koper biru dan pergi ke hotel.
+Di kamar, dia membuka koper itu: penuh dengan buku!
+Itu bukan kopernya.
+Dia menemukan nomor telepon lalu menelepon.
+"Baju Anda ada pada saya, dan buku saya ada pada Anda," kata seorang wanita sambil tertawa.
+Mereka bertemu di sebuah kafe dan mengobrol selama tiga jam.
+Sejak hari itu, Alex tidak pernah lagi bepergian sendirian.
+>Surat di bawah pintu
+Ketika Nina pindah ke apartemen barunya, dia menemukan surat di bawah pintu.
+"Selamat datang! Kalau Anda butuh sesuatu, ketuk pintu nomor tujuh."
+Nina pemalu, jadi dia menunggu dua minggu.
+Suatu malam, listrik di gedung itu padam.
+Dia mengambil lilin dan mengetuk pintu nomor tujuh.
+Seorang lelaki tua membuka pintu: "Akhirnya! Saya sudah menyiapkan teh."
+Mereka mengobrol tentang perjalanan mereka sampai tengah malam.
+Keesokan harinya, Nina menulis surat untuk tetangga berikutnya.
+@E
+>Les sons de l'indonésien|c, ng et le e muet
+L'indonésien se lit facilement : presque toutes les lettres se prononcent, et toujours de la même façon.
+Le « c » se dit « tch ».
+=cuaca, kecil|météo, petit
+Le « u » se dit « ou ».
+=buku, susu|livre, lait
+Le « ng » se dit comme dans parking.
+=uang, dengan|argent, avec
+Le « j » se dit « dj ».
+=jam, jalan|heure, rue
+Et le « r » se roule légèrement.
+=roti, rumah|pain, maison
+>Pak, Bu, Mas, Mbak|S'adresser aux gens
+On n'interpelle pas quelqu'un par son seul prénom. On ajoute un petit mot de respect.
+À un homme plus âgé.
+=Permisi, Pak.|Excusez-moi, monsieur.
+À une femme plus âgée.
+=Terima kasih, Bu.|Merci, madame.
+À un jeune homme, surtout à Java.
+=Mas, minta bonnya.|Jeune homme, l'addition s'il vous plaît.
+À une jeune femme.
+=Mbak, ada air putih?|Mademoiselle, il y a de l'eau ?
+Et pour répondre à un merci.
+=Sama-sama.|De rien.
+>Commander au warung|Le petit resto du coin
+Le « warung » est une petite gargote familiale. On y mange bien et simplement.
+Le plat que tout le monde connaît.
+=Satu nasi goreng.|Un riz sauté.
+Si tu ne veux pas trop de piment.
+=Jangan terlalu pedas, ya.|Pas trop épicé, d'accord ?
+Pour demander un thé glacé, souvent sucré.
+=Es teh, tolong.|Un thé glacé, s'il vous plaît.
+Pour dire que c'est bon.
+=Enak sekali!|C'est délicieux !
+Et pour payer.
+=Berapa semuanya?|Combien en tout ?
+@C
+>🏝️|Une langue pour des milliers d'îles
+L'Indonésie compte plus de 17 000 îles et des centaines de langues. L'indonésien, proche du malais, sert de langue commune à l'école, à la télévision et entre régions.
+>✋|La main droite
+On donne, on reçoit et on mange de la main droite. Tendre quelque chose de la main gauche est mal vu. En cas de doute, utilise les deux mains.
+>👋|Selamat, à chaque heure
+On salue selon le moment : « selamat pagi » le matin, « siang » vers midi, « sore » en fin d'après-midi, « malam » le soir.
+>⏳|Jam karet, l'heure élastique
+« Jam karet » veut dire « heure en caoutchouc ». Entre amis, un retard ne choque pas. Pour un rendez-vous professionnel, sois à l'heure.

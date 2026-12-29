@@ -1,0 +1,704 @@
+#1
+God dag! ~ Hei! ~ God morgen!
+God kveld!
+Hei! ~ Heisann!
+Ha det! ~ Ha det bra! ~ Farvel!
+takk
+vær så snill
+ja
+nei
+-
+Hei!
+Hei! En kaffe?
+Ja, takk. Tusen takk!
+Ha det!
+#2
+Hva heter du?
+Jeg heter Lena.
+Hyggelig å møte deg! ~ Hyggelig!
+Jeg kommer fra Frankrike.
+Jeg bor i Paris.
+Jeg er fransk. ~ Jeg er franskmann.
+Og du?
+Snakker du fransk?
+-
+Hei! Hva heter du?
+Jeg heter Alex. Og du?
+Jeg heter Lena. Hyggelig å møte deg!
+Hyggelig å møte deg! Hvor kommer du fra?
+#3
+Hvordan går det? ~ Hvordan har du det?
+Hvordan har De det? ~ Hvordan står det til?
+Jeg har det bra, takk. ~ Det går bra, takk. ~ Bare bra, takk.
+Ikke så verst. ~ Ikke verst.
+Jeg er trøtt. ~ Jeg er sliten.
+Jeg er glad.
+Jeg er syk.
+Vi ses snart! ~ Vi sees snart! ~ Vi ses!
+-
+Hei Alex! Hvordan går det?
+Jeg har det bra, takk. Og du?
+Ikke så verst, men jeg er trøtt.
+Hvil deg godt. Vi ses snart!
+#4
+en ~ ett
+to
+tre
+fire
+fem
+seks
+sju ~ syv
+åtte
+ni
+ti
+-
+Hvor mange kaffe?
+To, takk.
+Og hvor mange croissanter?
+Tre. Takk!
+#5
+kaffe ~ en kaffe
+te ~ en te
+vann ~ et vann
+melk
+sukker
+Jeg vil gjerne ha en kaffe. ~ Jeg vil ha en kaffe.
+uten sukker
+Regningen, takk.
+-
+Hei! Hva vil du ha?
+Jeg vil gjerne ha en te, takk.
+Med melk?
+Nei takk, uten melk.
+#6
+en mor ~ ei mor ~ en mamma
+en far ~ en pappa
+en søster ~ ei søster
+en bror
+en datter ~ ei datter
+en sønn
+Jeg har en bror.
+Dette er familien min. ~ Her er familien min.
+-
+Har du søsken?
+Ja, jeg har en bror og to søstre.
+Hva heter broren din?
+Han heter Max.
+#7
+rød
+blå
+grønn
+gul
+svart ~ sort
+hvit
+Bilen er rød.
+Hva er favorittfargen din? ~ Hva er yndlingsfargen din?
+-
+Hva er favorittfargen din?
+Blå. Og din?
+Jeg liker grønt.
+Bilen min er grønn!
+#8
+brød ~ et brød
+ost ~ en ost
+et eple
+et egg
+fisk ~ en fisk
+kjøtt
+Jeg er sulten.
+Jeg spiser et eple.
+-
+Jeg er sulten!
+Det er brød og ost her.
+Jeg spiser ikke ost.
+Spis et eple, da!
+#9
+et hus
+en dør ~ ei dør
+et vindu
+et bord
+en stol
+en seng ~ ei seng
+Hvor er nøkkelen?
+Huset er stort.
+-
+Hvor er nøkkelen?
+Den ligger på bordet.
+Og hvor er bordet?
+Ved siden av vinduet!
+#10
+Unnskyld. ~ Unnskyld meg.
+Jeg forstår ikke. ~ Jeg skjønner ikke.
+Saktere, takk. ~ Langsommere, takk.
+Kan du gjenta? ~ Kan du gjenta det? ~ Kan du si det igjen?
+Hvordan sier man «merci» på norsk?
+Jeg snakker litt norsk.
+Jeg vet ikke. ~ Jeg vet det ikke.
+Bare hyggelig. ~ Vær så god. ~ Ingen årsak.
+-
+Unnskyld, snakker du fransk?
+Nei, beklager. Jeg snakker ikke fransk.
+Jeg snakker litt norsk.
+Du snakker veldig bra!
+#11
+mandag
+tirsdag
+onsdag
+torsdag
+fredag
+lørdag
+søndag
+i dag
+i morgen
+-
+Hvilken dag er det i dag?
+I dag er det fredag.
+Ses vi i morgen?
+Ja, vi ses på lørdag!
+#12
+Hva er klokka? ~ Hva er klokken? ~ Hvor mye er klokka?
+Klokka er tre. ~ Klokken er tre.
+Klokka er halv ni. ~ Klokken er halv ni.
+en morgen ~ morgenen ~ om morgenen
+en ettermiddag ~ ettermiddagen ~ om ettermiddagen
+en kveld ~ kvelden ~ om kvelden
+nå
+senere
+-
+Unnskyld, hva er klokka?
+Klokka er ni.
+Når åpner museet?
+Klokka ti.
+#13
+en stasjon ~ en togstasjon ~ stasjonen
+en gate ~ ei gate
+et apotek
+et supermarked ~ en matbutikk
+en bank
+til venstre ~ venstre
+til høyre ~ høyre
+rett fram ~ rett frem
+-
+Unnskyld, hvor er stasjonen?
+Rett fram, så til venstre.
+Er det langt?
+Nei, fem minutter.
+#14
+et tog
+en buss
+et fly
+en bil
+en sykkel
+en billett
+Jeg vil gjerne ha to billetter. ~ Jeg vil ha to billetter.
+Toget går klokka ti. ~ Toget går klokken ti.
+-
+En billett til Berlin, takk.
+Enveis eller tur-retur?
+Tur-retur. Når går toget?
+Klokka ti, spor tre.
+#15
+Et bord for to, takk.
+en meny ~ menyen
+vin ~ en vin
+øl ~ en øl ~ et øl
+suppe ~ en suppe
+en dessert
+Jeg er vegetarianer.
+Det er deilig! ~ Det smaker deilig! ~ Det er kjempegodt!
+-
+Har dere bestemt dere?
+Ja, jeg vil gjerne ha suppen og fisken.
+Og å drikke?
+Vann, takk.
+#16
+Hva koster det? ~ Hvor mye koster det?
+Det er for dyrt.
+en butikk ~ en forretning
+penger
+et bankkort ~ et kort ~ et kredittkort
+Jeg bare ser. ~ Jeg bare titter. ~ Jeg ser meg bare rundt.
+Jeg tar den. ~ Jeg tar det.
+Butikken er stengt.
+-
+Kan jeg hjelpe deg?
+Hva koster denne vesken?
+Tjue euro.
+Bra, jeg tar den.
+#17
+en skjorte ~ ei skjorte
+en bukse ~ ei bukse ~ bukser
+en kjole
+sko ~ et par sko
+en kåpe ~ en frakk ~ en jakke
+Den er for liten. ~ Det er for lite.
+Kan jeg prøve den? ~ Får jeg prøve den?
+Har dere den i svart? ~ Har du den i svart?
+-
+Denne skjorten er fin. Kan jeg prøve den?
+Selvfølgelig. Hvilken størrelse?
+M, tror jeg.
+Prøverommene er til høyre.
+#18
+sol ~ sola ~ solen
+regn ~ regnet
+snø ~ snøen
+vind ~ vinden
+Hvordan er været? ~ Hvordan er det været?
+Det er varmt.
+Det er kaldt.
+Det regner.
+-
+Hvordan er været i Paris?
+Det regner og det er kaldt. Og hos deg?
+Det er varmt og sola skinner.
+For en flaks!
+#19
+musikk
+en bok ~ ei bok
+en film
+Jeg liker å lese.
+Jeg spiller fotball.
+Jeg elsker å lage mat.
+Hva liker du å gjøre?
+sammen
+-
+Hva liker du å gjøre?
+Jeg liker å lese og høre på musikk. Og du?
+Jeg elsker å lage mat.
+Da lager vi mat sammen!
+#20
+elleve
+tolv
+tjue ~ tyve
+tretti ~ tredve
+femti
+hundre ~ ett hundre
+tusen ~ ett tusen
+Hvor gammel er du?
+Jeg er tretti år. ~ Jeg er tretti. ~ Jeg er tretti år gammel.
+-
+Hvor gammel er du?
+Jeg er tjue år. Og du?
+Jeg er tretti, og søsteren min er tolv.
+Hun er ung!
+#21
+et hotell
+et rom
+en nøkkel
+frokost ~ en frokost
+Jeg har en reservasjon. ~ Jeg har bestilt rom. ~ Jeg har en bestilling.
+Når er det frokost? ~ Når er frokosten? ~ Når serveres frokosten?
+Dusjen virker ikke. ~ Dusjen fungerer ikke.
+for to netter ~ i to netter
+-
+God kveld, jeg har en reservasjon.
+I hvilket navn?
+Martin. Et rom for to netter.
+Her er nøkkelen din. Rom tolv.
+#22
+et pass
+en koffert
+en flytur ~ et fly ~ en flyvning
+en utgang
+Flyet mitt er forsinket.
+Jeg har mistet kofferten min.
+en plass ved vinduet ~ en vindusplass
+God tur! ~ God reise!
+-
+Passet, takk.
+Vær så god. Jeg vil gjerne ha en plass ved vinduet.
+Selvfølgelig. Har du en koffert?
+Ja, bare en.
+#23
+Jeg har gått meg bort. ~ Jeg har gått meg vill.
+Er det langt?
+Det er like i nærheten. ~ Det er nær. ~ Det er veldig nær.
+Ta til venstre. ~ Sving til venstre.
+Kryss gata. ~ Gå over gata. ~ Gå over gaten.
+en bro ~ ei bru ~ ei bro
+et torg ~ en plass
+Kan du vise meg det på kartet? ~ Kan du vise meg på kartet? ~ Kan du vise det på kartet?
+-
+Unnskyld, jeg har gått meg bort. Jeg leter etter museet.
+Gå over broen og ta til høyre.
+Kan jeg gå dit?
+Ja, det tar ti minutter.
+#24
+en lege ~ en doktor
+et sykehus
+en medisin ~ et legemiddel
+Jeg har vondt i hodet. ~ Jeg har hodepine.
+Jeg har vondt i magen.
+Jeg har feber.
+Jeg føler meg ikke bra. ~ Jeg føler meg dårlig.
+Jeg er allergisk mot nøtter.
+-
+Hva er i veien?
+Jeg har vondt i hodet og jeg har feber.
+Siden når?
+Siden i går kveld.
+#25
+et hode
+en hånd ~ ei hånd
+en fot
+et øye
+et øre
+en arm
+et bein ~ et ben
+Vask hendene. ~ Vask hendene dine.
+-
+Hva er det med deg?
+Jeg har vondt i armen.
+Kan du bevege hånden?
+Ja, men det gjør vondt.
+#26
+Jeg står opp klokka sju. ~ Jeg står opp klokken sju. ~ Jeg står opp klokken syv.
+Jeg dusjer. ~ Jeg tar en dusj.
+Jeg går på jobb. ~ Jeg drar på jobb. ~ Jeg går på jobben.
+Jeg går hjem. ~ Jeg drar hjem. ~ Jeg kommer hjem.
+Jeg legger meg sent.
+alltid
+ofte
+aldri
+-
+Når står du opp?
+Klokka seks. Jeg sykler til jobben.
+Og om kvelden?
+Jeg legger meg alltid tidlig.
+#27
+grønnsaker
+en tomat
+en potet
+en løk
+ris
+salt
+Jeg vil gjerne ha et kilo tomater. ~ Jeg vil gjerne ha en kilo tomater. ~ Jeg vil ha et kilo tomater.
+Det var alt, takk. ~ Det er alt, takk.
+-
+Hva skal det være?
+Et kilo poteter, takk.
+Noe annet?
+Nei, det var alt. Takk.
+#28
+en hund
+en katt
+en fugl
+et tre
+en blomst
+et hav ~ havet ~ sjøen
+et fjell
+en strand ~ ei strand
+-
+Foretrekker du havet eller fjellet?
+Fjellet. Jeg liker å gå tur med hunden min.
+Jeg liker stranden.
+Vi drar til havet i sommer!
+#29
+Hallo?
+Hvem er det som ringer? ~ Hvem snakker jeg med? ~ Hvem er det?
+Et øyeblikk, takk.
+Kan jeg legge igjen en beskjed?
+Hva er nummeret ditt? ~ Hva er telefonnummeret ditt?
+Jeg ringer deg tilbake i morgen. ~ Jeg ringer tilbake i morgen.
+en telefon ~ en mobil
+Jeg hører deg dårlig. ~ Jeg hører deg ikke så godt.
+-
+Hallo, jeg vil gjerne snakke med Lena.
+Hun er ikke her. Vil du legge igjen en beskjed?
+Nei takk, jeg ringer tilbake senere.
+Greit. Ha det!
+#30
+en venn ~ en kompis ~ en venninne
+en fest
+Vil du gå på kino? ~ Vil du bli med på kino?
+Gjerne! ~ Med glede!
+Beklager, jeg kan ikke. ~ Dessverre, jeg kan ikke.
+Hvor skal vi møtes? ~ Hvor møtes vi?
+Jeg spanderer. ~ Jeg inviterer deg.
+Vi ses på lørdag! ~ Vi sees på lørdag!
+-
+Vil du gå på kino i kveld?
+Beklager, jeg kan ikke. I morgen kanskje?
+Greit. Hvor skal vi møtes?
+Foran stasjonen, klokka åtte.
+#31
+i går
+forrige uke ~ i forrige uke
+for to dager siden
+Hva gjorde du i går?
+Jeg jobbet hele dagen. ~ Jeg arbeidet hele dagen.
+Vi spiste på restaurant. ~ Vi spiste på en restaurant.
+Jeg gikk på stranden. ~ Jeg dro til stranden. ~ Jeg gikk til stranden.
+Det var kjempebra! ~ Det var supert! ~ Det var flott!
+-
+Hva gjorde du i helgen?
+Jeg dro til havet med noen venner.
+Var det fint vær?
+Ja, det var kjempebra!
+#32
+neste uke
+neste år
+snart
+Hva skal du gjøre i morgen?
+Jeg skal besøke moren min. ~ Jeg skal besøke min mor. ~ Jeg skal besøke mamma.
+Vi skal reise i sommer. ~ Vi skal reise til sommeren.
+Jeg lærer et nytt språk.
+Jeg håper at alt går bra. ~ Jeg håper alt går bra.
+-
+Hva skal du gjøre neste uke?
+Jeg skal reise til Italia.
+I forbindelse med jobben?
+Nei, på ferie!
+#33
+et arbeid ~ en jobb
+et kontor
+en kollega
+et møte
+Hva jobber du med? ~ Hva arbeider du med?
+Jeg jobber på et sykehus. ~ Jeg arbeider på et sykehus.
+Jeg har et møte klokka ni. ~ Jeg har et møte klokken ni.
+Jeg ser etter jobb. ~ Jeg leter etter jobb. ~ Jeg søker jobb.
+-
+Hva jobber du med?
+Jeg er ingeniør. Og du?
+Jeg jobber på en skole.
+Så interessant!
+#34
+Hei, ~ Til den det måtte angå,
+Takk for meldingen. ~ Takk for meldingen din.
+Jeg har et spørsmål.
+Dokumentet er vedlagt. ~ Vedlagt finner du dokumentet. ~ Du finner dokumentet vedlagt.
+Jeg venter på svaret ditt. ~ Jeg ser fram til svaret ditt. ~ Jeg venter på svar.
+Med vennlig hilsen, ~ Vennlig hilsen,
+en avtale ~ en time
+bekrefte ~ å bekrefte
+-
+Har du fått e-posten min?
+Ja, takk. Jeg har et spørsmål.
+Jeg lytter.
+Kan du bekrefte avtalen på mandag?
+#35
+høy ~ stor
+ung
+gammel
+snill ~ hyggelig
+morsom
+Hun har langt hår.
+Han har briller. ~ Han bruker briller. ~ Han går med briller.
+Hun ligner på moren sin. ~ Hun ligner moren sin.
+-
+Hvordan er den nye naboen din?
+Han er høy og veldig snill.
+Har han briller?
+Ja, og han har kort hår.
+#36
+lykkelig ~ glad
+trist ~ lei seg
+sint
+bekymret ~ urolig
+Jeg er redd.
+Ikke vær bekymret. ~ Ikke bekymre deg. ~ Ta det med ro.
+Hva skjer? ~ Hva er det som skjer?
+Jeg er stolt av deg.
+-
+Du ser trist ut. Hva skjer?
+Jeg er bekymret for eksamen.
+Ikke vær bekymret, du har jobbet mye.
+Takk, du er snill.
+#37
+Toget er raskere enn bussen.
+Dette hotellet er billigere.
+Det er den beste restauranten i byen. ~ Dette er den beste restauranten i byen.
+Det er det samme. ~ Det er samme sak.
+like høy som meg ~ like stor som meg ~ like høy som jeg
+bedre
+verre ~ dårligere
+for ~ for mye ~ altfor
+-
+Skal vi ta toget eller bussen?
+Toget er raskere.
+Men bussen er billigere.
+Da tar vi bussen!
+#38
+en leilighet
+et kjøkken
+et bad ~ et baderom
+en stue ~ ei stue
+en leie ~ ei leie ~ husleie ~ husleien
+Jeg ser etter en leilighet. ~ Jeg leter etter en leilighet.
+Er det balkong? ~ Er det en balkong? ~ Finnes det en balkong?
+Området er rolig. ~ Strøket er rolig.
+-
+Hei, er leiligheten fortsatt ledig?
+Ja. Den har to soverom og en balkong.
+Hvor mye er husleien?
+Åtte hundre euro i måneden.
+#39
+et brev
+et skjema
+et ID-kort ~ legitimasjon
+Hvor skal jeg skrive under? ~ Hvor må jeg skrive under? ~ Hvor skal jeg signere?
+Jeg vil gjerne åpne en konto. ~ Jeg vil åpne en konto.
+Jeg vil gjerne sende en pakke. ~ Jeg vil sende en pakke.
+Jeg trenger en time. ~ Jeg trenger en avtale.
+Fyll ut dette skjemaet. ~ Vennligst fyll ut dette skjemaet.
+-
+Hei, jeg vil gjerne åpne en konto.
+Har du ID-kort?
+Ja, her er passet mitt.
+Takk. Skriv under her, takk.
+#40
+Hjelp!
+Ring politiet!
+Ring en ambulanse! ~ Ring etter en ambulanse!
+Noen har stjålet vesken min. ~ Noen har stjålet veska mi. ~ Vesken min er stjålet.
+Jeg har mistet telefonen min. ~ Jeg har mistet telefonen.
+Det har skjedd en ulykke.
+Det haster.
+Jeg trenger hjelp.
+-
+Hjelp! Noen har stjålet vesken min!
+Ta det med ro. Hvor skjedde det?
+Foran stasjonen, for fem minutter siden.
+Jeg ringer politiet.
+#41
+Etter min mening er det en god idé. ~ Jeg synes det er en god idé.
+Jeg tror du har rett. ~ Jeg synes du har rett. ~ Jeg tror at du har rett.
+Jeg er enig med deg.
+Jeg er ikke enig. ~ Jeg er uenig.
+Det kommer an på. ~ Det kommer an på det.
+for eksempel
+imidlertid ~ likevel
+Det er viktig for meg.
+-
+Hva synes du om det?
+Jeg synes det er for dyrt.
+Jeg er ikke enig, kvaliteten er god.
+Det kommer an på budsjettet ditt.
+#42
+Hvis jeg hadde tid, ville jeg reise mer. ~ Hvis jeg hadde hatt tid, ville jeg ha reist mer. ~ Om jeg hadde tid, ville jeg reise mer.
+Hvis jeg var deg, ville jeg snakke med ham. ~ I ditt sted ville jeg snakke med ham. ~ Hvis jeg var deg, ville jeg snakke med henne.
+Jeg burde sove mer.
+Det ville vært fantastisk! ~ Det ville være fantastisk! ~ Det hadde vært fantastisk!
+kanskje
+sannsynligvis ~ antakelig ~ antagelig
+Jeg vil gjerne lære å svømme. ~ Jeg har lyst til å lære å svømme.
+Hvis det regner, blir vi hjemme. ~ Om det regner, blir vi hjemme.
+-
+Hva ville du gjøre hvis du vant i lotto?
+Jeg ville kjøpe et hus ved havet.
+Og ville du slutte å jobbe?
+Kanskje, men jeg ville kjede meg!
+#43
+erfaring ~ en erfaring
+en lønn ~ lønnen
+en kontrakt ~ en avtale
+Jeg har fem års erfaring.
+Hva er dine sterke sider? ~ Hva er styrkene dine? ~ Hvilke sterke sider har du?
+Jeg liker å jobbe i team. ~ Jeg liker å arbeide i team.
+Jeg lærer fort. ~ Jeg lærer raskt.
+Når kan du begynne? ~ Når kan du starte?
+-
+Hvorfor vil du jobbe her?
+Bedriften deres har et godt rykte.
+Hva er dine sterke sider?
+Jeg er organisert og lærer fort.
+#44
+Du burde hvile. ~ Du bør hvile. ~ Du burde hvile deg.
+Jeg trener to ganger i uken. ~ Jeg trener to ganger i uka.
+Jeg har sluttet å røyke.
+en resept
+tre ganger om dagen ~ tre ganger daglig
+Jeg føler meg bedre.
+Det er bra for helsen. ~ Det er bra for helsa.
+Ta vare på deg selv! ~ Pass på deg selv!
+-
+Føler du deg bedre?
+Ja, jeg sover godt og jeg trener.
+Så bra. Og medisinen?
+Jeg tar den tre ganger om dagen.
+#45
+en datamaskin ~ en PC
+en skjerm
+et passord
+Jeg har glemt passordet mitt. ~ Jeg har glemt passordet.
+Batteriet er tomt. ~ Batteriet er flatt.
+Internett virker ikke. ~ Internett fungerer ikke.
+laste ned ~ å laste ned
+Send meg en melding.
+-
+Datamaskinen min virker ikke.
+Har du prøvd å starte den på nytt?
+Ja, men skjermen er fortsatt svart.
+Da er kanskje batteriet tomt.
+#46
+miljø ~ miljøet
+avfall ~ søppel
+resirkulere ~ å resirkulere ~ gjenvinne
+energi ~ energien
+klimaendringer ~ klimaendringene
+Vi må beskytte naturen. ~ Man må beskytte naturen. ~ Vi må ta vare på naturen.
+Vi må spare vann. ~ Vi må spare på vannet.
+Jeg kjøper lokale produkter. ~ Jeg kjøper kortreist mat.
+-
+Resirkulerer du avfallet ditt?
+Ja, og jeg prøver å spare energi.
+Jeg tar sykkelen i stedet for bilen.
+Alle monner drar.
+#47
+en avis ~ ei avis
+nyheter ~ nyhetene
+et teater
+en utstilling ~ ei utstilling
+Hva syntes du om filmen?
+Jeg likte historien veldig godt. ~ Jeg likte historien godt.
+Den var kjedelig. ~ Det var kjedelig.
+Jeg anbefaler den. ~ Jeg anbefaler det. ~ Jeg anbefaler den til deg.
+-
+Har du sett den nye filmen?
+Ja, i går kveld. Den var spennende.
+Er skuespillerne gode?
+Utmerkede. Jeg anbefaler den!
+#48
+Det er et problem. ~ Det finnes et problem.
+Det virker ikke. ~ Det fungerer ikke. ~ Den virker ikke.
+en kvittering ~ ei kvittering
+Jeg vil gjerne ha pengene tilbake. ~ Jeg vil ha pengene tilbake.
+Dette er ikke det jeg bestilte. ~ Det er ikke det jeg bestilte.
+Jeg vil gjerne snakke med sjefen. ~ Jeg vil snakke med sjefen. ~ Jeg vil gjerne snakke med den ansvarlige.
+bytte ~ å bytte
+Takk for forståelsen. ~ Takk for din forståelse.
+-
+Hei, dette apparatet virker ikke.
+Har du kvitteringen?
+Ja, her er den. Jeg vil gjerne ha pengene tilbake.
+Vi kan bytte det eller gi deg pengene tilbake.
+#49
+Da jeg var barn, bodde jeg på landet.
+Jeg husker skolen min.
+Jeg har alltid drømt om å reise.
+om fem år
+før
+etter ~ etterpå
+Jeg har bodd her i tre år.
+Målet mitt er å snakke flytende. ~ Mitt mål er å snakke flytende.
+-
+Hvor vokste du opp?
+I en liten landsby. Og du?
+I byen. Jeg drømte om å bli pilot.
+Og hvor er du om fem år?
+#50
+Ta det med ro!|Prends ton temps, reste calme !|Prends-le avec calme !
+Det er helt Texas!|C'est complètement fou !|C'est tout à fait Texas !
+å være midt i smørøyet|être idéalement placé|être au milieu de l'œil de beurre
+Det er ikke bare bare.|Ce n'est pas si simple.|Ce n'est pas seulement seulement.
+Bedre sent enn aldri.|Mieux vaut tard que jamais.|Mieux tard que jamais.
+å snakke rett fra levra|parler franchement|parler tout droit du foie
+Lykke til!|Bonne chance !|Bonheur à toi !
+Ut på tur, aldri sur.|En balade, jamais de mauvaise humeur.|Dehors en balade, jamais grincheux.
+-
+Det regner. Skal vi bli hjemme?|Il pleut. On reste à la maison ?
+Nei! Ut på tur, aldri sur.|Non ! En balade, jamais de mauvaise humeur.
+Greit, men vi tar det med ro.|D'accord, mais on y va tranquillement.
+Selvfølgelig!|Bien sûr !

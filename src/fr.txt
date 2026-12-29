@@ -1,0 +1,696 @@
+@N1|Premiers mots|A1
+#1|Dire bonjour|base|👋
+Bonjour !|☀️
+Bonsoir !|🌙
+Salut !|👋
+Au revoir !|
+merci|🙏
+s'il vous plaît|
+oui|✅
+non|❌
+-
+Salut !
+Bonjour ! Un café ?
+Oui, s'il vous plaît. Merci !
+Au revoir !
+#2|Se présenter|base|🙋
+Comment tu t'appelles ?|
+Je m'appelle Lena.|
+Enchanté !|🤝
+Je viens de France.|🇫🇷
+J'habite à Paris.|🗼
+Je suis français.|
+Et toi ?|
+Tu parles français ?|
+-
+Salut ! Comment tu t'appelles ?
+Je m'appelle Alex. Et toi ?
+Je m'appelle Lena. Enchantée !
+Enchanté ! D'où viens-tu ?
+#3|Prendre des nouvelles|base|🙂
+Comment ça va ?|
+Comment allez-vous ?|
+Ça va bien, merci.|👍
+Pas mal.|
+Je suis fatigué.|🥱
+Je suis content.|😀
+Je suis malade.|🤒
+À bientôt !|
+-
+Salut Alex ! Comment ça va ?
+Ça va bien, merci. Et toi ?
+Pas mal, mais je suis fatiguée.
+Repose-toi bien. À bientôt !
+#4|Compter jusqu'à dix|nombres|🔢
+un|1️⃣
+deux|2️⃣
+trois|3️⃣
+quatre|4️⃣
+cinq|5️⃣
+six|6️⃣
+sept|7️⃣
+huit|8️⃣
+neuf|9️⃣
+dix|🔟
+-
+Combien de cafés ?
+Deux, s'il vous plaît.
+Et combien de croissants ?
+Trois. Merci !
+#5|Au café|table|☕
+le café|☕
+le thé|🍵
+l'eau|💧
+le lait|🥛
+le sucre|
+Je voudrais un café.|
+sans sucre|
+L'addition, s'il vous plaît.|
+-
+Bonjour ! Vous désirez ?
+Je voudrais un thé, s'il vous plaît.
+Avec du lait ?
+Non merci, sans lait.
+#6|La famille|proches|👨‍👩‍👧
+la mère|👩
+le père|👨
+la sœur|👧
+le frère|👦
+la fille (de quelqu'un)|
+le fils|
+J'ai un frère.|
+Voici ma famille.|👨‍👩‍👧
+-
+Tu as des frères et sœurs ?
+Oui, j'ai un frère et deux sœurs.
+Comment s'appelle ton frère ?
+Il s'appelle Max.
+#7|Les couleurs|base|🎨
+rouge|🔴
+bleu|🔵
+vert|🟢
+jaune|🟡
+noir|⚫
+blanc|⚪
+La voiture est rouge.|🚗
+Quelle est ta couleur préférée ?|
+-
+Quelle est ta couleur préférée ?
+Le bleu. Et toi ?
+J'aime le vert.
+Ma voiture est verte !
+#8|À manger|table|🍞
+le pain|🍞
+le fromage|🧀
+la pomme|🍎
+l'œuf|🥚
+le poisson|🐟
+la viande|🥩
+J'ai faim.|😋
+Je mange une pomme.|
+-
+J'ai faim !
+Il y a du pain et du fromage.
+Je ne mange pas de fromage.
+Alors, mange une pomme !
+#9|La maison|quotidien|🏠
+la maison|🏠
+la porte|🚪
+la fenêtre|🪟
+la table|
+la chaise|🪑
+le lit|🛏️
+Où est la clé ?|🔑
+La maison est grande.|
+-
+Où est la clé ?
+Elle est sur la table.
+Et où est la table ?
+À côté de la fenêtre !
+#10|Se faire comprendre|base|🙏
+Excusez-moi.|
+Je ne comprends pas.|🤷
+Plus lentement, s'il vous plaît.|🐢
+Vous pouvez répéter ?|🔁
+Comment dit-on « merci » en {L} ?|
+Je parle un peu {L}.|
+Je ne sais pas.|
+De rien.|
+-
+Excusez-moi, vous parlez français ?
+Non, désolé. Je ne parle pas français.
+Je parle un peu {L}.
+Vous parlez très bien !
+@N2|Au quotidien|A1
+#11|Les jours|nombres|📅
+lundi|
+mardi|
+mercredi|
+jeudi|
+vendredi|
+samedi|
+dimanche|
+aujourd'hui|
+demain|
+-
+Quel jour sommes-nous ?
+Aujourd'hui, c'est vendredi.
+On se voit demain ?
+Oui, à samedi !
+#12|Quelle heure est-il ?|nombres|🕒
+Quelle heure est-il ?|⌚
+Il est trois heures.|🕒
+Il est huit heures et demie.|🕣
+le matin|🌅
+l'après-midi|
+le soir|🌆
+maintenant|
+plus tard|
+-
+Excusez-moi, quelle heure est-il ?
+Il est neuf heures.
+À quelle heure ouvre le musée ?
+À dix heures.
+#13|En ville|voyage|🏙️
+la gare|🚉
+la rue|🛣️
+la pharmacie|
+le supermarché|🛒
+la banque|🏦
+à gauche|⬅️
+à droite|➡️
+tout droit|⬆️
+-
+Pardon, où est la gare ?
+Tout droit, puis à gauche.
+C'est loin ?
+Non, cinq minutes.
+#14|Les transports|voyage|🚆
+le train|🚆
+le bus|🚌
+l'avion|✈️
+la voiture|🚗
+le vélo|🚲
+le billet|🎫
+Je voudrais deux billets.|
+Le train part à dix heures.|
+-
+Un billet pour Berlin, s'il vous plaît.
+Aller simple ou aller-retour ?
+Aller-retour. À quelle heure part le train ?
+À dix heures, voie trois.
+#15|Au restaurant|table|🍽️
+Une table pour deux, s'il vous plaît.|
+le menu|📋
+le vin|🍷
+la bière|🍺
+la soupe|🍲
+le dessert|🍰
+Je suis végétarien.|🥗
+C'est délicieux !|😋
+-
+Vous avez choisi ?
+Oui, je voudrais la soupe et du poisson.
+Et comme boisson ?
+De l'eau, s'il vous plaît.
+#16|Faire les magasins|achats|🛍️
+Combien ça coûte ?|
+C'est trop cher.|💸
+le magasin|🏬
+l'argent|💶
+la carte bancaire|💳
+Je regarde seulement.|
+Je le prends.|
+Le magasin est fermé.|
+-
+Je peux vous aider ?
+Combien coûte ce sac ?
+Vingt euros.
+Bien, je le prends.
+#17|Les vêtements|achats|👕
+la chemise|👔
+le pantalon|👖
+la robe|👗
+les chaussures|👟
+le manteau|🧥
+C'est trop petit.|
+Je peux l'essayer ?|
+Vous l'avez en noir ?|
+-
+Cette chemise est jolie. Je peux l'essayer ?
+Bien sûr. Quelle taille ?
+M, je crois.
+Les cabines sont à droite.
+#18|La météo|quotidien|🌤️
+le soleil|☀️
+la pluie|🌧️
+la neige|❄️
+le vent|💨
+Quel temps fait-il ?|
+Il fait chaud.|🥵
+Il fait froid.|🥶
+Il pleut.|☔
+-
+Quel temps fait-il à Paris ?
+Il pleut et il fait froid. Et chez toi ?
+Il fait chaud, il y a du soleil.
+Quelle chance !
+#19|Les loisirs|proches|⚽
+la musique|🎵
+le livre|📖
+le film|🎬
+J'aime lire.|📚
+Je joue au football.|⚽
+J'adore cuisiner.|👩‍🍳
+Qu'est-ce que tu aimes faire ?|
+ensemble|
+-
+Qu'est-ce que tu aimes faire ?
+J'aime lire et écouter de la musique. Et toi ?
+J'adore cuisiner.
+Alors, cuisinons ensemble !
+#20|Grands nombres et âge|nombres|💯
+onze|
+douze|
+vingt|
+trente|
+cinquante|
+cent|💯
+mille|
+Quel âge as-tu ?|🎂
+J'ai trente ans.|
+-
+Quel âge as-tu ?
+J'ai vingt ans. Et toi ?
+J'ai trente ans, et ma sœur a douze ans.
+Elle est jeune !
+@N3|En voyage|A2
+#21|À l'hôtel|voyage|🏨
+l'hôtel|🏨
+la chambre|🛏️
+la clé|🔑
+le petit-déjeuner|🥐
+J'ai une réservation.|
+À quelle heure est le petit-déjeuner ?|
+La douche ne fonctionne pas.|🚿
+pour deux nuits|
+-
+Bonsoir, j'ai une réservation.
+À quel nom ?
+Martin. Une chambre pour deux nuits.
+Voici votre clé. Chambre douze.
+#22|À l'aéroport|voyage|🛫
+le passeport|🛂
+la valise|🧳
+le vol|🛫
+la sortie|
+Mon vol est en retard.|
+J'ai perdu ma valise.|
+une place près de la fenêtre|💺
+Bon voyage !|
+-
+Votre passeport, s'il vous plaît.
+Voilà. Je voudrais une place près de la fenêtre.
+Bien sûr. Vous avez une valise ?
+Oui, une seule.
+#23|Demander son chemin|voyage|🗺️
+Je suis perdu.|🧭
+C'est loin ?|
+C'est tout près.|
+Tournez à gauche.|↩️
+Traversez la rue.|🚸
+le pont|🌉
+la place (d'une ville)|⛲
+Pouvez-vous me montrer sur le plan ?|🗺️
+-
+Excusez-moi, je suis perdue. Je cherche le musée.
+Traversez le pont et tournez à droite.
+Je peux y aller à pied ?
+Oui, c'est à dix minutes.
+#24|Chez le médecin|sante|🩺
+le médecin|🩺
+l'hôpital|🏥
+le médicament|💊
+J'ai mal à la tête.|🤕
+J'ai mal au ventre.|
+J'ai de la fièvre.|🤒
+Je ne me sens pas bien.|
+Je suis allergique aux noix.|🥜
+-
+Qu'est-ce qui ne va pas ?
+J'ai mal à la tête et j'ai de la fièvre.
+Depuis quand ?
+Depuis hier soir.
+#25|Le corps|sante|🖐️
+la tête|
+la main|✋
+le pied|🦶
+l'œil|👁️
+l'oreille|👂
+le bras|💪
+la jambe|🦵
+Lave-toi les mains.|🧼
+-
+Qu'est-ce que tu as ?
+J'ai mal au bras.
+Tu peux bouger la main ?
+Oui, mais ça fait mal.
+#26|Ma journée|quotidien|⏰
+Je me lève à sept heures.|⏰
+Je prends une douche.|🚿
+Je vais au travail.|💼
+Je rentre à la maison.|🏠
+Je me couche tard.|🌙
+toujours|
+souvent|
+jamais|
+-
+À quelle heure tu te lèves ?
+À six heures. Je vais au travail à vélo.
+Et le soir ?
+Je me couche toujours tôt.
+#27|Au marché|achats|🥕
+les légumes|🥦
+la tomate|🍅
+la pomme de terre|🥔
+l'oignon|🧅
+le riz|🍚
+le sel|🧂
+Je voudrais un kilo de tomates.|
+C'est tout, merci.|
+-
+Qu'est-ce que je vous sers ?
+Un kilo de pommes de terre, s'il vous plaît.
+Autre chose ?
+Non, c'est tout. Merci.
+#28|La nature|quotidien|🌳
+le chien|🐕
+le chat|🐈
+l'oiseau|🐦
+l'arbre|🌳
+la fleur|🌸
+la mer|🌊
+la montagne|⛰️
+la plage|🏖️
+-
+Tu préfères la mer ou la montagne ?
+La montagne. J'aime marcher avec mon chien.
+Moi, j'aime la plage.
+Allons à la mer cet été !
+#29|Au téléphone|quotidien|📞
+Allô ?|
+Qui est à l'appareil ?|
+Un instant, s'il vous plaît.|
+Je peux laisser un message ?|
+Quel est votre numéro ?|
+Je vous rappelle demain.|
+le téléphone|📱
+Je vous entends mal.|
+-
+Allô, bonjour. Je voudrais parler à Lena.
+Elle n'est pas là. Vous voulez laisser un message ?
+Non merci, je rappelle plus tard.
+Très bien. Au revoir !
+#30|Sortir entre amis|proches|🎉
+l'ami|
+la fête|🎉
+Tu veux aller au cinéma ?|🍿
+Avec plaisir !|
+Désolé, je ne peux pas.|
+On se retrouve où ?|
+Je t'invite.|
+À samedi !|
+-
+Tu veux aller au cinéma ce soir ?
+Désolé, je ne peux pas. Demain peut-être ?
+D'accord. On se retrouve où ?
+Devant la gare, à huit heures.
+@N4|Raconter|A2
+#31|Parler d'hier|recit|⏪
+hier|
+la semaine dernière|
+il y a deux jours|
+Qu'est-ce que tu as fait hier ?|
+J'ai travaillé toute la journée.|
+Nous avons mangé au restaurant.|
+Je suis allé à la plage.|🏖️
+C'était super !|🤩
+-
+Qu'est-ce que tu as fait ce week-end ?
+Je suis allé à la mer avec des amis.
+Il faisait beau ?
+Oui, c'était super !
+#32|Parler de demain|recit|⏩
+la semaine prochaine|
+l'année prochaine|
+bientôt|
+Qu'est-ce que tu vas faire demain ?|
+Je vais rendre visite à ma mère.|
+Nous allons voyager en été.|
+J'apprends une nouvelle langue.|
+J'espère que tout ira bien.|🤞
+-
+Qu'est-ce que tu fais la semaine prochaine ?
+Je vais voyager en Italie.
+Pour le travail ?
+Non, pour les vacances !
+#33|Au travail|travail|💼
+le travail|💼
+le bureau|🏢
+le collègue|
+la réunion|
+Qu'est-ce que vous faites dans la vie ?|
+Je travaille dans un hôpital.|
+J'ai une réunion à neuf heures.|
+Je cherche du travail.|
+-
+Qu'est-ce que vous faites dans la vie ?
+Je suis ingénieur. Et vous ?
+Je travaille dans une école.
+C'est intéressant !
+#34|Écrire un e-mail|travail|✉️
+Madame, Monsieur,|
+Merci pour votre message.|
+J'ai une question.|❓
+Vous trouverez le document en pièce jointe.|📎
+J'attends votre réponse.|
+Cordialement,|
+le rendez-vous|📆
+confirmer|
+-
+Vous avez reçu mon e-mail ?
+Oui, merci. J'ai une question.
+Je vous écoute.
+Pouvez-vous confirmer le rendez-vous de lundi ?
+#35|Décrire quelqu'un|proches|🧑
+grand|
+jeune|
+vieux|
+gentil|
+drôle|
+Elle a les cheveux longs.|💇‍♀️
+Il porte des lunettes.|👓
+Elle ressemble à sa mère.|
+-
+Comment est ton nouveau voisin ?
+Il est grand et très gentil.
+Il porte des lunettes ?
+Oui, et il a les cheveux courts.
+#36|Les émotions|proches|😊
+heureux|😊
+triste|😢
+en colère|😠
+inquiet|😟
+J'ai peur.|😨
+Ne t'inquiète pas.|
+Qu'est-ce qui se passe ?|
+Je suis fier de toi.|
+-
+Tu as l'air triste. Qu'est-ce qui se passe ?
+Je suis inquiet pour mon examen.
+Ne t'inquiète pas, tu as beaucoup travaillé.
+Merci, tu es gentille.
+#37|Comparer|avis|⚖️
+Le train est plus rapide que le bus.|
+Cet hôtel est moins cher.|
+C'est le meilleur restaurant de la ville.|
+C'est la même chose.|
+aussi grand que moi|
+mieux|
+pire|
+trop|
+-
+On prend le train ou le bus ?
+Le train est plus rapide.
+Mais le bus est moins cher.
+Alors, prenons le bus !
+#38|Le logement|quotidien|🛋️
+l'appartement|
+la cuisine|🍳
+la salle de bains|🛁
+le salon|🛋️
+le loyer|
+Je cherche un appartement.|
+Il y a un balcon ?|
+Le quartier est calme.|
+-
+Bonjour, l'appartement est encore libre ?
+Oui. Il a deux chambres et un balcon.
+Quel est le loyer ?
+Huit cents euros par mois.
+#39|Les démarches|travail|📝
+la lettre|✉️
+le formulaire|📝
+la pièce d'identité|🪪
+Où dois-je signer ?|✍️
+Je voudrais ouvrir un compte.|🏦
+Je voudrais envoyer un colis.|📦
+J'ai besoin d'un rendez-vous.|
+Remplissez ce formulaire.|
+-
+Bonjour, je voudrais ouvrir un compte.
+Vous avez une pièce d'identité ?
+Oui, voici mon passeport.
+Merci. Signez ici, s'il vous plaît.
+#40|En cas d'urgence|sante|🚨
+Au secours !|🆘
+Appelez la police !|🚓
+Appelez une ambulance !|🚑
+On m'a volé mon sac.|👜
+J'ai perdu mon téléphone.|
+Il y a eu un accident.|
+C'est urgent.|
+J'ai besoin d'aide.|
+-
+Au secours ! On m'a volé mon sac !
+Restez calme. Où est-ce arrivé ?
+Devant la gare, il y a cinq minutes.
+J'appelle la police.
+@N5|Échanger|B1
+#41|Donner son avis|avis|💬
+À mon avis, c'est une bonne idée.|💡
+Je pense que tu as raison.|
+Je suis d'accord avec toi.|
+Je ne suis pas d'accord.|
+Ça dépend.|
+par exemple|
+cependant|
+C'est important pour moi.|
+-
+Qu'est-ce que tu en penses ?
+À mon avis, c'est trop cher.
+Je ne suis pas d'accord, la qualité est bonne.
+Ça dépend de ton budget.
+#42|Avec des si|avis|🔮
+Si j'avais le temps, je voyagerais plus.|
+À ta place, je lui parlerais.|
+Je devrais dormir davantage.|😴
+Ce serait formidable !|
+peut-être|
+probablement|
+J'aimerais apprendre à nager.|🏊
+S'il pleut, nous resterons à la maison.|
+-
+Que ferais-tu si tu gagnais au loto ?
+J'achèterais une maison au bord de la mer.
+Et tu arrêterais de travailler ?
+Peut-être, mais je m'ennuierais !
+#43|L'entretien d'embauche|travail|🤝
+l'expérience|
+le salaire|
+le contrat|📄
+J'ai cinq ans d'expérience.|
+Quels sont vos points forts ?|
+J'aime travailler en équipe.|
+J'apprends vite.|
+Quand pouvez-vous commencer ?|
+-
+Pourquoi voulez-vous travailler ici ?
+Votre entreprise a une bonne réputation.
+Quels sont vos points forts ?
+Je suis organisé et j'apprends vite.
+#44|Santé et forme|sante|🏃
+Vous devriez vous reposer.|
+Je fais du sport deux fois par semaine.|
+J'ai arrêté de fumer.|🚭
+l'ordonnance|
+trois fois par jour|
+Je me sens mieux.|
+C'est bon pour la santé.|
+Prenez soin de vous !|
+-
+Vous allez mieux ?
+Oui, je dors bien et je fais du sport.
+C'est parfait. Et le médicament ?
+Je le prends trois fois par jour.
+#45|La technologie|travail|💻
+l'ordinateur|💻
+l'écran|🖥️
+le mot de passe|🔒
+J'ai oublié mon mot de passe.|
+La batterie est vide.|🪫
+Internet ne fonctionne pas.|📡
+télécharger|
+Envoie-moi un message.|📲
+-
+Mon ordinateur ne fonctionne pas.
+Tu as essayé de le redémarrer ?
+Oui, mais l'écran reste noir.
+Alors, la batterie est peut-être vide.
+#46|L'environnement|avis|🌍
+l'environnement|🌍
+les déchets|🗑️
+recycler|♻️
+l'énergie|⚡
+le changement climatique|🌡️
+Il faut protéger la nature.|
+Nous devons économiser l'eau.|🚰
+J'achète des produits locaux.|
+-
+Tu recycles tes déchets ?
+Oui, et j'essaie d'économiser l'énergie.
+Moi, je prends le vélo plutôt que la voiture.
+Chaque geste compte.
+#47|Culture et médias|proches|🎭
+le journal|📰
+les informations (l'actualité)|📺
+le théâtre|🎭
+l'exposition|🖼️
+Qu'est-ce que tu as pensé du film ?|
+L'histoire m'a beaucoup plu.|
+C'était ennuyeux.|🥱
+Je te le recommande.|
+-
+Tu as vu le nouveau film ?
+Oui, hier soir. C'était passionnant.
+Les acteurs sont bons ?
+Excellents. Je te le recommande !
+#48|Faire une réclamation|achats|🧾
+Il y a un problème.|
+Ça ne marche pas.|
+le reçu|🧾
+Je voudrais être remboursé.|
+Ce n'est pas ce que j'ai commandé.|
+Je voudrais parler au responsable.|
+échanger|
+Merci pour votre compréhension.|
+-
+Bonjour, cet appareil ne marche pas.
+Vous avez le reçu ?
+Oui, le voici. Je voudrais être remboursée.
+Nous pouvons l'échanger ou vous rembourser.
+#49|Souvenirs et projets|recit|🌟
+Quand j'étais enfant, j'habitais à la campagne.|
+Je me souviens de mon école.|🏫
+J'ai toujours rêvé de voyager.|
+dans cinq ans|
+avant|
+après|
+J'habite ici depuis trois ans.|
+Mon objectif est de parler couramment.|🎯
+-
+Où as-tu grandi ?
+Dans un petit village. Et toi ?
+En ville. Je rêvais de devenir pilote.
+Et dans cinq ans, où seras-tu ?
+#50|Parler comme les gens du pays|expressions|🗣️

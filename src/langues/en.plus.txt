@@ -1,0 +1,216 @@
+@L
+@G
+>3|Être : to be
+Le verbe « to be » change avec la personne : I am, you are, he is, she is, it is, we are, they are. À l'oral, on contracte presque toujours.
+=I'm tired.|Je suis fatigué.
+=She's French.|Elle est française.
+=They're from Paris.|Ils viennent de Paris.
+?I ___ tired.|am|is|are|Je suis fatigué.
+?She ___ French.|is|are|am|Elle est française.
+?They ___ ill.|are|is|am|Ils sont malades.
+>5|A, an, the
+« A » devient « an » devant un son de voyelle. « The » ne change jamais : ni masculin, ni féminin, ni pluriel.
+=a coffee|un café
+=an apple|une pomme
+=the shoes|les chaussures
+?I'm eating ___ apple.|an|a|the an|Je mange une pomme.
+?I'd like ___ coffee.|a|an|one the|Je voudrais un café.
+?___ car is red.|The|A the|An|La voiture est rouge.
+>6|La possession avec 's
+On nomme d'abord la personne, puis 's, puis ce qu'elle possède. « His » s'emploie quand c'est à lui, « her » quand c'est à elle, sans regarder le genre de l'objet.
+=my brother's car|la voiture de mon frère
+=his mother|sa mère (à lui)
+=her mother|sa mère (à elle)
+?What's your ___ name?|brother's|brothers|of brother|Comment s'appelle ton frère ?
+?Lena loves ___ family.|her|his|she|Lena aime sa famille.
+>8|Habitude ou en ce moment
+« I eat » décrit une habitude. « I'm eating » décrit ce qui se passe maintenant. En français, on dit « je mange » dans les deux cas.
+=I drink coffee every day.|Je bois du café tous les jours.
+=I'm drinking a coffee.|Je suis en train de boire un café.
+?Look! It ___.|is raining|rains|rain|Regarde ! Il pleut.
+?I ___ to work every day.|go|am going|goes|Je vais au travail tous les jours.
+>10|Questions et négations avec do
+On ajoute « do » (ou « does » avec he, she, it) pour poser une question, et « don't » ou « doesn't » pour dire non.
+=Do you speak French?|Vous parlez français ?
+=I don't know.|Je ne sais pas.
+=She doesn't eat meat.|Elle ne mange pas de viande.
+?___ you speak English?|Do|Are|Does|Tu parles anglais ?
+?She ___ understand.|doesn't|don't|isn't|Elle ne comprend pas.
+?I ___ eat cheese.|don't|doesn't|am not|Je ne mange pas de fromage.
+>16|This, that et le pluriel
+« This » montre ce qui est près, « that » ce qui est loin. Au pluriel, ils deviennent « these » et « those ». Le pluriel se marque par -s, sauf exceptions : children, feet, men, women.
+=this bag|ce sac-ci
+=those shoes|ces chaussures-là
+=two children|deux enfants
+?___ shoes are nice.|These|This|That|Ces chaussures sont jolies.
+?I have two ___.|children|childs|childrens|J'ai deux enfants.
+>20|L'âge, la faim, la soif : avec to be
+Là où le français dit « avoir », l'anglais dit souvent « être » : I am thirty, I am hungry, I am cold.
+=I'm thirty.|J'ai trente ans.
+=I'm hungry.|J'ai faim.
+=You're right.|Tu as raison.
+?I ___ thirty years old.|am|have|do|J'ai trente ans.
+?How old ___ you?|are|have|do|Quel âge as-tu ?
+>31|Raconter au passé
+Le passé simple se forme avec -ed (worked), mais beaucoup de verbes courants sont irréguliers : go, went ; eat, ate ; have, had. La question se fait avec « did ».
+=I worked yesterday.|J'ai travaillé hier.
+=We went to the beach.|Nous sommes allés à la plage.
+=Did you like it?|Ça t'a plu ?
+?Yesterday I ___ to the beach.|went|go|goed|Hier, je suis allé à la plage.
+?What ___ you do yesterday?|did|do|were|Qu'est-ce que tu as fait hier ?
+?We ___ at a restaurant last night.|ate|eated|eat|Nous avons mangé au restaurant hier soir.
+>32|Parler du futur
+« Going to » annonce un projet déjà décidé. « Will » sert pour une décision prise sur le moment ou une prévision.
+=I'm going to visit my mother.|Je vais rendre visite à ma mère.
+=I'll call you back.|Je te rappelle.
+?I'm ___ visit my mother.|going to|will|go to|Je vais rendre visite à ma mère.
+?Wait, I ___ help you.|will|am|going to|Attends, je vais t'aider.
+>37|Comparer
+Un adjectif court prend -er et « than » : faster than. Un adjectif long prend « more » : more expensive than. Good devient better, bad devient worse.
+=faster than|plus rapide que
+=more expensive than|plus cher que
+=the best|le meilleur
+?The train is ___ than the bus.|faster|more fast|fastest|Le train est plus rapide que le bus.
+?This hotel is ___ expensive.|more|most|much more than|Cet hôtel est plus cher.
+?It's the ___ restaurant in town.|best|better|good|C'est le meilleur restaurant de la ville.
+>42|Les phrases avec if
+Pour une situation imaginaire : if + passé, puis « would ». Pour une situation possible : if + présent, puis « will ».
+=If I had time, I would travel.|Si j'avais le temps, je voyagerais.
+=If it rains, we'll stay at home.|S'il pleut, nous resterons à la maison.
+?If I ___ time, I would travel more.|had|have|would have|Si j'avais le temps, je voyagerais plus.
+?If it rains, we ___ at home.|will stay|would stay|stayed|S'il pleut, nous resterons à la maison.
+>49|Le present perfect : for et since
+Quand une situation a commencé dans le passé et dure encore, on emploie « have » + participe. « For » donne une durée, « since » un point de départ.
+=I've lived here for three years.|J'habite ici depuis trois ans.
+=I've lived here since 2020.|J'habite ici depuis 2020.
+?I've lived here ___ three years.|for|since|during|J'habite ici depuis trois ans.
+?I've known her ___ 2015.|since|for|from|Je la connais depuis 2015.
+@V
+:T|Base|Présent (he, she)|Passé|Participe
+be|être|is|was|been
+have|avoir|has|had|had
+do|faire|does|did|done
+go|aller|goes|went|gone
+come|venir|comes|came|come
+see|voir|sees|saw|seen
+take|prendre|takes|took|taken
+speak|parler|speaks|spoke|spoken
+eat|manger|eats|ate|eaten
+write|écrire|writes|wrote|written
+@R
+>
+Hello! What can I get you?|I'd like a coffee, please.|A tea, please.
+With milk?|Yes, please.|No thank you, without milk.
+Would you like something to eat?|Yes, a croissant.|No thank you, that's all.
+For here or to take away?|For here.|To take away.
+That's four euros.|Here you are. Thank you!|Can I pay by card?
+Thank you, have a nice day!
+>
+Hi! What's your name?|My name is Lena.|I'm Lena.
+Nice to meet you! Where are you from?|I'm from France.|I'm from Paris.
+What do you do for a living?|I work in an office.|I'm a student.
+And what do you like doing?|I like reading and cooking.|I like music.
+Shall we have a coffee tomorrow?|With pleasure!|Sorry, I can't.
+Great, see you soon!
+>
+Good evening and welcome! Do you have a reservation?|Yes, I have a reservation.|No, do you have a free room?
+For how many nights?|For two nights.|Just one night.
+A double bed or two beds?|A double bed, please.|Two beds, please.
+Do you have any questions?|What time is breakfast?|Is there wifi?
+Here is your key. Room twelve.|Thank you, have a good evening!|Thank you. Where is the lift?
+Have a nice stay!
+>
+Hello, can I help you?|I'd like a ticket to Berlin.|What time does the next train leave?
+For when?|For tomorrow morning.|For today.
+Single or return?|A single, please.|A return, please.
+That's thirty euros. How would you like to pay?|By card.|In cash.
+Here is your ticket. Anything else?|Which platform does the train leave from?|No, that's all, thank you.
+Have a good trip!
+>
+Hello. What's wrong?|I have a headache.|I don't feel well.
+Since when?|Since yesterday.|For three days.
+Do you have a fever?|Yes, a little.|No, I don't think so.
+Are you allergic to any medicine?|No, I'm not.|Yes, to penicillin.
+Get some rest and drink plenty of water.|Thank you, doctor.|When should I come back?
+Get well soon!
+>
+Hello. Tell me about yourself.|I have five years of experience.|I'm an engineer and I like learning.
+Why do you want to work here?|I'm very interested in your company.|I'm looking for a new challenge.
+What are your strengths?|I'm organised and patient.|I work well in a team.
+When can you start?|Next month.|Right away.
+Do you have any questions?|How many days of holiday are there?|What does a working day look like?
+Thank you, we'll call you back.
+@H
+>The café cat
+Every morning, Lena drinks a coffee in the same place.
+One day, she sees a little black cat under her table.
+"Hello, you! Are you hungry?" she asks.
+She gives it a little milk.
+The next day, the cat is there again.
+The waiter smiles: "He's waiting for you."
+Now, Lena no longer drinks her coffee alone.
+And the cat finally has a name: Sugar.
+>The blue suitcase
+Alex arrives at Lisbon airport, very tired.
+He takes a blue suitcase and goes to the hotel.
+In the room, he opens the suitcase: it is full of books!
+It isn't his suitcase.
+He finds a phone number and calls.
+"I have your clothes, and you have my books," says a woman, laughing.
+They meet in a café and talk for three hours.
+Since that day, Alex has never travelled alone again.
+>The letter under the door
+When Nina moved into her new flat, she found a letter under the door.
+"Welcome! If you need anything, knock at number seven."
+Nina was shy, so she waited two weeks.
+One evening, there was no more electricity in the building.
+She took a candle and knocked at number seven.
+An old man opened the door: "At last! I've already made the tea."
+They talked about their travels until midnight.
+The next day, Nina wrote a letter for the next neighbour.
+@E
+>Les sons qui piègent|th, h et voyelles longues
+Aujourd'hui, on s'attaque aux sons anglais qui n'existent pas en français. Répète à voix haute après chaque mot.
+Le « th » doux de merci : la langue entre les dents, et on souffle.
+=thank you|merci
+Le « th » sonore, comme un z avec la langue entre les dents.
+=the mother|la mère
+Le « h » se prononce vraiment, comme un petit souffle sur une vitre.
+=The hotel is here.|L'hôtel est ici.
+Attention aux voyelles longues et courtes. Écoute la différence entre « bateau » et « mouton ».
+=ship, sheep|navire, mouton
+Dernier piège : le mot « comfortable » s'écrit avec quatre syllabes, mais on en dit souvent trois.
+=This chair is comfortable.|Cette chaise est confortable.
+>Les faux amis|Ces mots qui ressemblent au français
+Certains mots anglais ont l'air français. Ne te laisse pas avoir !
+« Actually » ne veut pas dire actuellement, mais « en fait ».
+=Actually, I'm French.|En fait, je suis français.
+« Library » n'est pas une librairie, c'est une bibliothèque.
+=The library is closed today.|La bibliothèque est fermée aujourd'hui.
+« Sensible » veut dire raisonnable. Pour sensible, on dit « sensitive ».
+=That's a sensible idea.|C'est une idée raisonnable.
+« Eventually » veut dire « finalement », pas éventuellement.
+=Eventually, she found her key.|Finalement, elle a trouvé sa clé.
+Et « to attend » veut dire assister à, pas attendre.
+=I attended the meeting.|J'ai assisté à la réunion.
+>Rester poli|Les petites phrases qui changent tout
+En anglais, la politesse passe par de petites formules. En voici cinq à garder sous la main.
+Pour demander quelque chose, commence par « could I ».
+=Could I have some water, please?|Pourrais-je avoir de l'eau, s'il vous plaît ?
+Pour demander un service.
+=Would you mind opening the window?|Cela vous dérangerait d'ouvrir la fenêtre ?
+« Sorry » sert à s'excuser, mais aussi à faire répéter.
+=Sorry? Could you say that again?|Pardon ? Vous pouvez répéter ?
+Pour refuser sans vexer, on commence par « I'm afraid ».
+=I'm afraid I can't come.|Je crains de ne pas pouvoir venir.
+Et pour finir sur une bonne note.
+=Thanks for your help, I really appreciate it.|Merci pour ton aide, j'apprécie vraiment.
+@C
+>☕|« How are you? » n'est pas une vraie question
+Dans un magasin ou un couloir, « How are you? » est surtout un bonjour. On répond « Good, thanks, and you? » et on continue. Raconter sa journée en détail surprendrait la personne.
+>🚌|La file d'attente, c'est sacré
+Au Royaume-Uni, on fait la queue avec sérieux, même à deux personnes à un arrêt de bus. Passer devant quelqu'un est très mal vu. En cas de doute, demande « Are you in the queue? ».
+>💵|Le pourboire aux États-Unis
+Dans les restaurants américains, le service n'est généralement pas compris. Il est d'usage de laisser autour de 15 à 20 % de la note, car le pourboire fait partie du revenu des serveurs.
+>🇬🇧|Un même mot, deux anglais
+Un appartement se dit « flat » à Londres et « apartment » à New York. Le métro devient « tube » ou « subway », les vacances « holiday » ou « vacation ». Les deux sont corrects : choisis ton accent dans les réglages et reste cohérent.

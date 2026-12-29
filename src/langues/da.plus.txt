@@ -1,0 +1,210 @@
+@L æ ø å é
+@G
+>2|Un seul verbe pour tout le monde
+Le verbe danois ne change pas avec la personne : jeg er, du er, vi er. Le présent finit presque toujours par -r.
+=Jeg er træt.|Je suis fatigué.
+=Vi bor i Paris.|Nous habitons à Paris.
+=Hun hedder Lena.|Elle s'appelle Lena.
+?Jeg ___ træt.|er|hedder|være|Je suis fatigué.
+?Vi ___ i Paris.|bor|bo|boet|Nous habitons à Paris.
+>6|En ou et
+Chaque nom prend « en » (environ trois noms sur quatre) ou « et ». Apprends le nom avec son article.
+=en bil, et hus|une voiture, une maison
+=en søster, et barn|une sœur, un enfant
+?___ hus|et|en|den|une maison
+?___ bil|en|et|det|une voiture
+?___ æble|et|en|den|une pomme
+>9|L'article collé à la fin
+« Le » ou « la » se colle au bout du mot : en bil, bilen ; et hus, huset.
+=nøglen|la clé
+=huset|la maison
+=Toget kører nu.|Le train part maintenant.
+?Hvor er ___?|bilen|en bil|bilet|Où est la voiture ?
+?___ er stort.|Huset|Husen|Et huset|La maison est grande.
+>7|L'adjectif s'accorde
+Avec un nom en « et », l'adjectif prend un -t. Au pluriel, il prend un -e.
+=en grøn bil|une voiture verte
+=et grønt hus|une maison verte
+=grønne huse|des maisons vertes
+?et ___ hus|stort|stor|store|une grande maison
+?en ___ bil|rød|rødt|røde|une voiture rouge
+>10|Dire non avec ikke
+« Ikke » se place juste après le verbe conjugué.
+=Jeg forstår ikke.|Je ne comprends pas.
+=Jeg spiser ikke ost.|Je ne mange pas de fromage.
+?Jeg forstår ___.|ikke|ingen|nej|Je ne comprends pas.
+?Jeg ___ ost.|spiser ikke|ikke spiser|er ikke|Je ne mange pas de fromage.
+>12|Le verbe en deuxième position
+Si la phrase commence par un autre mot que le sujet, le sujet passe après le verbe.
+=I dag er det fredag.|Aujourd'hui, c'est vendredi.
+=I morgen arbejder jeg.|Demain, je travaille.
+?I morgen ___ til Aarhus.|tager jeg|jeg tager|tage jeg|Demain, je vais à Aarhus.
+?I dag ___ hjemme.|er jeg|jeg er|er|Aujourd'hui, je suis à la maison.
+>19|Kan lide : aimer bien
+« Aimer bien » se dit « kunne lide ». Devant un verbe, on ajoute « at ». On glisse souvent « godt » au milieu.
+=Jeg kan godt lide musik.|J'aime bien la musique.
+=Jeg kan lide at læse.|J'aime lire.
+?Jeg kan lide ___ læse.|at|og|for|J'aime lire.
+?Jeg ___ godt lide kaffe.|kan|er|har|J'aime bien le café.
+>31|Raconter au passé
+Le passé simple finit souvent par -ede ou -te : arbejdede, spiste. Des verbes courants sont irréguliers : var, gik, tog, gjorde.
+=Jeg arbejdede i går.|J'ai travaillé hier.
+=Vi spiste på restaurant.|Nous avons mangé au restaurant.
+?I går ___ jeg hele dagen.|arbejdede|arbejder|arbejde|Hier, j'ai travaillé toute la journée.
+?Hvad ___ du i går?|lavede|laver|lave|Qu'est-ce que tu as fait hier ?
+?Det ___ fantastisk!|var|er|være|C'était super !
+>32|Parler du futur
+« Skal » + infinitif annonce un projet. Pour une prévision, on emploie souvent « vil » ou le présent.
+=Jeg skal rejse til Italien.|Je vais voyager en Italie.
+=Vi skal i biografen i aften.|Nous allons au cinéma ce soir.
+?Jeg ___ besøge min mor.|skal|er|har|Je vais rendre visite à ma mère.
+?Hvad skal du ___ i morgen?|lave|laver|lavede|Que vas-tu faire demain ?
+>37|Comparer
+On ajoute -ere, puis « end ». God devient bedre, dårlig devient værre.
+=hurtigere end|plus rapide que
+=lige så høj som mig|aussi grand que moi
+?Toget er ___ end bussen.|hurtigere|hurtig|hurtigst|Le train est plus rapide que le bus.
+?Hun er lige så høj ___ mig.|som|end|at|Elle est aussi grande que moi.
+>49|Har + participe
+Pour une action qui compte encore aujourd'hui, on emploie « har » + participe : har boet, har spist.
+=Jeg har boet her i tre år.|J'habite ici depuis trois ans.
+=Har du spist?|Tu as mangé ?
+?Jeg har ___ her i tre år.|boet|boede|bor|J'habite ici depuis trois ans.
+?Har du ___ den nye film?|set|så|ser|Tu as vu le nouveau film ?
+>42|Ville : souhait et hypothèse
+« Vil gerne » sert à demander poliment. « Ville » + infinitif exprime le conditionnel.
+=Jeg vil gerne have en kaffe.|Je voudrais un café.
+=Hvis jeg havde tid, ville jeg rejse.|Si j'avais le temps, je voyagerais.
+?Jeg vil ___ have en kaffe.|gerne|meget|ofte|Je voudrais un café.
+?Hvis jeg ___ tid, ville jeg rejse mere.|havde|har|have|Si j'avais le temps, je voyagerais plus.
+@V
+:T|Infinitif|Présent|Passé|Après har
+være|être|er|var|været
+have|avoir|har|havde|haft
+gå|aller à pied, marcher|går|gik|gået
+tage|prendre, aller|tager|tog|taget
+gøre|faire|gør|gjorde|gjort
+komme|venir|kommer|kom|kommet
+spise|manger|spiser|spiste|spist
+drikke|boire|drikker|drak|drukket
+tale|parler|taler|talte|talt
+skrive|écrire|skriver|skrev|skrevet
+se|voir|ser|så|set
+købe|acheter|køber|købte|købt
+@R
+>
+Goddag! Hvad skulle det være?|Jeg vil gerne have en kaffe, tak.|En te, tak.
+Med mælk?|Ja tak.|Nej tak, uden mælk.
+Vil du have noget at spise?|Ja, en croissant.|Nej tak, det er det hele.
+Skal det spises her eller tages med?|Her, tak.|Jeg tager det med.
+Det bliver fire euro.|Værsgo. Tak!|Kan jeg betale med kort?
+Tak, hav en god dag!
+>
+Hej! Hvad hedder du?|Jeg hedder Lena.|Jeg er Lena.
+Hyggeligt at møde dig! Hvor kommer du fra?|Jeg kommer fra Frankrig.|Jeg er fra Paris.
+Hvad arbejder du med?|Jeg arbejder på et kontor.|Jeg er studerende.
+Og hvad kan du lide at lave?|Jeg kan lide at læse og lave mad.|Jeg kan lide musik.
+Skal vi drikke en kaffe i morgen?|Meget gerne!|Beklager, jeg kan ikke.
+Super, vi ses snart!
+>
+Godaften og velkommen! Har du en reservation?|Ja, jeg har en reservation.|Nej, har I et ledigt værelse?
+Til hvor mange nætter?|Til to nætter.|Kun en nat.
+En dobbeltseng eller to senge?|En dobbeltseng, tak.|To senge, tak.
+Har du nogen spørgsmål?|Hvornår er der morgenmad?|Er der wifi?
+Her er din nøgle. Værelse tolv.|Tak, hav en god aften!|Tak. Hvor er elevatoren?
+Godt ophold!
+>
+Goddag, kan jeg hjælpe dig?|Jeg vil gerne have en billet til Berlin.|Hvornår kører det næste tog?
+Til hvornår?|Til i morgen tidlig.|Til i dag.
+Enkelt eller retur?|Enkelt, tak.|Retur, tak.
+Det bliver tredive euro. Hvordan vil du betale?|Med kort.|Kontant.
+Her er din billet. Ellers andet?|Fra hvilket spor kører toget?|Nej, det er det hele, tak.
+God rejse!
+>
+Goddag. Hvad er der galt?|Jeg har ondt i hovedet.|Jeg har det ikke godt.
+Siden hvornår?|Siden i går.|I tre dage.
+Har du feber?|Ja, lidt.|Nej, det tror jeg ikke.
+Er du allergisk over for noget medicin?|Nej, ikke noget.|Ja, over for penicillin.
+Hvil dig, og drik meget vand.|Tak, doktor.|Hvornår skal jeg komme igen?
+God bedring!
+>
+Goddag. Fortæl mig lidt om dig selv.|Jeg har fem års erfaring.|Jeg er ingeniør og kan lide at lære.
+Hvorfor vil du gerne arbejde her?|Jeres firma interesserer mig meget.|Jeg søger en ny udfordring.
+Hvad er dine styrker?|Jeg er organiseret og tålmodig.|Jeg arbejder godt i et team.
+Hvornår kan du begynde?|Næste måned.|Med det samme.
+Har du nogen spørgsmål?|Hvor mange feriedage er der?|Hvordan ser en arbejdsdag ud?
+Tak, vi ringer til dig.
+@H
+>Katten på caféen
+Hver morgen drikker Lena en kaffe det samme sted.
+En dag ser hun en lille sort kat under sit bord.
+"Hej med dig! Er du sulten?" spørger hun.
+Hun giver den lidt mælk.
+Næste dag er katten der igen.
+Tjeneren smiler: "Den venter på dig."
+Nu drikker Lena ikke længere sin kaffe alene.
+Og katten har endelig et navn: Sukker.
+>Den blå kuffert
+Alex kommer til lufthavnen i Lissabon og er meget træt.
+Han tager en blå kuffert og kører til hotellet.
+På værelset åbner han kufferten: den er fuld af bøger!
+Det er ikke hans kuffert.
+Han finder et telefonnummer og ringer op.
+"Jeg har dit tøj, og du har mine bøger," siger en kvinde og griner.
+De mødes på en café og taler sammen i tre timer.
+Siden den dag rejser Alex aldrig mere alene.
+>Brevet under døren
+Da Nina flyttede ind i sin nye lejlighed, fandt hun et brev under døren.
+"Velkommen! Hvis du har brug for noget, så bank på nummer syv."
+Nina var genert, så hun ventede i to uger.
+En aften var der ikke længere strøm i bygningen.
+Hun tog et stearinlys og bankede på nummer syv.
+En gammel mand åbnede: "Endelig! Jeg har allerede lavet te."
+De talte om deres rejser til midnat.
+Næste dag skrev Nina et brev til den næste nabo.
+@E
+>Les sons du danois|d doux, ø et consonnes avalées
+Le danois écrit ressemble au norvégien, mais à l'oral, les Danois avalent la moitié des lettres. Écoute bien avant de répéter.
+Le « d » doux, entre deux voyelles, ressemble à un « l » avec la langue en bas.
+=mad, gade|nourriture, rue
+Le « ø » se prononce comme « eu ».
+=grøn, søster|vert, sœur
+Le « r » vient de la gorge, presque comme en français. Une bonne nouvelle !
+=rød, regn|rouge, pluie
+Beaucoup de « g » disparaissent.
+=Jeg siger det.|Je le dis.
+Et la phrase célèbre que les Danois font dire à tous les visiteurs.
+=rødgrød med fløde|gelée de fruits rouges à la crème
+>Hygge|Le confort à la danoise
+« Hygge » désigne un moment chaleureux : des bougies, un gâteau, des amis et aucun téléphone.
+Pour dire que c'est agréable.
+=Hvor er det hyggeligt!|Comme c'est chaleureux !
+Pour inviter simplement.
+=Vil du have en kop kaffe?|Tu veux une tasse de café ?
+Pour trinquer, en se regardant dans les yeux.
+=Skål!|Santé !
+Pour souhaiter une bonne soirée.
+=Hyg dig!|Passe un bon moment !
+Et pour remercier en partant.
+=Tak for i aften!|Merci pour ce soir !
+>Tak sous toutes ses formes|Comment dire s'il vous plaît
+Le danois n'a pas vraiment de mot pour « s'il vous plaît ». On s'en sort avec « tak » et « gerne ».
+Pour commander.
+=En kaffe, tak.|Un café, s'il vous plaît.
+Pour demander un service.
+=Vil du være sød at hjælpe mig?|Tu serais gentil de m'aider ?
+Pour remercier beaucoup.
+=Tusind tak!|Mille mercis !
+Pour remercier après le repas.
+=Tak for mad!|Merci pour le repas !
+Et la réponse.
+=Velbekomme!|De rien, bon appétit !
+@C
+>🚲|Copenhague à vélo
+À Copenhague, le vélo est souvent plus rapide que la voiture. Les pistes sont larges et séparées. Lève la main avant de t'arrêter, et ne marche jamais sur la piste.
+>🔢|Des nombres surprenants
+Cinquante se dit « halvtreds », une vieille façon de compter par vingtaines : deux fois et demie vingt. Même les autres Scandinaves s'y perdent.
+>🥪|Le smørrebrød
+C'est une tranche de pain de seigle garnie de hareng, d'œuf, de crevettes ou de rosbif. On la mange avec un couteau et une fourchette, et on commence par le hareng.
+>🎂|Des drapeaux pour les anniversaires
+Le drapeau danois décore les gâteaux, les tables et les jardins les jours d'anniversaire. Ce n'est pas un geste politique, c'est la fête.

@@ -1,0 +1,210 @@
+@L ą ć ę ł ń ó ś ź ż
+@G
+>2|Se passer du pronom
+La terminaison du verbe indique la personne : « mówię » veut déjà dire « je parle ». On n'ajoute « ja » ou « ty » que pour insister.
+=Mówię po polsku.|Je parle polonais.
+=Mieszkasz w Warszawie?|Tu habites à Varsovie ?
+=Jestem z Francji.|Je suis de France.
+?___ w Paryżu.|Mieszkam|Mieszkasz|Mieszka|J'habite à Paris.
+?___ po francusku?|Mówisz|Mówię|Mówimy|Tu parles français ?
+>3|Pan, pani : vouvoyer
+Pour vouvoyer, on dit « pan » à un homme et « pani » à une femme, avec le verbe à la troisième personne, comme « monsieur désire-t-il... ».
+=Czy pan mówi po francusku?|Vous parlez français, monsieur ?
+=Jak się pani ma?|Comment allez-vous, madame ?
+?Czy pani ___ po francusku?|mówi|mówisz|mówię|Vous parlez français, madame ?
+?Gdzie pan ___?|mieszka|mieszkasz|mieszkam|Où habitez-vous, monsieur ?
+>6|Trois genres, et pas d'article
+Le polonais n'a ni « le » ni « un ». Le genre se lit à la fin du mot : consonne au masculin (dom), -a au féminin (kawa), -o ou -e au neutre (okno).
+=dobry dom|une bonne maison
+=dobra kawa|un bon café
+=dobre piwo|une bonne bière
+?To jest ___ kawa.|dobra|dobry|dobre|C'est un bon café.
+?To jest ___ dom.|duży|duża|duże|C'est une grande maison.
+?To jest ___ okno.|małe|mały|mała|C'est une petite fenêtre.
+>8|L'accusatif : l'objet du verbe
+Le complément change de terminaison. Au féminin, -a devient -ę : kawa, « poproszę kawę ». Le masculin inanimé et le neutre ne bougent pas.
+=Piję kawę.|Je bois un café.
+=Jem jabłko.|Je mange une pomme.
+=Mam brata.|J'ai un frère.
+?Poproszę ___.|kawę|kawa|kawy|Un café, s'il vous plaît.
+?Czytam ___.|książkę|książka|książki|Je lis un livre.
+>8|La négation et le génitif
+« Nie » se place devant le verbe, et l'objet passe alors au génitif : mam czas, nie mam czasu.
+=Nie rozumiem.|Je ne comprends pas.
+=Nie jem mięsa.|Je ne mange pas de viande.
+=Nie mam czasu.|Je n'ai pas le temps.
+?Nie jem ___.|mięsa|mięso|mięsem|Je ne mange pas de viande.
+?Nie mam ___.|czasu|czas|czasem|Je n'ai pas le temps.
+>9|Dire où : le locatif
+Après « w », « na », « przy » pour situer, le nom change : stół, « na stole » ; Kraków, « w Krakowie ».
+=Klucz jest na stole.|La clé est sur la table.
+=Mieszkam w Paryżu.|J'habite à Paris.
+?Klucz jest na ___.|stole|stół|stołu|La clé est sur la table.
+?Pracuję w ___.|szkole|szkoła|szkołę|Je travaille dans une école.
+>10|Poser une question avec czy
+« Czy » ouvre une question fermée, comme « est-ce que ». À l'oral, on peut s'en passer et monter la voix.
+=Czy to daleko?|Est-ce que c'est loin ?
+=Czy jest balkon?|Il y a un balcon ?
+?___ to jest daleko?|Czy|Co|Kto|Est-ce que c'est loin ?
+?___ to kosztuje?|Ile|Czy|Gdzie|Combien ça coûte ?
+>5|Bez, do, z : le génitif après les prépositions
+Après « bez » (sans), « do » (à, jusqu'à), « z » (de) et « dla » (pour), le nom se met au génitif.
+=bez cukru|sans sucre
+=bilet do Berlina|un billet pour Berlin
+=Jestem z Francji.|Je viens de France.
+?kawa bez ___|cukru|cukier|cukrem|un café sans sucre
+?bilet do ___|Berlina|Berlin|Berlinie|un billet pour Berlin
+>31|Le passé dépend de qui parle
+Un homme dit « byłem », une femme dit « byłam ». La terminaison indique la personne et le genre.
+=Pracowałem wczoraj.|J'ai travaillé hier. (dit un homme)
+=Pracowałam wczoraj.|J'ai travaillé hier. (dit une femme)
+=Było super!|C'était super !
+?Lena: Wczoraj ___ cały dzień.|pracowałam|pracowałem|pracował|Lena : Hier, j'ai travaillé toute la journée.
+?Alex: ___ na plaży.|Byłem|Byłam|Była|Alex : J'étais à la plage.
+>32|Deux verbes pour un seul sens
+La plupart des verbes vont par deux : l'imperfectif pour l'action qui dure ou se répète (robić), le perfectif pour l'action achevée (zrobić). Le futur du perfectif se conjugue directement.
+=Będę czytać.|Je vais lire (un moment).
+=Przeczytam książkę.|Je lirai le livre (jusqu'au bout).
+?Jutro ___ mamę.|odwiedzę|odwiedziłem|odwiedzić|Demain, je rendrai visite à maman.
+?Co będziesz ___ jutro?|robić|zrobić|robisz|Que vas-tu faire demain ?
+>37|Comparer
+On ajoute -szy ou -ejszy, puis « niż ». Dobry devient lepszy, zły devient gorszy.
+=szybszy niż autobus|plus rapide que le bus
+=najlepszy|le meilleur
+?Pociąg jest ___ niż autobus.|szybszy|szybki|najszybszy|Le train est plus rapide que le bus.
+?To ___ restauracja w mieście.|najlepsza|lepsza|dobra|C'est le meilleur restaurant de la ville.
+>42|By : le conditionnel
+Une petite particule « by » donne le conditionnel : chciałbym (un homme), chciałabym (une femme). Pour l'imaginaire, on commence par « gdyby ».
+=Chciałbym kawę.|Je voudrais un café. (dit un homme)
+=Gdybym miał czas...|Si j'avais le temps...
+?Lena: ___ otworzyć konto.|Chciałabym|Chciałbym|Chciała|Lena : Je voudrais ouvrir un compte.
+?___ miał czas, podróżowałbym.|Gdybym|Jeśli|Kiedy|Si j'avais le temps, je voyagerais.
+@V
+:P|ja|ty|on, ona, pan, pani|my|wy|oni, one
+być|être|jestem|jesteś|jest|jesteśmy|jesteście|są
+mieć|avoir|mam|masz|ma|mamy|macie|mają
+iść|aller à pied|idę|idziesz|idzie|idziemy|idziecie|idą
+jechać|aller en véhicule|jadę|jedziesz|jedzie|jedziemy|jedziecie|jadą
+robić|faire|robię|robisz|robi|robimy|robicie|robią
+mówić|parler|mówię|mówisz|mówi|mówimy|mówicie|mówią
+jeść|manger|jem|jesz|je|jemy|jecie|jedzą
+chcieć|vouloir|chcę|chcesz|chce|chcemy|chcecie|chcą
+móc|pouvoir|mogę|możesz|może|możemy|możecie|mogą
+wiedzieć|savoir|wiem|wiesz|wie|wiemy|wiecie|wiedzą
+@R
+>
+Dzień dobry! Co podać?|Poproszę kawę.|Herbatę, proszę.
+Z mlekiem?|Tak, poproszę.|Nie, dziękuję, bez mleka.
+Czy chce pani coś zjeść?|Tak, rogalika.|Nie, dziękuję, to wszystko.
+Na miejscu czy na wynos?|Na miejscu.|Na wynos.
+To będzie cztery euro.|Proszę. Dziękuję!|Czy mogę zapłacić kartą?
+Dziękuję, miłego dnia!
+>
+Cześć! Jak masz na imię?|Mam na imię Lena.|Jestem Lena.
+Miło mi! Skąd jesteś?|Jestem z Francji.|Jestem z Paryża.
+Czym się zajmujesz?|Pracuję w biurze.|Jestem studentką.
+A co lubisz robić?|Lubię czytać i gotować.|Lubię muzykę.
+Pójdziemy jutro na kawę?|Z przyjemnością!|Przykro mi, nie mogę.
+Super, do zobaczenia!
+>
+Dobry wieczór, witamy! Czy ma pani rezerwację?|Tak, mam rezerwację.|Nie, czy jest wolny pokój?
+Na ile nocy?|Na dwie noce.|Tylko na jedną noc.
+Jedno duże łóżko czy dwa łóżka?|Jedno duże łóżko, proszę.|Dwa łóżka, proszę.
+Czy ma pani jakieś pytania?|O której jest śniadanie?|Czy jest wifi?
+Oto pani klucz. Pokój dwunasty.|Dziękuję, miłego wieczoru!|Dziękuję. Gdzie jest winda?
+Miłego pobytu!
+>
+Dzień dobry, w czym mogę pomóc?|Poproszę bilet do Berlina.|O której odjeżdża następny pociąg?
+Na kiedy?|Na jutro rano.|Na dzisiaj.
+W jedną stronę czy w obie strony?|W jedną stronę.|W obie strony.
+To będzie trzydzieści euro. Jak pani płaci?|Kartą.|Gotówką.
+Oto pani bilet. Coś jeszcze?|Z którego toru odjeżdża pociąg?|Nie, to wszystko, dziękuję.
+Szczęśliwej podróży!
+>
+Dzień dobry. Co pani dolega?|Boli mnie głowa.|Źle się czuję.
+Od kiedy?|Od wczoraj.|Od trzech dni.
+Czy ma pani gorączkę?|Tak, trochę.|Nie, chyba nie.
+Czy jest pani uczulona na jakiś lek?|Nie, na żaden.|Tak, na penicylinę.
+Proszę odpoczywać i pić dużo wody.|Dziękuję, panie doktorze.|Kiedy mam wrócić?
+Życzę zdrowia!
+>
+Dzień dobry. Proszę opowiedzieć o sobie.|Mam pięć lat doświadczenia.|Jestem inżynierem i lubię się uczyć.
+Dlaczego chce pan tu pracować?|Państwa firma bardzo mnie interesuje.|Szukam nowego wyzwania.
+Jakie są pana mocne strony?|Jestem zorganizowany i cierpliwy.|Dobrze pracuję w zespole.
+Kiedy może pan zacząć?|W przyszłym miesiącu.|Od zaraz.
+Czy ma pan jakieś pytania?|Ile jest dni urlopu?|Jak wygląda dzień pracy?
+Dziękuję, oddzwonimy.
+@H
+>Kot z kawiarni
+Każdego ranka Lena pije kawę w tym samym miejscu.
+Pewnego dnia widzi małego czarnego kota pod swoim stolikiem.
+„Cześć! Jesteś głodny?” pyta.
+Daje mu trochę mleka.
+Następnego dnia kot znowu tam jest.
+Kelner uśmiecha się: „On na panią czeka.”
+Teraz Lena nie pije już kawy sama.
+A kot ma w końcu imię: Cukier.
+>Niebieska walizka
+Alex przylatuje na lotnisko w Lizbonie, bardzo zmęczony.
+Bierze niebieską walizkę i jedzie do hotelu.
+W pokoju otwiera walizkę: jest pełna książek!
+To nie jest jego walizka.
+Znajduje numer telefonu i dzwoni.
+„Mam pana ubrania, a pan ma moje książki”, mówi kobieta ze śmiechem.
+Spotykają się w kawiarni i rozmawiają przez trzy godziny.
+Od tego dnia Alex już nigdy nie podróżuje sam.
+>List pod drzwiami
+Kiedy Nina wprowadziła się do nowego mieszkania, znalazła list pod drzwiami.
+„Witamy! Jeśli czegoś pani potrzebuje, proszę zapukać pod numer siedem.”
+Nina była nieśmiała, więc czekała dwa tygodnie.
+Pewnego wieczoru w budynku nie było prądu.
+Wzięła świecę i zapukała pod numer siedem.
+Otworzył starszy pan: „Nareszcie! Już przygotowałem herbatę.”
+Rozmawiali o swoich podróżach do północy.
+Następnego dnia Nina napisała list dla następnego sąsiada.
+@E
+>Les sons du polonais|ł, ś, cz et sz
+Le polonais fait peur à l'écrit, mais chaque lettre se lit toujours de la même façon.
+Le « ł » se prononce comme le « ou » de « oui ».
+=mały, było|petit, c'était
+« Cz » se dit « tch », et « sz » se dit « ch ».
+=cześć, proszę|salut, s'il vous plaît
+« W » se dit « v », et « j » se dit « y ».
+=woda, jajko|eau, œuf
+Les voyelles à queue sont nasales, comme en français.
+=ręka, mąż|main, mari
+L'accent tombe presque toujours sur l'avant-dernière syllabe.
+=dziękuję, herbata|merci, thé
+>Proszę, le mot à tout faire|Un mot, cinq sens
+S'il fallait apprendre un seul mot polonais, ce serait « proszę ».
+Il veut dire s'il vous plaît.
+=Kawę, proszę.|Un café, s'il vous plaît.
+Il veut dire tenez, voilà.
+=Proszę, oto bilet.|Tenez, voici le billet.
+Il veut dire de rien.
+=Dziękuję! Proszę!|Merci ! De rien !
+Au téléphone ou en question, il veut dire pardon.
+=Proszę?|Pardon ?
+Et devant un verbe, il donne une consigne polie.
+=Proszę usiąść.|Asseyez-vous, je vous prie.
+>À table en Pologne|Pierogi et compagnie
+La cuisine polonaise réchauffe. Voici de quoi commander.
+Les raviolis nationaux.
+=Poproszę pierogi.|Des pierogi, s'il vous plaît.
+Une soupe de betterave, claire et rouge.
+=barszcz czerwony|le bortsch rouge
+Pour souhaiter bon appétit.
+=Smacznego!|Bon appétit !
+Pour trinquer. Accroche-toi, c'est le mot que tout le monde veut apprendre.
+=Na zdrowie!|Santé !
+Et pour dire que c'était délicieux.
+=Było pyszne!|C'était délicieux !
+@C
+>🎄|Une assiette pour l'invité surprise
+Le soir de Noël, la Wigilia réunit la famille autour de douze plats sans viande. On laisse une place libre à table, pour un invité inattendu.
+>📛|La fête du prénom
+En Pologne, beaucoup d'adultes fêtent leur « imieniny », le jour de leur prénom au calendrier, parfois plus que leur anniversaire.
+>👞|Des chaussons pour tout le monde
+Chez quelqu'un, on enlève souvent ses chaussures et on te prête des chaussons, les « kapcie ». Offre des fleurs en nombre impair : un nombre pair est réservé aux enterrements.
+>🗣️|Se vouvoyer sans se tromper
+On passe au tutoiement quand la personne plus âgée le propose, souvent autour d'un verre. En attendant, « pan » et « pani » ne vexeront jamais personne.

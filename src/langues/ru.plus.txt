@@ -1,0 +1,208 @@
+@L
+@G
+>3|Pas de verbe être au présent
+On dit simplement « moi fatigué », « maison grande ». Le verbe « être » disparaît au présent.
+=Я устал.|Je suis fatigué.
+=Дом большой.|La maison est grande.
+=Он врач.|Il est médecin.
+?Я ___.|француз|французский|французы|Je suis français.
+?Дом ___.|большой|большая|большое|La maison est grande.
+>6|Trois genres, et pas d'article
+Le russe n'a ni « le » ni « un ». Le genre se lit à la fin du mot : consonne au masculin (дом), -а ou -я au féminin (машина), -о ou -е au neutre (окно).
+=новый дом|une nouvelle maison
+=новая машина|une nouvelle voiture
+=новое окно|une nouvelle fenêtre
+?Это ___ машина.|новая|новый|новое|C'est une nouvelle voiture.
+?Это ___ окно.|большое|большой|большая|C'est une grande fenêtre.
+>6|У меня есть : j'ai
+Pour dire « j'ai », le russe dit « chez moi il y a ». L'objet possédé est le sujet de la phrase.
+=У меня есть брат.|J'ai un frère.
+=У тебя есть вопрос?|Tu as une question ?
+=У вас есть чек?|Vous avez le reçu ?
+?У ___ есть брат.|меня|я|мне|J'ai un frère.
+?У ___ есть билет?|вас|вы|вам|Vous avez un billet ?
+>8|L'accusatif : l'objet du verbe
+Au féminin, -а devient -у : машина, « я вижу машину ». Le masculin inanimé et le neutre ne changent pas.
+=Я люблю музыку.|J'aime la musique.
+=Я ем яблоко.|Je mange une pomme.
+?Я читаю ___.|книгу|книга|книги|Je lis un livre.
+?Я люблю ___.|музыку|музыка|музыке|J'aime la musique.
+>9|Dire où : le prépositionnel
+Après « в » (dans) et « на » (sur), pour situer, la plupart des noms prennent -е : стол, « на столе ».
+=Ключ на столе.|La clé est sur la table.
+=Я живу в Париже.|J'habite à Paris.
+?Ключ на ___.|столе|стол|стола|La clé est sur la table.
+?Я живу в ___.|Москве|Москва|Москву|J'habite à Moscou.
+>10|Dire non avec не et нет
+« Не » se place devant le verbe. « Нет » veut dire non, et aussi « il n'y a pas », suivi du génitif.
+=Я не понимаю.|Je ne comprends pas.
+=Нет времени.|Il n'y a pas le temps.
+?Я ___ знаю.|не|нет|ни|Je ne sais pas.
+?У меня ___ времени.|нет|не|ни|Je n'ai pas le temps.
+>2|Conjuguer au présent
+Deux grandes familles : читать (я читаю, ты читаешь) et говорить (я говорю, ты говоришь). Avec « вы », la terminaison est -те.
+=Я говорю по-русски.|Je parle russe.
+=Вы говорите по-французски?|Vous parlez français ?
+?Ты ___ по-французски?|говоришь|говорю|говорит|Tu parles français ?
+?Я ___ в Париже.|живу|живёшь|живёт|J'habite à Paris.
+>19|Мне : ce qui m'arrive
+L'âge, le froid, l'envie et le plaisir se disent avec « мне », à moi.
+=Мне тридцать лет.|J'ai trente ans.
+=Мне холодно.|J'ai froid.
+=Мне нравится фильм.|Le film me plaît.
+?___ тридцать лет.|Мне|Я|Меня|J'ai trente ans.
+?___ нравится музыка?|Тебе|Ты|Тебя|La musique te plaît ?
+>31|Le passé dépend de qui parle
+Au passé, le verbe s'accorde en genre : -л pour un homme, -ла pour une femme, -ли au pluriel.
+=Я работал.|J'ai travaillé. (dit un homme)
+=Я работала.|J'ai travaillé. (dit une femme)
+=Мы работали.|Nous avons travaillé.
+?Лена: Вчера я ___ весь день.|работала|работал|работали|Lena : Hier, j'ai travaillé toute la journée.
+?Мы ___ в ресторане.|были|был|была|Nous étions au restaurant.
+>32|Deux verbes pour un seul sens
+La plupart des verbes vont par deux : l'imperfectif pour l'action qui dure ou se répète (делать), le perfectif pour l'action achevée (сделать). « Буду » + imperfectif forme un futur.
+=Я буду читать.|Je vais lire (un moment).
+=Я прочитаю книгу.|Je lirai le livre (jusqu'au bout).
+?Что ты ___ делать завтра?|будешь|будет|был|Que vas-tu faire demain ?
+?Я ___ вам завтра.|перезвоню|перезваниваю|перезвонил|Je vous rappellerai demain.
+>37|Comparer
+On ajoute -ее ou -е, puis « чем » : быстрее, чем. Хороший devient лучше, плохой devient хуже.
+=Поезд быстрее, чем автобус.|Le train est plus rapide que le bus.
+=лучше, хуже|mieux, pire
+?Поезд ___, чем автобус.|быстрее|быстро|быстрый|Le train est plus rapide que le bus.
+?Этот отель ___.|дешевле|дешёвый|дёшево|Cet hôtel est moins cher.
+>42|Бы : le conditionnel
+La particule « бы » + passé donne le conditionnel. Pour l'imaginaire, on commence par « если бы ».
+=Я хотел бы кофе.|Je voudrais un café. (dit un homme)
+=Если бы у меня было время...|Si j'avais le temps...
+?Я хотел ___ кофе.|бы|был|буду|Je voudrais un café.
+?___ бы у меня было время, я бы путешествовал.|Если|Когда|Что|Si j'avais le temps, je voyagerais.
+@V
+:P|я|ты|он, она|мы|вы|они
+говорить|parler|говорю|говоришь|говорит|говорим|говорите|говорят
+читать|lire|читаю|читаешь|читает|читаем|читаете|читают
+жить|vivre, habiter|живу|живёшь|живёт|живём|живёте|живут
+идти|aller à pied|иду|идёшь|идёт|идём|идёте|идут
+ехать|aller en véhicule|еду|едешь|едет|едем|едете|едут
+хотеть|vouloir|хочу|хочешь|хочет|хотим|хотите|хотят
+мочь|pouvoir|могу|можешь|может|можем|можете|могут
+есть|manger|ем|ешь|ест|едим|едите|едят
+любить|aimer|люблю|любишь|любит|любим|любите|любят
+знать|savoir|знаю|знаешь|знает|знаем|знаете|знают
+@R
+>
+Здравствуйте! Что вам принести?|Кофе, пожалуйста.|Чай, пожалуйста.
+С молоком?|Да, пожалуйста.|Нет, спасибо, без молока.
+Хотите что-нибудь поесть?|Да, круассан.|Нет, спасибо, это всё.
+Здесь или с собой?|Здесь.|С собой.
+С вас четыре евро.|Вот, пожалуйста. Спасибо!|Можно заплатить картой?
+Спасибо, хорошего дня!
+>
+Привет! Как тебя зовут?|Меня зовут Лена.|Я Лена.
+Очень приятно! Откуда ты?|Я из Франции.|Я из Парижа.
+Чем ты занимаешься?|Я работаю в офисе.|Я студентка.
+А что ты любишь делать?|Я люблю читать и готовить.|Я люблю музыку.
+Выпьем завтра кофе?|С удовольствием!|Извини, я не могу.
+Отлично, до скорого!
+>
+Добрый вечер, добро пожаловать! У вас есть бронь?|Да, у меня есть бронь.|Нет, у вас есть свободный номер?
+На сколько ночей?|На две ночи.|Только на одну ночь.
+Одна большая кровать или две кровати?|Одна большая кровать, пожалуйста.|Две кровати, пожалуйста.
+У вас есть вопросы?|Во сколько завтрак?|Есть вай-фай?
+Вот ваш ключ. Двенадцатый номер.|Спасибо, хорошего вечера!|Спасибо. Где лифт?
+Приятного отдыха!
+>
+Здравствуйте, вам помочь?|Один билет до Берлина, пожалуйста.|Во сколько следующий поезд?
+На какой день?|На завтра, на утро.|На сегодня.
+В один конец или туда и обратно?|В один конец.|Туда и обратно.
+С вас тридцать евро. Как будете платить?|Картой.|Наличными.
+Вот ваш билет. Что-нибудь ещё?|С какого пути отправляется поезд?|Нет, это всё, спасибо.
+Счастливого пути!
+>
+Здравствуйте. Что вас беспокоит?|У меня болит голова.|Я плохо себя чувствую.
+С каких пор?|Со вчерашнего дня.|Уже три дня.
+У вас есть температура?|Да, немного.|Нет, не думаю.
+У вас есть аллергия на лекарства?|Нет, нету.|Да, на пенициллин.
+Отдыхайте и пейте много воды.|Спасибо, доктор.|Когда мне прийти снова?
+Выздоравливайте!
+>
+Здравствуйте. Расскажите о себе.|У меня пять лет опыта.|Я инженер и люблю учиться.
+Почему вы хотите здесь работать?|Мне очень интересна ваша компания.|Я ищу новую задачу.
+Какие у вас сильные стороны?|Я организованный и терпеливый.|Я хорошо работаю в команде.
+Когда вы можете начать?|В следующем месяце.|Сразу.
+У вас есть вопросы?|Сколько дней отпуска?|Как проходит рабочий день?
+Спасибо, мы вам перезвоним.
+@H
+>Кот из кафе
+Каждое утро Лена пьёт кофе в одном и том же месте.
+Однажды она видит маленького чёрного кота под своим столом.
+«Привет! Ты хочешь есть?» — спрашивает она.
+Она даёт ему немного молока.
+На следующий день кот снова там.
+Официант улыбается: «Он вас ждёт».
+Теперь Лена больше не пьёт кофе одна.
+И у кота наконец есть имя: Сахар.
+>Синий чемодан
+Алекс прилетает в аэропорт Лиссабона, он очень устал.
+Он берёт синий чемодан и едет в гостиницу.
+В номере он открывает чемодан: он полон книг!
+Это не его чемодан.
+Он находит номер телефона и звонит.
+«У меня ваша одежда, а у вас мои книги», — говорит женщина и смеётся.
+Они встречаются в кафе и разговаривают три часа.
+С того дня Алекс больше никогда не путешествует один.
+>Письмо под дверью
+Когда Нина переехала в новую квартиру, она нашла письмо под дверью.
+«Добро пожаловать! Если вам что-нибудь нужно, постучите в квартиру номер семь».
+Нина была застенчивой, поэтому она ждала две недели.
+Однажды вечером в доме не было электричества.
+Она взяла свечу и постучала в квартиру номер семь.
+Пожилой мужчина открыл дверь: «Наконец-то! Я уже приготовил чай».
+Они говорили о своих путешествиях до полуночи.
+На следующий день Нина написала письмо следующему соседу.
+@E
+>Les sons du russe|ы, х, щ et les voyelles qui changent
+L'alphabet s'apprend en quelques jours, et chaque lettre garde presque toujours le même son.
+Le « х » est un souffle dans la gorge.
+=хорошо, хлеб|bien, pain
+Le « ы » se fait en disant « i » avec la langue en arrière.
+=ты, вы, сыр|tu, vous, fromage
+Un « о » sans accent se prononce « a ». Écoute : on dit « malako ».
+=молоко|lait
+Le « щ » est un « ch » long et doux.
+=ещё, борщ|encore, bortsch
+Le signe mou « ь » ne se prononce pas : il adoucit la consonne.
+=день, соль|jour, sel
+>Les diminutifs|Alexandre, Sacha et les autres
+Les Russes transforment tous les prénoms, et beaucoup de mots courants.
+Alexandre et Alexandra deviennent Sacha.
+=Саша, привет!|Salut Sacha !
+Maria devient Macha.
+=Маша дома.|Macha est à la maison.
+Une petite minute.
+=минуточку|un petit instant
+Un petit thé.
+=Чайку?|Un petit thé ?
+Et entre personnes polies, on emploie le prénom et le patronyme.
+=Здравствуйте, Ирина Петровна.|Bonjour, Irina Petrovna.
+>Autour du thé|Être invité chez des Russes
+Être invité, c'est surtout s'asseoir longtemps autour d'une table bien remplie.
+En arrivant.
+=Проходите, пожалуйста!|Entrez, je vous en prie !
+On te proposera du thé, toujours.
+=Хотите чаю?|Vous voulez du thé ?
+Avant de manger.
+=Приятного аппетита!|Bon appétit !
+Pour porter un toast.
+=За встречу!|À notre rencontre !
+Et en partant.
+=Спасибо за гостеприимство!|Merci pour votre hospitalité !
+@C
+>🔤|Un alphabet en une semaine
+Le cyrillique compte 33 lettres. Plusieurs ressemblent aux nôtres (А, К, М, О, Т), d'autres sont de faux amis : В se lit « v », Н se lit « n », Р se lit « r », С se lit « s ». L'outil Alphabet t'aide à les retenir.
+>🚪|Jamais sur le seuil
+On ne se serre pas la main au-dessus du seuil d'une porte : cela porterait malheur. Entre d'abord, ou laisse la personne sortir.
+>💐|Un nombre impair de fleurs
+Pour offrir un bouquet, compte les fleurs : toujours un nombre impair. Les nombres pairs sont réservés aux enterrements.
+>🪑|S'asseoir avant le départ
+Avant un long voyage, beaucoup de Russes s'assoient quelques instants en silence, valises prêtes. L'habitude porte chance, et aide surtout à ne rien oublier.

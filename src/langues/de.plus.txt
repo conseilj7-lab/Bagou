@@ -1,0 +1,210 @@
+@L ä ö ü ß
+@G
+>3|Être : sein
+Un verbe irrégulier à connaître par cœur : ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Pour dire comment on va, on emploie « es geht ».
+=Ich bin müde.|Je suis fatigué.
+=Wir sind aus Paris.|Nous sommes de Paris.
+=Mir geht es gut.|Je vais bien.
+?Ich ___ müde.|bin|ist|sind|Je suis fatigué.
+?Wir ___ aus Frankreich.|sind|seid|bin|Nous sommes de France.
+>5|Der, die, das
+L'allemand a trois genres : masculin (der), féminin (die), neutre (das). Au pluriel, c'est toujours « die ». Apprends chaque nom avec son article, et mets une majuscule à tous les noms.
+=der Kaffee, die Milch, das Wasser|le café, le lait, l'eau
+=die Kinder|les enfants
+?___ Milch|die|der|das|le lait
+?___ Wasser|das|der|die|l'eau
+?___ Kaffee|der|die|das|le café
+>8|L'accusatif : der devient den
+Le complément d'objet direct se met à l'accusatif. Seul le masculin change : der devient den, ein devient einen.
+=Ich esse einen Apfel.|Je mange une pomme.
+=Ich habe den Schlüssel.|J'ai la clé.
+=Ich trinke das Wasser.|Je bois l'eau.
+?Ich habe ___ Bruder.|einen|ein|eine|J'ai un frère.
+?Ich möchte ___ Kaffee.|einen|ein|einem|Je voudrais un café.
+>8|Dire non : nicht ou kein
+« Kein » remplace l'article devant un nom : pas de. « Nicht » nie tout le reste.
+=Ich esse keinen Käse.|Je ne mange pas de fromage.
+=Ich verstehe nicht.|Je ne comprends pas.
+?Ich habe ___ Zeit.|keine|nicht|nein|Je n'ai pas le temps.
+?Ich komme ___.|nicht|kein|keine|Je ne viens pas.
+>12|Le verbe en deuxième position
+Dans une phrase simple, le verbe conjugué est toujours le deuxième élément. Si on commence par « heute », le sujet passe après le verbe.
+=Heute ist Freitag.|Aujourd'hui, c'est vendredi.
+=Morgen gehe ich ins Kino.|Demain, je vais au cinéma.
+?Morgen ___ ich ins Kino.|gehe|ich gehe|gehen|Demain, je vais au cinéma.
+?Heute ___ wir im Restaurant.|essen|wir essen|isst|Aujourd'hui, nous mangeons au restaurant.
+>9|Où ? Le datif après in, auf, neben
+Pour dire où se trouve quelque chose, on emploie le datif : dem au masculin et au neutre, der au féminin.
+=auf dem Tisch|sur la table
+=in der Küche|dans la cuisine
+=neben dem Fenster|à côté de la fenêtre
+?Der Schlüssel ist auf ___ Tisch.|dem|den|der|La clé est sur la table.
+?Ich bin in ___ Küche.|der|die|dem|Je suis dans la cuisine.
+>26|Les verbes à particule
+La particule part à la fin de la phrase : aufstehen donne « ich stehe auf ».
+=Ich stehe um sieben Uhr auf.|Je me lève à sept heures.
+=Der Zug fährt ab.|Le train part.
+?Ich stehe um sechs Uhr ___.|auf|ab|an|Je me lève à six heures.
+?Füllen Sie das Formular ___.|aus|auf|ein|Remplissez le formulaire.
+>31|Raconter au passé
+À l'oral, on emploie « haben » ou « sein » + participe, placé tout à la fin. Les verbes de déplacement prennent « sein ».
+=Ich habe gearbeitet.|J'ai travaillé.
+=Ich bin nach Berlin gefahren.|Je suis allé à Berlin.
+?Ich ___ gestern gearbeitet.|habe|bin|hat|J'ai travaillé hier.
+?Wir ___ ans Meer gefahren.|sind|haben|seid|Nous sommes allés à la mer.
+?Was hast du gestern ___?|gemacht|machen|machst|Qu'est-ce que tu as fait hier ?
+>33|Les verbes de modalité
+Können, müssen, wollen, dürfen, möchten : ils se placent en deuxième position, et l'autre verbe va à la fin, à l'infinitif.
+=Ich kann schwimmen.|Je sais nager.
+=Ich muss arbeiten.|Je dois travailler.
+=Darf ich hier rauchen?|Est-ce que je peux fumer ici ?
+?Ich ___ heute arbeiten.|muss|musst|müssen|Je dois travailler aujourd'hui.
+?Kann ich Ihnen ___?|helfen|hilft|geholfen|Puis-je vous aider ?
+>37|Comparer
+On ajoute -er à l'adjectif, puis « als ». Certains prennent un tréma : größer, älter. Gut devient besser.
+=schneller als|plus rapide que
+=größer als ich|plus grand que moi
+=so groß wie ich|aussi grand que moi
+?Der Zug ist schneller ___ der Bus.|als|wie|dass|Le train est plus rapide que le bus.
+?Er ist so groß ___ ich.|wie|als|wer|Il est aussi grand que moi.
+>41|Dass, weil, wenn : le verbe à la fin
+Après « dass », « weil », « wenn » ou « ob », le verbe conjugué se place à la fin de la proposition.
+=Ich denke, dass du recht hast.|Je pense que tu as raison.
+=weil ich krank bin|parce que je suis malade
+?Ich denke, dass du recht ___.|hast|habe|du hast|Je pense que tu as raison.
+?Ich komme nicht, weil ich krank ___.|bin|ist|bin ich|Je ne viens pas parce que je suis malade.
+>42|Souhait et hypothèse
+« Würde » + infinitif donne le conditionnel. « Hätte » et « wäre » viennent de haben et sein.
+=Ich hätte gern einen Kaffee.|Je voudrais un café.
+=Wenn ich Zeit hätte, würde ich reisen.|Si j'avais le temps, je voyagerais.
+?Wenn ich Zeit ___, würde ich mehr reisen.|hätte|habe|hatte|Si j'avais le temps, je voyagerais plus.
+?Das ___ wunderbar!|wäre|ist|würde|Ce serait merveilleux !
+@V
+:P|ich|du|er, sie, es|wir|ihr|sie, Sie
+sein|être|bin|bist|ist|sind|seid|sind
+haben|avoir|habe|hast|hat|haben|habt|haben
+werden|devenir|werde|wirst|wird|werden|werdet|werden
+gehen|aller (à pied)|gehe|gehst|geht|gehen|geht|gehen
+fahren|aller (en véhicule)|fahre|fährst|fährt|fahren|fahrt|fahren
+sprechen|parler|spreche|sprichst|spricht|sprechen|sprecht|sprechen
+essen|manger|esse|isst|isst|essen|esst|essen
+können|pouvoir|kann|kannst|kann|können|könnt|können
+müssen|devoir|muss|musst|muss|müssen|müsst|müssen
+wissen|savoir|weiß|weißt|weiß|wissen|wisst|wissen
+@R
+>
+Guten Tag! Was darf ich Ihnen bringen?|Ich möchte einen Kaffee, bitte.|Einen Tee, bitte.
+Mit Milch?|Ja, bitte.|Nein danke, ohne Milch.
+Möchten Sie etwas essen?|Ja, ein Croissant.|Nein danke, das ist alles.
+Zum Hieressen oder zum Mitnehmen?|Zum Hieressen.|Zum Mitnehmen.
+Das macht vier Euro.|Hier, bitte. Danke!|Kann ich mit Karte zahlen?
+Danke, einen schönen Tag noch!
+>
+Hallo! Wie heißt du?|Ich heiße Lena.|Ich bin Lena.
+Freut mich! Woher kommst du?|Ich komme aus Frankreich.|Ich bin aus Paris.
+Was machst du beruflich?|Ich arbeite in einem Büro.|Ich bin Studentin.
+Und was machst du gern?|Ich lese und koche gern.|Ich mag Musik.
+Trinken wir morgen einen Kaffee?|Sehr gern!|Tut mir leid, ich kann nicht.
+Super, bis bald!
+>
+Guten Abend und willkommen! Haben Sie eine Reservierung?|Ja, ich habe eine Reservierung.|Nein, haben Sie ein Zimmer frei?
+Für wie viele Nächte?|Für zwei Nächte.|Nur eine Nacht.
+Ein Doppelbett oder zwei Betten?|Ein Doppelbett, bitte.|Zwei Betten, bitte.
+Haben Sie noch Fragen?|Um wie viel Uhr gibt es Frühstück?|Gibt es WLAN?
+Hier ist Ihr Schlüssel. Zimmer zwölf.|Danke, schönen Abend!|Danke. Wo ist der Aufzug?
+Einen schönen Aufenthalt!
+>
+Guten Tag, kann ich Ihnen helfen?|Ich möchte eine Fahrkarte nach Berlin.|Wann fährt der nächste Zug ab?
+Für wann?|Für morgen früh.|Für heute.
+Einfach oder hin und zurück?|Einfach, bitte.|Hin und zurück.
+Das macht dreißig Euro. Wie möchten Sie zahlen?|Mit Karte.|Bar.
+Hier ist Ihre Fahrkarte. Noch etwas?|Von welchem Gleis fährt der Zug ab?|Nein, das ist alles, danke.
+Gute Reise!
+>
+Guten Tag. Was fehlt Ihnen?|Ich habe Kopfschmerzen.|Ich fühle mich nicht gut.
+Seit wann?|Seit gestern.|Seit drei Tagen.
+Haben Sie Fieber?|Ja, ein bisschen.|Nein, ich glaube nicht.
+Sind Sie gegen ein Medikament allergisch?|Nein, gegen keins.|Ja, gegen Penicillin.
+Ruhen Sie sich aus und trinken Sie viel Wasser.|Danke, Herr Doktor.|Wann soll ich wiederkommen?
+Gute Besserung!
+>
+Guten Tag. Erzählen Sie mir etwas über sich.|Ich habe fünf Jahre Erfahrung.|Ich bin Ingenieur und lerne gern.
+Warum möchten Sie hier arbeiten?|Ihre Firma interessiert mich sehr.|Ich suche eine neue Herausforderung.
+Was sind Ihre Stärken?|Ich bin organisiert und geduldig.|Ich arbeite gut im Team.
+Wann können Sie anfangen?|Nächsten Monat.|Sofort.
+Haben Sie Fragen?|Wie viele Urlaubstage gibt es?|Wie sieht ein Arbeitstag aus?
+Danke, wir rufen Sie an.
+@H
+>Die Katze im Café
+Jeden Morgen trinkt Lena am selben Ort einen Kaffee.
+Eines Tages sieht sie eine kleine schwarze Katze unter ihrem Tisch.
+„Hallo, du! Hast du Hunger?“, fragt sie.
+Sie gibt ihr ein bisschen Milch.
+Am nächsten Tag ist die Katze wieder da.
+Der Kellner lächelt: „Sie wartet auf Sie.“
+Jetzt trinkt Lena ihren Kaffee nicht mehr allein.
+Und die Katze hat endlich einen Namen: Zucker.
+>Der blaue Koffer
+Alex kommt sehr müde am Flughafen von Lissabon an.
+Er nimmt einen blauen Koffer und fährt ins Hotel.
+Im Zimmer öffnet er den Koffer: Er ist voller Bücher!
+Das ist nicht sein Koffer.
+Er findet eine Telefonnummer und ruft an.
+„Ich habe Ihre Kleidung, und Sie haben meine Bücher“, sagt eine Frau und lacht.
+Sie treffen sich in einem Café und sprechen drei Stunden lang.
+Seit diesem Tag reist Alex nie mehr allein.
+>Der Brief unter der Tür
+Als Nina in ihre neue Wohnung zog, fand sie einen Brief unter der Tür.
+„Willkommen! Wenn Sie etwas brauchen, klopfen Sie an Nummer sieben.“
+Nina war schüchtern, also wartete sie zwei Wochen.
+Eines Abends gab es im Haus keinen Strom mehr.
+Sie nahm eine Kerze und klopfte an Nummer sieben.
+Ein alter Mann öffnete: „Endlich! Ich habe schon Tee gemacht.“
+Sie sprachen bis Mitternacht über ihre Reisen.
+Am nächsten Tag schrieb Nina einen Brief für den nächsten Nachbarn.
+@E
+>Les sons de l'allemand|ch, ü et le h
+L'allemand se prononce comme il s'écrit, une fois qu'on connaît quelques sons.
+Le « ch » après i ou e est doux, comme un chat qui souffle.
+=ich, nicht, sprechen|je, ne pas, parler
+Après a, o ou u, il vient de la gorge.
+=Buch, acht, noch|livre, huit, encore
+Le « ü » se prononce comme notre « u », et le « u » comme notre « ou ».
+=die Tür, der Hund|la porte, le chien
+Le « w » se dit « v », et le « v » se dit souvent « f ».
+=Wie viel Wein?|Combien de vin ?
+Et le « z » se prononce « ts ».
+=zehn Züge|dix trains
+>Construire un mot géant|Les noms composés
+Les mots allemands font peur, mais ce sont des Lego. On lit la fin d'abord : c'est elle qui donne le sens et le genre.
+Une gare plus un hall.
+=der Bahnhof, die Halle, die Bahnhofshalle|la gare, le hall, le hall de gare
+La main plus la chaussure donnent un gant !
+=der Handschuh|le gant (mot à mot : la chaussure de main)
+Réfrigérateur : l'armoire qui refroidit.
+=der Kühlschrank|le réfrigérateur
+Un hôpital, c'est la maison des malades.
+=das Krankenhaus|l'hôpital
+À toi de deviner : jouet et temps, ou plutôt « jeu » et « chose ».
+=das Spielzeug|le jouet
+>Les mots passe-partout|Doch, mal, halt
+Certains petits mots donnent tout le naturel d'une phrase allemande.
+« Doch » répond « si » à une question négative.
+=Kommst du nicht? Doch!|Tu ne viens pas ? Si !
+« Mal » adoucit une demande.
+=Komm mal her!|Viens un peu ici !
+« Genau » sert à approuver, et on l'entend sans arrêt.
+=Genau!|Exactement !
+« Na ja » exprime une hésitation.
+=Na ja, es geht.|Bof, ça peut aller.
+Et pour souhaiter un bon week-end.
+=Schönes Wochenende!|Bon week-end !
+@C
+>⏰|L'heure, c'est l'heure
+La ponctualité est prise au sérieux dans les pays germanophones. Pour un rendez-vous professionnel, arrive cinq minutes en avance. Et attention : « halb neun » veut dire huit heures et demie, pas neuf heures et demie.
+>♻️|Le Pfand
+En Allemagne, beaucoup de bouteilles et de canettes sont consignées. On les rapporte dans un automate au supermarché, qui donne un bon à déduire à la caisse.
+>👔|Sie ou du ?
+On commence par « Sie » avec les adultes que l'on ne connaît pas. C'est en général la personne la plus âgée ou la plus gradée qui propose le « du ». Entre étudiants et dans beaucoup de jeunes entreprises, le « du » est immédiat.
+>🛒|Le dimanche, tout est fermé
+En Allemagne et en Autriche, la plupart des magasins ferment le dimanche. Les boutiques des grandes gares et les stations-service dépannent. Fais tes courses le samedi.

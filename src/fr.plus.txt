@@ -1,0 +1,80 @@
+@R
+>Au café|☕|A1|5,8|Le serveur
+Bonjour ! Qu'est-ce que je vous sers ?|Commande une boisson.|Je voudrais un café, s'il vous plaît.|Un thé, s'il vous plaît.
+Avec du lait ?|Réponds oui ou non.|Oui, s'il vous plaît.|Non merci, sans lait.
+Vous voulez manger quelque chose ?|Commande à manger, ou dis que c'est tout.|Oui, un croissant.|Non merci, c'est tout.
+Sur place ou à emporter ?|Choisis.|Sur place.|À emporter.
+Ça fait quatre euros.|Paie, ou demande si la carte est acceptée.|Voilà. Merci !|Je peux payer par carte ?
+Merci, bonne journée !
+>Faire connaissance|👋|A1|2,19,30|Alex
+Salut ! Comment tu t'appelles ?|Donne ton prénom.|Je m'appelle Lena.|Moi, c'est Lena.
+Enchanté ! D'où viens-tu ?|Dis d'où tu viens.|Je viens de France.|Je suis de Paris.
+Qu'est-ce que tu fais dans la vie ?|Parle de ton travail ou de tes études.|Je travaille dans un bureau.|Je suis étudiante.
+Et qu'est-ce que tu aimes faire ?|Cite un loisir.|J'aime lire et cuisiner.|J'aime la musique.
+On prend un café demain ?|Accepte ou refuse poliment.|Avec plaisir !|Désolée, je ne peux pas.
+Super, à bientôt !
+>Arriver à l'hôtel|🏨|A2|21,4|La réceptionniste
+Bonsoir et bienvenue ! Vous avez une réservation ?|Dis si tu as réservé.|Oui, j'ai une réservation.|Non, vous avez une chambre libre ?
+Pour combien de nuits ?|Donne le nombre de nuits.|Pour deux nuits.|Une seule nuit.
+Un grand lit ou deux lits ?|Choisis.|Un grand lit, s'il vous plaît.|Deux lits, s'il vous plaît.
+Vous avez des questions ?|Pose une question sur l'hôtel.|À quelle heure est le petit-déjeuner ?|Il y a le wifi ?
+Voici votre clé. Chambre douze.|Remercie, ou demande où est l'ascenseur.|Merci, bonne soirée !|Merci. Où est l'ascenseur ?
+Bon séjour !
+>Acheter un billet de train|🚆|A2|14,12|Le guichetier
+Bonjour, je peux vous aider ?|Demande un billet, ou l'heure du prochain train.|Je voudrais un billet pour Berlin.|À quelle heure part le prochain train ?
+Pour quand ?|Dis quand tu veux partir.|Pour demain matin.|Pour aujourd'hui.
+Aller simple ou aller-retour ?|Choisis.|Un aller simple.|Un aller-retour.
+Ça fait trente euros. Vous payez comment ?|Dis comment tu paies.|Par carte.|En espèces.
+Voici votre billet. Autre chose ?|Demande la voie, ou dis que c'est tout.|De quelle voie part le train ?|Non, c'est tout, merci.
+Bon voyage !
+>Chez le médecin|🩺|A2|24,25|Le médecin
+Bonjour. Qu'est-ce qui ne va pas ?|Dis où tu as mal.|J'ai mal à la tête.|Je ne me sens pas bien.
+Depuis quand ?|Dis depuis quand.|Depuis hier.|Depuis trois jours.
+Vous avez de la fièvre ?|Réponds.|Oui, un peu.|Non, je ne crois pas.
+Vous êtes allergique à un médicament ?|Réponds.|Non, à aucun.|Oui, à la pénicilline.
+Reposez-vous et buvez beaucoup d'eau.|Remercie, ou demande quand revenir.|Merci, docteur.|Quand dois-je revenir ?
+Bon rétablissement !
+>L'entretien d'embauche|🤝|B1|33,43|La recruteuse
+Bonjour. Parlez-moi de vous.|Présente ton parcours.|J'ai cinq ans d'expérience.|Je suis ingénieur et j'aime apprendre.
+Pourquoi voulez-vous travailler ici ?|Donne une raison.|Votre entreprise m'intéresse beaucoup.|Je cherche un nouveau défi.
+Quels sont vos points forts ?|Cite une ou deux qualités.|Je suis organisé et patient.|Je travaille bien en équipe.
+Quand pouvez-vous commencer ?|Dis quand tu es disponible.|Le mois prochain.|Tout de suite.
+Vous avez des questions ?|Pose une question sur le poste.|Combien de jours de vacances y a-t-il ?|Comment se passe une journée de travail ?
+Merci, nous vous rappellerons.
+@H
+>Le chat du café|🐈‍⬛|A1
+Chaque matin, Lena boit un café au même endroit.
+Un jour, elle voit un petit chat noir sous sa table.
+« Bonjour, toi ! Tu as faim ? » demande-t-elle.
+Elle lui donne un peu de lait.
+Le lendemain, le chat est encore là.
+Le serveur sourit : « Il vous attend. »
+Maintenant, Lena ne boit plus son café toute seule.
+Et le chat a enfin un nom : Sucre.
+?De quelle couleur est le chat ?|noir|blanc|gris
+?Que lui donne Lena ?|du lait|du poisson|du pain
+?Comment s'appelle le chat ?|Sucre|Café|Lait
+>La valise bleue|🧳|A2
+Alex arrive à l'aéroport de Lisbonne, très fatigué.
+Il prend une valise bleue et va à l'hôtel.
+Dans la chambre, il ouvre la valise : elle est pleine de livres !
+Ce n'est pas sa valise.
+Il trouve un numéro de téléphone et il appelle.
+« J'ai vos vêtements, et vous avez mes livres », dit une femme en riant.
+Ils se retrouvent dans un café et parlent pendant trois heures.
+Depuis ce jour, Alex ne voyage plus jamais seul.
+?Qu'y a-t-il dans la valise ?|des livres|des vêtements|des chaussures
+?Où se retrouvent-ils ?|dans un café|à l'aéroport|à la gare
+?Combien de temps parlent-ils ?|trois heures|dix minutes|toute la nuit
+>La lettre sous la porte|✉️|B1
+Quand Nina a emménagé dans son nouvel appartement, elle a trouvé une lettre sous la porte.
+« Bienvenue ! Si vous avez besoin de quelque chose, frappez au numéro sept. »
+Nina était timide, alors elle a attendu deux semaines.
+Un soir, il n'y avait plus d'électricité dans l'immeuble.
+Elle a pris une bougie et elle a frappé au numéro sept.
+Un vieil homme a ouvert : « Enfin ! J'ai déjà préparé le thé. »
+Ils ont parlé de leurs voyages jusqu'à minuit.
+Le lendemain, Nina a écrit une lettre pour le prochain voisin.
+?Où était la lettre ?|sous la porte|dans la boîte aux lettres|sur la table
+?Pourquoi Nina frappe-t-elle enfin au numéro sept ?|il n'y a plus d'électricité|elle a perdu sa clé|elle a faim
+?Que fait Nina le lendemain ?|elle écrit une lettre|elle déménage|elle achète des bougies

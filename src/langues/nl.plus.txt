@@ -1,0 +1,208 @@
+@L é ë ï ö ü
+@G
+>3|Être et avoir : zijn et hebben
+Ik ben, jij bent, hij is, wij zijn. Ik heb, jij hebt, hij heeft, wij hebben. Quand « je » suit le verbe, celui-ci perd son t : jij bent, mais ben je?
+=Ik ben moe.|Je suis fatigué.
+=Ben je moe?|Tu es fatigué ?
+=Hij heeft honger.|Il a faim.
+?Ik ___ moe.|ben|bent|is|Je suis fatigué.
+?Hij ___ een broer.|heeft|heb|hebben|Il a un frère.
+?___ je Frans?|Ben|Bent|Is|Tu es français ?
+>5|De ou het
+Le néerlandais a deux articles : « de » (le plus fréquent) et « het ». Au pluriel, c'est toujours « de ». Les petits mots en -je prennent « het ».
+=de koffie, het water|le café, l'eau
+=het kopje|la petite tasse
+=de huizen|les maisons
+?___ water|het|de|die|l'eau
+?___ koffie|de|het|den|le café
+?___ huis|het|de|die|la maison
+>8|Dire non : niet ou geen
+« Geen » remplace « een » ou l'absence d'article : pas de. « Niet » nie le reste.
+=Ik eet geen kaas.|Je ne mange pas de fromage.
+=Ik begrijp het niet.|Je ne comprends pas.
+?Ik heb ___ tijd.|geen|niet|nee|Je n'ai pas le temps.
+?Ik kom ___.|niet|geen|nee|Je ne viens pas.
+>12|Le verbe en deuxième position
+Le verbe conjugué est le deuxième élément de la phrase. Si on commence par « vandaag », le sujet passe derrière le verbe.
+=Vandaag werk ik thuis.|Aujourd'hui, je travaille à la maison.
+=Morgen gaan we naar zee.|Demain, nous allons à la mer.
+?Morgen ___ ik naar Amsterdam.|ga|ik ga|gaat|Demain, je vais à Amsterdam.
+?Vandaag ___ het vrijdag.|is|het is|ben|Aujourd'hui, c'est vendredi.
+>14|Le pluriel : -en ou -s
+La plupart des noms prennent -en. Ceux qui finissent par -el, -er, -en ou -je prennent -s.
+=het boek, de boeken|le livre, les livres
+=het kaartje, de kaartjes|le billet, les billets
+?twee ___|boeken|boeks|boek|deux livres
+?drie ___|kaartjes|kaartjen|kaartje|trois billets
+>19|Graag : dire qu'on aime faire
+On ajoute « graag » au verbe : ik lees graag, j'aime lire. Avec « ik wil graag », on demande poliment quelque chose.
+=Ik kook graag.|J'aime cuisiner.
+=Ik wil graag een koffie.|Je voudrais un café.
+?Ik lees ___.|graag|leuk|houd|J'aime lire.
+?Ik ___ graag een koffie.|wil|ben|heb|Je voudrais un café.
+>26|Les verbes à particule
+La particule part à la fin : opstaan donne « ik sta op ».
+=Ik sta om zeven uur op.|Je me lève à sept heures.
+=Vul het formulier in.|Remplissez le formulaire.
+?Ik sta om zes uur ___.|op|uit|aan|Je me lève à six heures.
+?Steek de straat ___.|over|op|in|Traversez la rue.
+>31|Raconter au passé
+On emploie « hebben » ou « zijn » + participe, qui se place à la fin. Le participe commence en général par ge-.
+=Ik heb gewerkt.|J'ai travaillé.
+=Ik ben naar het strand gegaan.|Je suis allé à la plage.
+?Ik ___ gisteren gewerkt.|heb|ben|heeft|J'ai travaillé hier.
+?Wat heb je ___?|gedaan|doen|doet|Qu'est-ce que tu as fait ?
+?We ___ naar zee gegaan.|zijn|hebben|is|Nous sommes allés à la mer.
+>32|Parler du futur
+« Gaan » + infinitif annonce un projet, comme « je vais » + infinitif. L'infinitif se place à la fin.
+=Ik ga morgen werken.|Je vais travailler demain.
+=We gaan in de zomer reizen.|Nous allons voyager en été.
+?Ik ___ morgen mijn moeder bezoeken.|ga|gaan|gaat|Je vais rendre visite à ma mère demain.
+?Wat ga je morgen ___?|doen|doet|gedaan|Que vas-tu faire demain ?
+>37|Comparer
+On ajoute -er à l'adjectif, puis « dan ». Goed devient beter.
+=sneller dan|plus rapide que
+=net zo groot als ik|aussi grand que moi
+?De trein is sneller ___ de bus.|dan|als|dat|Le train est plus rapide que le bus.
+?Hij is even groot ___ ik.|als|dan|zo|Il est aussi grand que moi.
+>41|Dat, omdat, als : le verbe à la fin
+Après « dat », « omdat » ou « als », les verbes se placent à la fin.
+=Ik denk dat je gelijk hebt.|Je pense que tu as raison.
+=omdat ik ziek ben|parce que je suis malade
+?Ik denk dat je gelijk ___.|hebt|heb je|heeft|Je pense que tu as raison.
+?Ik kom niet omdat ik ziek ___.|ben|is|ben ik|Je ne viens pas parce que je suis malade.
+>42|Zou : le conditionnel
+« Zou » + infinitif exprime un souhait, un conseil ou une hypothèse.
+=Ik zou graag leren zwemmen.|J'aimerais apprendre à nager.
+=Als ik tijd had, zou ik reizen.|Si j'avais le temps, je voyagerais.
+?Als ik tijd had, ___ ik meer reizen.|zou|zal|wil|Si j'avais le temps, je voyagerais plus.
+?Dat ___ geweldig zijn!|zou|zouden|is|Ce serait formidable !
+@V
+:P|ik|jij, je|hij, zij|wij, we|jullie|zij, ze
+zijn|être|ben|bent|is|zijn|zijn|zijn
+hebben|avoir|heb|hebt|heeft|hebben|hebben|hebben
+gaan|aller|ga|gaat|gaat|gaan|gaan|gaan
+doen|faire|doe|doet|doet|doen|doen|doen
+komen|venir|kom|komt|komt|komen|komen|komen
+spreken|parler|spreek|spreekt|spreekt|spreken|spreken|spreken
+eten|manger|eet|eet|eet|eten|eten|eten
+kunnen|pouvoir|kan|kunt|kan|kunnen|kunnen|kunnen
+moeten|devoir|moet|moet|moet|moeten|moeten|moeten
+willen|vouloir|wil|wilt|wil|willen|willen|willen
+@R
+>
+Goedendag! Wat mag het zijn?|Ik wil graag een koffie, alstublieft.|Een thee, alstublieft.
+Met melk?|Ja, graag.|Nee, dank u, zonder melk.
+Wilt u iets eten?|Ja, een croissant.|Nee, dank u, dat is alles.
+Om hier op te eten of om mee te nemen?|Om hier op te eten.|Om mee te nemen.
+Dat is dan vier euro.|Alstublieft. Dank u wel!|Kan ik met de kaart betalen?
+Dank u wel, een fijne dag!
+>
+Hoi! Hoe heet je?|Ik heet Lena.|Ik ben Lena.
+Aangenaam! Waar kom je vandaan?|Ik kom uit Frankrijk.|Ik kom uit Parijs.
+Wat doe je voor werk?|Ik werk op een kantoor.|Ik ben student.
+En wat doe je graag?|Ik lees en kook graag.|Ik hou van muziek.
+Zullen we morgen koffie drinken?|Ja, graag!|Sorry, ik kan niet.
+Leuk, tot snel!
+>
+Goedenavond en welkom! Heeft u een reservering?|Ja, ik heb een reservering.|Nee, heeft u een kamer vrij?
+Voor hoeveel nachten?|Voor twee nachten.|Maar één nacht.
+Een tweepersoonsbed of twee bedden?|Een tweepersoonsbed, alstublieft.|Twee bedden, alstublieft.
+Heeft u nog vragen?|Hoe laat is het ontbijt?|Is er wifi?
+Hier is uw sleutel. Kamer twaalf.|Dank u, prettige avond!|Dank u. Waar is de lift?
+Prettig verblijf!
+>
+Goedendag, kan ik u helpen?|Ik wil graag een kaartje naar Berlijn.|Hoe laat vertrekt de volgende trein?
+Voor wanneer?|Voor morgenochtend.|Voor vandaag.
+Enkele reis of retour?|Een enkele reis.|Een retour.
+Dat is dertig euro. Hoe wilt u betalen?|Met de kaart.|Contant.
+Hier is uw kaartje. Anders nog iets?|Van welk spoor vertrekt de trein?|Nee, dat is alles, dank u.
+Goede reis!
+>
+Goedendag. Wat is er aan de hand?|Ik heb hoofdpijn.|Ik voel me niet goed.
+Sinds wanneer?|Sinds gisteren.|Sinds drie dagen.
+Heeft u koorts?|Ja, een beetje.|Nee, ik denk het niet.
+Bent u allergisch voor een medicijn?|Nee, voor geen enkel.|Ja, voor penicilline.
+Rust goed uit en drink veel water.|Dank u, dokter.|Wanneer moet ik terugkomen?
+Beterschap!
+>
+Goedendag. Vertel eens iets over uzelf.|Ik heb vijf jaar ervaring.|Ik ben ingenieur en ik leer graag.
+Waarom wilt u hier werken?|Uw bedrijf interesseert me erg.|Ik zoek een nieuwe uitdaging.
+Wat zijn uw sterke punten?|Ik ben georganiseerd en geduldig.|Ik werk goed in een team.
+Wanneer kunt u beginnen?|Volgende maand.|Meteen.
+Heeft u vragen?|Hoeveel vakantiedagen zijn er?|Hoe ziet een werkdag eruit?
+Dank u, we bellen u terug.
+@H
+>De kat van het café
+Elke ochtend drinkt Lena koffie op dezelfde plek.
+Op een dag ziet ze een kleine zwarte kat onder haar tafel.
+'Hallo, jij! Heb je honger?' vraagt ze.
+Ze geeft hem een beetje melk.
+De volgende dag is de kat er weer.
+De ober glimlacht: 'Hij wacht op u.'
+Nu drinkt Lena haar koffie niet meer alleen.
+En de kat heeft eindelijk een naam: Suiker.
+>De blauwe koffer
+Alex komt heel moe aan op het vliegveld van Lissabon.
+Hij pakt een blauwe koffer en gaat naar het hotel.
+In de kamer opent hij de koffer: die zit vol boeken!
+Het is niet zijn koffer.
+Hij vindt een telefoonnummer en belt.
+'Ik heb uw kleren, en u heeft mijn boeken', zegt een vrouw lachend.
+Ze ontmoeten elkaar in een café en praten drie uur lang.
+Sinds die dag reist Alex nooit meer alleen.
+>De brief onder de deur
+Toen Nina in haar nieuwe appartement trok, vond ze een brief onder de deur.
+'Welkom! Als u iets nodig heeft, klop dan op nummer zeven.'
+Nina was verlegen, dus ze wachtte twee weken.
+Op een avond was er geen elektriciteit meer in het gebouw.
+Ze nam een kaars en klopte op nummer zeven.
+Een oude man deed open: 'Eindelijk! Ik heb al thee gezet.'
+Ze praatten tot middernacht over hun reizen.
+De volgende dag schreef Nina een brief voor de volgende buur.
+@E
+>Les sons du néerlandais|g, ui et ij
+Le néerlandais a quelques sons célèbres. Ils font sourire, mais ils se travaillent.
+Le « g » vient du fond de la gorge, surtout au nord.
+=goedemorgen, graag gedaan|bonjour, de rien
+« Ui » n'existe pas en français : commence par « a » et finis par « u ».
+=het huis, buiten|la maison, dehors
+« Ij » et « ei » se disent presque « èï ».
+=mijn trein|mon train
+« Oe » se prononce « ou ».
+=goed, moe, boek|bien, fatigué, livre
+Et le mot préféré des profs, celui de la ville de Scheveningen.
+=Scheveningen|Scheveningen (station balnéaire)
+>Les petits mots en -je|Le diminutif, passion nationale
+Les Néerlandais ajoutent -je partout : pour ce qui est petit, mais aussi pour ce qui est sympa.
+Une petite tasse de café.
+=een kopje koffie|une tasse de café
+Une petite bière en terrasse.
+=een biertje op een terrasje|une bière en terrasse
+Un instant.
+=een momentje|un petit moment
+Un billet de train, c'est toujours une petite carte.
+=een kaartje|un billet
+Et pour se dire à tout à l'heure.
+=Tot straks, doeidoei!|À tout à l'heure, salut salut !
+>Dire les choses franchement|Politesse à la néerlandaise
+Aux Pays-Bas, on parle direct, sans que ce soit impoli. Quelques formules arrondissent les angles.
+Pour demander.
+=Mag ik een glas water?|Je peux avoir un verre d'eau ?
+Pour attirer l'attention.
+=Mag ik u iets vragen?|Je peux vous demander quelque chose ?
+Pour dire que c'est agréable, convivial, chaleureux.
+=Wat gezellig!|Comme c'est convivial !
+Pour refuser simplement.
+=Nee, dank je.|Non, merci.
+Pour souhaiter une bonne fin de journée.
+=Fijne dag nog!|Bonne fin de journée !
+@C
+>🚲|La piste cyclable n'est pas un trottoir
+Aux Pays-Bas, le vélo est roi. Les pistes, souvent rouges, sont réservées aux cyclistes : regarde des deux côtés avant de traverser, et ne t'y arrête pas pour une photo.
+>🧀|Le déjeuner, c'est du pain
+À midi, beaucoup de Néerlandais mangent des tartines au fromage avec un verre de lait. Le repas chaud, c'est le soir, souvent vers 18 h.
+>👑|Le jour du Roi
+Le 27 avril, tout le pays s'habille en orange pour le Koningsdag. On vend ses vieux objets dans la rue et on fait la fête sur les canaux.
+>🇧🇪|Et en Flandre ?
+Le néerlandais se parle aussi en Belgique. L'accent est plus doux et certains mots changent. On y emploie plus facilement « u » pour vouvoyer.

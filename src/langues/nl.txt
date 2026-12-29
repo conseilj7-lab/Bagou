@@ -1,0 +1,704 @@
+#1
+Goedendag! ~ Hallo! ~ Goedemorgen! ~ Dag!
+Goedenavond!
+Hoi! ~ Hallo!
+Tot ziens! ~ Dag! ~ Doei!
+dank u wel ~ dank je wel ~ bedankt ~ dank je
+alstublieft ~ alsjeblieft
+ja
+nee
+-
+Hoi!
+Hallo! Koffie?
+Ja, graag. Dank je wel!
+Tot ziens!
+#2
+Hoe heet je? ~ Wat is je naam?
+Ik heet Lena. ~ Mijn naam is Lena. ~ Ik ben Lena.
+Aangenaam! ~ Leuk je te ontmoeten!
+Ik kom uit Frankrijk.
+Ik woon in Parijs.
+Ik ben Frans. ~ Ik ben een Fransman. ~ Ik ben Franse.
+En jij?
+Spreek je Frans?
+-
+Hoi! Hoe heet je?
+Ik heet Alex. En jij?
+Ik heet Lena. Aangenaam!
+Aangenaam! Waar kom je vandaan?
+#3
+Hoe gaat het? ~ Hoe gaat het met je? ~ Hoe is het?
+Hoe gaat het met u?
+Het gaat goed, dank je. ~ Goed, dank je. ~ Het gaat goed, dank u.
+Niet slecht.
+Ik ben moe.
+Ik ben blij.
+Ik ben ziek.
+Tot snel! ~ Tot gauw! ~ Tot binnenkort!
+-
+Hoi Alex! Hoe gaat het?
+Het gaat goed, dank je. En met jou?
+Niet slecht, maar ik ben moe.
+Rust goed uit. Tot snel!
+#4
+een ~ één
+twee
+drie
+vier
+vijf
+zes
+zeven
+acht
+negen
+tien
+-
+Hoeveel koffie?
+Twee, alstublieft.
+En hoeveel croissants?
+Drie. Dank u wel!
+#5
+de koffie
+de thee
+het water
+de melk
+de suiker
+Ik wil graag een koffie. ~ Ik zou graag een koffie willen. ~ Ik wil graag een kop koffie.
+zonder suiker
+De rekening, alstublieft.
+-
+Goedendag! Wat wilt u drinken?
+Ik wil graag een thee, alstublieft.
+Met melk?
+Nee, dank u, zonder melk.
+#6
+de moeder
+de vader
+de zus ~ de zuster
+de broer
+de dochter
+de zoon
+Ik heb een broer.
+Dit is mijn familie. ~ Hier is mijn familie. ~ Dit is mijn gezin.
+-
+Heb je broers of zussen?
+Ja, ik heb een broer en twee zussen.
+Hoe heet je broer?
+Hij heet Max.
+#7
+rood
+blauw
+groen
+geel
+zwart
+wit
+De auto is rood.
+Wat is je lievelingskleur? ~ Wat is je favoriete kleur?
+-
+Wat is je lievelingskleur?
+Blauw. En die van jou?
+Ik hou van groen.
+Mijn auto is groen!
+#8
+het brood
+de kaas
+de appel
+het ei
+de vis
+het vlees
+Ik heb honger.
+Ik eet een appel.
+-
+Ik heb honger!
+Er is brood en kaas.
+Ik eet geen kaas.
+Eet dan een appel!
+#9
+het huis
+de deur
+het raam
+de tafel
+de stoel
+het bed
+Waar is de sleutel?
+Het huis is groot.
+-
+Waar is de sleutel?
+Hij ligt op de tafel.
+En waar is de tafel?
+Naast het raam!
+#10
+Pardon. ~ Excuseer. ~ Neem me niet kwalijk.
+Ik begrijp het niet. ~ Ik snap het niet.
+Langzamer, alstublieft.
+Kunt u dat herhalen? ~ Kunt u het herhalen?
+Hoe zeg je 'merci' in het Nederlands?
+Ik spreek een beetje Nederlands.
+Ik weet het niet.
+Graag gedaan.
+-
+Pardon, spreekt u Frans?
+Nee, sorry. Ik spreek geen Frans.
+Ik spreek een beetje Nederlands.
+U spreekt heel goed!
+#11
+maandag
+dinsdag
+woensdag
+donderdag
+vrijdag
+zaterdag
+zondag
+vandaag
+morgen
+-
+Welke dag is het vandaag?
+Vandaag is het vrijdag.
+Zien we elkaar morgen?
+Ja, tot zaterdag!
+#12
+Hoe laat is het?
+Het is drie uur.
+Het is half negen.
+de ochtend ~ de morgen
+de middag
+de avond
+nu
+later
+-
+Pardon, hoe laat is het?
+Het is negen uur.
+Hoe laat gaat het museum open?
+Om tien uur.
+#13
+het station
+de straat
+de apotheek
+de supermarkt
+de bank
+links ~ naar links
+rechts ~ naar rechts
+rechtdoor
+-
+Pardon, waar is het station?
+Rechtdoor, dan links.
+Is het ver?
+Nee, vijf minuten.
+#14
+de trein
+de bus
+het vliegtuig
+de auto
+de fiets
+het kaartje ~ het ticket
+Ik wil graag twee kaartjes. ~ Ik zou graag twee kaartjes willen.
+De trein vertrekt om tien uur.
+-
+Een kaartje naar Berlijn, alstublieft.
+Enkele reis of retour?
+Retour. Hoe laat vertrekt de trein?
+Om tien uur, spoor drie.
+#15
+Een tafel voor twee, alstublieft.
+het menu ~ de menukaart ~ de kaart
+de wijn
+het bier
+de soep
+het dessert ~ het toetje ~ het nagerecht
+Ik ben vegetariër. ~ Ik ben vegetarisch.
+Het is heerlijk! ~ Het is lekker!
+-
+Heeft u een keuze gemaakt?
+Ja, ik wil graag de soep en de vis.
+En om te drinken?
+Water, alstublieft.
+#16
+Hoeveel kost het? ~ Wat kost het? ~ Hoeveel kost dit?
+Het is te duur. ~ Dat is te duur.
+de winkel
+het geld
+de bankpas ~ de pinpas ~ de creditcard
+Ik kijk alleen even. ~ Ik kijk alleen maar. ~ Ik kijk even rond.
+Ik neem het. ~ Ik neem hem.
+De winkel is gesloten. ~ De winkel is dicht.
+-
+Kan ik u helpen?
+Hoeveel kost deze tas?
+Twintig euro.
+Goed, ik neem hem.
+#17
+het overhemd ~ het hemd
+de broek
+de jurk
+de schoenen
+de jas
+Het is te klein.
+Mag ik het passen? ~ Kan ik het passen?
+Heeft u het in het zwart?
+-
+Dit overhemd is mooi. Mag ik het passen?
+Natuurlijk. Welke maat?
+M, denk ik.
+De paskamers zijn rechts.
+#18
+de zon
+de regen
+de sneeuw
+de wind
+Wat voor weer is het? ~ Hoe is het weer?
+Het is warm. ~ Het is heet.
+Het is koud.
+Het regent.
+-
+Wat voor weer is het in Parijs?
+Het regent en het is koud. En bij jou?
+Het is warm en de zon schijnt.
+Wat een geluk!
+#19
+de muziek
+het boek
+de film
+Ik lees graag. ~ Ik hou van lezen.
+Ik voetbal. ~ Ik speel voetbal.
+Ik kook heel graag. ~ Ik ben dol op koken. ~ Ik hou van koken.
+Wat doe je graag?
+samen
+-
+Wat doe je graag?
+Ik lees graag en ik luister naar muziek. En jij?
+Ik kook heel graag.
+Laten we dan samen koken!
+#20
+elf
+twaalf
+twintig
+dertig
+vijftig
+honderd
+duizend
+Hoe oud ben je?
+Ik ben dertig jaar. ~ Ik ben dertig. ~ Ik ben dertig jaar oud.
+-
+Hoe oud ben je?
+Ik ben twintig. En jij?
+Ik ben dertig, en mijn zus is twaalf.
+Ze is jong!
+#21
+het hotel
+de kamer
+de sleutel
+het ontbijt
+Ik heb een reservering. ~ Ik heb gereserveerd.
+Hoe laat is het ontbijt?
+De douche doet het niet. ~ De douche werkt niet.
+voor twee nachten
+-
+Goedenavond, ik heb een reservering.
+Op welke naam?
+Martin. Een kamer voor twee nachten.
+Hier is uw sleutel. Kamer twaalf.
+#22
+het paspoort
+de koffer
+de vlucht
+de uitgang
+Mijn vlucht heeft vertraging. ~ Mijn vlucht is vertraagd.
+Ik ben mijn koffer kwijt. ~ Ik heb mijn koffer verloren.
+een plaats bij het raam ~ een plaats aan het raam
+Goede reis!
+-
+Uw paspoort, alstublieft.
+Alstublieft. Ik wil graag een plaats bij het raam.
+Natuurlijk. Heeft u een koffer?
+Ja, maar één.
+#23
+Ik ben verdwaald. ~ Ik ben de weg kwijt.
+Is het ver?
+Het is vlakbij. ~ Het is dichtbij. ~ Het is heel dichtbij.
+Ga naar links. ~ Sla linksaf.
+Steek de straat over.
+de brug
+het plein
+Kunt u het me op de kaart laten zien? ~ Kunt u het op de kaart laten zien? ~ Kunt u me dat op de kaart laten zien?
+-
+Pardon, ik ben verdwaald. Ik zoek het museum.
+Ga over de brug en dan naar rechts.
+Kan ik te voet gaan?
+Ja, het is tien minuten.
+#24
+de dokter ~ de arts ~ de huisarts
+het ziekenhuis
+het medicijn ~ het geneesmiddel
+Ik heb hoofdpijn.
+Ik heb buikpijn.
+Ik heb koorts.
+Ik voel me niet goed. ~ Ik voel me niet lekker.
+Ik ben allergisch voor noten.
+-
+Wat is er aan de hand?
+Ik heb hoofdpijn en koorts.
+Sinds wanneer?
+Sinds gisteravond.
+#25
+het hoofd
+de hand
+de voet
+het oog
+het oor
+de arm
+het been
+Was je handen.
+-
+Wat is er met je?
+Mijn arm doet pijn.
+Kun je je hand bewegen?
+Ja, maar het doet pijn.
+#26
+Ik sta om zeven uur op.
+Ik neem een douche. ~ Ik douche. ~ Ik ga douchen.
+Ik ga naar het werk. ~ Ik ga naar mijn werk.
+Ik ga naar huis. ~ Ik kom thuis.
+Ik ga laat naar bed. ~ Ik ga laat slapen.
+altijd
+vaak
+nooit
+-
+Hoe laat sta je op?
+Om zes uur. Ik ga met de fiets naar het werk.
+En 's avonds?
+Ik ga altijd vroeg naar bed.
+#27
+de groenten ~ de groente
+de tomaat
+de aardappel
+de ui
+de rijst
+het zout
+Ik wil graag een kilo tomaten.
+Dat is alles, dank u. ~ Dat is alles, dank je. ~ Dat was het, dank u.
+-
+Wat mag het zijn?
+Een kilo aardappelen, alstublieft.
+Anders nog iets?
+Nee, dat is alles. Dank u.
+#28
+de hond
+de kat
+de vogel
+de boom
+de bloem
+de zee
+de berg
+het strand
+-
+Ga je liever naar de zee of naar de bergen?
+Naar de bergen. Ik wandel graag met mijn hond.
+Ik hou van het strand.
+Laten we deze zomer naar zee gaan!
+#29
+Hallo?
+Met wie spreek ik? ~ Wie is daar?
+Een moment, alstublieft. ~ Een ogenblik, alstublieft. ~ Momentje, alstublieft.
+Kan ik een bericht achterlaten? ~ Mag ik een bericht achterlaten? ~ Kan ik een boodschap achterlaten?
+Wat is uw nummer? ~ Wat is uw telefoonnummer?
+Ik bel u morgen terug.
+de telefoon
+Ik hoor u slecht. ~ Ik hoor u niet goed.
+-
+Hallo, goedendag. Ik wil graag met Lena spreken.
+Ze is er niet. Wilt u een bericht achterlaten?
+Nee, dank u, ik bel later terug.
+Heel goed. Tot ziens!
+#30
+de vriend ~ de vriendin
+het feest
+Wil je naar de bioscoop gaan? ~ Wil je naar de bioscoop?
+Graag! ~ Met plezier! ~ Heel graag!
+Sorry, ik kan niet.
+Waar spreken we af? ~ Waar zien we elkaar? ~ Waar ontmoeten we elkaar?
+Ik trakteer. ~ Ik nodig je uit.
+Tot zaterdag!
+-
+Wil je vanavond naar de bioscoop gaan?
+Sorry, ik kan niet. Morgen misschien?
+Oké. Waar spreken we af?
+Voor het station, om acht uur.
+#31
+gisteren
+vorige week
+twee dagen geleden
+Wat heb je gisteren gedaan?
+Ik heb de hele dag gewerkt.
+We hebben in een restaurant gegeten. ~ We hebben in het restaurant gegeten. ~ Wij hebben in een restaurant gegeten.
+Ik ben naar het strand gegaan. ~ Ik ging naar het strand. ~ Ik ben naar het strand geweest.
+Het was geweldig! ~ Het was super!
+-
+Wat heb je dit weekend gedaan?
+Ik ben met vrienden naar zee gegaan.
+Was het mooi weer?
+Ja, het was geweldig!
+#32
+volgende week
+volgend jaar
+binnenkort ~ gauw ~ snel
+Wat ga je morgen doen?
+Ik ga mijn moeder bezoeken. ~ Ik ga bij mijn moeder op bezoek.
+We gaan in de zomer reizen. ~ Wij gaan in de zomer reizen. ~ We gaan van de zomer reizen.
+Ik leer een nieuwe taal.
+Ik hoop dat alles goed gaat. ~ Ik hoop dat alles goed komt.
+-
+Wat ga je volgende week doen?
+Ik ga naar Italië reizen.
+Voor het werk?
+Nee, op vakantie!
+#33
+het werk ~ de baan
+het kantoor
+de collega
+de vergadering
+Wat voor werk doet u? ~ Wat doet u voor werk?
+Ik werk in een ziekenhuis.
+Ik heb om negen uur een vergadering. ~ Ik heb een vergadering om negen uur.
+Ik zoek werk. ~ Ik ben op zoek naar werk. ~ Ik zoek een baan.
+-
+Wat voor werk doet u?
+Ik ben ingenieur. En u?
+Ik werk op een school.
+Dat is interessant!
+#34
+Geachte heer, mevrouw, ~ Geachte heer of mevrouw, ~ Geachte mevrouw, meneer,
+Bedankt voor uw bericht. ~ Dank u voor uw bericht. ~ Dank u wel voor uw bericht.
+Ik heb een vraag.
+In de bijlage vindt u het document. ~ U vindt het document in de bijlage. ~ Bijgevoegd vindt u het document.
+Ik wacht op uw antwoord. ~ Ik kijk uit naar uw antwoord.
+Met vriendelijke groet, ~ Met vriendelijke groeten,
+de afspraak
+bevestigen
+-
+Heeft u mijn e-mail ontvangen?
+Ja, dank u. Ik heb een vraag.
+Zegt u het maar.
+Kunt u de afspraak van maandag bevestigen?
+#35
+groot ~ lang
+jong
+oud
+aardig ~ vriendelijk ~ lief
+grappig
+Ze heeft lang haar. ~ Zij heeft lang haar.
+Hij draagt een bril.
+Ze lijkt op haar moeder. ~ Zij lijkt op haar moeder.
+-
+Hoe is je nieuwe buurman?
+Hij is lang en heel aardig.
+Draagt hij een bril?
+Ja, en hij heeft kort haar.
+#36
+gelukkig ~ blij
+verdrietig ~ droevig
+boos ~ kwaad
+bezorgd ~ ongerust
+Ik ben bang.
+Maak je geen zorgen.
+Wat is er aan de hand? ~ Wat gebeurt er? ~ Wat is er?
+Ik ben trots op je. ~ Ik ben trots op jou.
+-
+Je ziet er verdrietig uit. Wat is er aan de hand?
+Ik maak me zorgen over mijn examen.
+Maak je geen zorgen, je hebt hard gewerkt.
+Dank je, je bent lief.
+#37
+De trein is sneller dan de bus.
+Dit hotel is goedkoper.
+Het is het beste restaurant van de stad. ~ Dit is het beste restaurant van de stad. ~ Het is het beste restaurant in de stad.
+Het is hetzelfde. ~ Dat is hetzelfde.
+even groot als ik ~ net zo groot als ik
+beter
+slechter ~ erger
+te ~ te veel
+-
+Nemen we de trein of de bus?
+De trein is sneller.
+Maar de bus is goedkoper.
+Laten we dan de bus nemen!
+#38
+het appartement ~ de flat
+de keuken
+de badkamer
+de woonkamer ~ de huiskamer
+de huur
+Ik zoek een appartement. ~ Ik ben op zoek naar een appartement.
+Is er een balkon?
+De buurt is rustig. ~ De wijk is rustig.
+-
+Goedendag, is het appartement nog vrij?
+Ja. Het heeft twee slaapkamers en een balkon.
+Hoe hoog is de huur?
+Achthonderd euro per maand.
+#39
+de brief
+het formulier
+het identiteitsbewijs ~ de identiteitskaart
+Waar moet ik tekenen? ~ Waar moet ik ondertekenen?
+Ik wil graag een rekening openen. ~ Ik zou graag een rekening willen openen.
+Ik wil graag een pakket versturen. ~ Ik wil graag een pakje versturen. ~ Ik zou graag een pakket willen versturen.
+Ik heb een afspraak nodig.
+Vul dit formulier in.
+-
+Goedendag, ik wil graag een rekening openen.
+Heeft u een identiteitsbewijs?
+Ja, hier is mijn paspoort.
+Dank u. Tekent u hier, alstublieft.
+#40
+Help!
+Bel de politie!
+Bel een ambulance!
+Mijn tas is gestolen. ~ Ze hebben mijn tas gestolen. ~ Iemand heeft mijn tas gestolen.
+Ik ben mijn telefoon kwijt. ~ Ik heb mijn telefoon verloren.
+Er is een ongeluk gebeurd.
+Het is dringend. ~ Het is urgent.
+Ik heb hulp nodig.
+-
+Help! Mijn tas is gestolen!
+Blijf rustig. Waar is het gebeurd?
+Voor het station, vijf minuten geleden.
+Ik bel de politie.
+#41
+Volgens mij is het een goed idee. ~ Naar mijn mening is het een goed idee.
+Ik denk dat je gelijk hebt. ~ Ik vind dat je gelijk hebt.
+Ik ben het met je eens. ~ Ik ben het met jou eens.
+Ik ben het er niet mee eens. ~ Ik ben het niet eens.
+Het hangt ervan af. ~ Dat hangt ervan af. ~ Dat ligt eraan.
+bijvoorbeeld
+echter ~ toch
+Het is belangrijk voor mij. ~ Dat is belangrijk voor mij. ~ Het is belangrijk voor me.
+-
+Wat vind je ervan?
+Volgens mij is het te duur.
+Ik ben het er niet mee eens, de kwaliteit is goed.
+Het hangt van je budget af.
+#42
+Als ik tijd had, zou ik meer reizen.
+In jouw plaats zou ik met hem praten. ~ Als ik jou was, zou ik met hem praten. ~ In jouw plaats zou ik met haar praten.
+Ik zou meer moeten slapen.
+Dat zou geweldig zijn! ~ Het zou geweldig zijn!
+misschien
+waarschijnlijk
+Ik zou graag leren zwemmen. ~ Ik wil graag leren zwemmen.
+Als het regent, blijven we thuis. ~ Als het regent, zullen we thuis blijven.
+-
+Wat zou je doen als je de loterij won?
+Ik zou een huis aan zee kopen.
+En zou je stoppen met werken?
+Misschien, maar ik zou me vervelen!
+#43
+de ervaring
+het salaris ~ het loon
+het contract
+Ik heb vijf jaar ervaring.
+Wat zijn uw sterke punten?
+Ik werk graag in een team. ~ Ik werk graag in teamverband.
+Ik leer snel.
+Wanneer kunt u beginnen?
+-
+Waarom wilt u hier werken?
+Uw bedrijf heeft een goede reputatie.
+Wat zijn uw sterke punten?
+Ik ben georganiseerd en ik leer snel.
+#44
+U zou moeten rusten. ~ U moet rusten. ~ U zou moeten uitrusten.
+Ik sport twee keer per week. ~ Ik doe twee keer per week aan sport.
+Ik ben gestopt met roken.
+het recept
+drie keer per dag ~ driemaal per dag
+Ik voel me beter.
+Het is goed voor je gezondheid. ~ Het is goed voor de gezondheid. ~ Dat is goed voor de gezondheid.
+Zorg goed voor uzelf! ~ Pas goed op uzelf!
+-
+Gaat het beter met u?
+Ja, ik slaap goed en ik sport.
+Uitstekend. En het medicijn?
+Ik neem het drie keer per dag.
+#45
+de computer
+het scherm ~ het beeldscherm
+het wachtwoord
+Ik ben mijn wachtwoord vergeten.
+De batterij is leeg. ~ De accu is leeg.
+Het internet doet het niet. ~ Het internet werkt niet. ~ Internet werkt niet.
+downloaden
+Stuur me een bericht. ~ Stuur me een berichtje. ~ Stuur mij een bericht.
+-
+Mijn computer doet het niet.
+Heb je geprobeerd hem opnieuw op te starten?
+Ja, maar het scherm blijft zwart.
+Dan is de batterij misschien leeg.
+#46
+het milieu ~ de omgeving
+het afval
+recyclen
+de energie
+de klimaatverandering
+We moeten de natuur beschermen. ~ Men moet de natuur beschermen. ~ Je moet de natuur beschermen.
+We moeten water besparen. ~ Wij moeten water besparen.
+Ik koop lokale producten. ~ Ik koop streekproducten.
+-
+Recycle je je afval?
+Ja, en ik probeer energie te besparen.
+Ik neem de fiets in plaats van de auto.
+Alle beetjes helpen.
+#47
+de krant
+het nieuws
+het theater
+de tentoonstelling
+Wat vond je van de film?
+Ik vond het verhaal heel mooi. ~ Ik vond het verhaal erg goed. ~ Het verhaal beviel me erg.
+Het was saai.
+Ik raad het je aan. ~ Ik raad hem je aan. ~ Ik kan het je aanraden.
+-
+Heb je de nieuwe film gezien?
+Ja, gisteravond. Hij was spannend.
+Zijn de acteurs goed?
+Uitstekend. Ik raad hem je aan!
+#48
+Er is een probleem.
+Het werkt niet. ~ Het doet het niet.
+de bon ~ het bonnetje ~ de kassabon
+Ik wil mijn geld terug. ~ Ik wil graag mijn geld terug.
+Dit is niet wat ik besteld heb. ~ Dit is niet wat ik heb besteld. ~ Dat is niet wat ik besteld heb.
+Ik wil graag de manager spreken. ~ Ik wil graag met de manager spreken. ~ Ik wil de verantwoordelijke spreken.
+ruilen ~ omruilen
+Bedankt voor uw begrip. ~ Dank u voor uw begrip.
+-
+Goedendag, dit apparaat werkt niet.
+Heeft u de bon?
+Ja, hier is hij. Ik wil graag mijn geld terug.
+We kunnen het ruilen of u het geld teruggeven.
+#49
+Toen ik een kind was, woonde ik op het platteland. ~ Als kind woonde ik op het platteland. ~ Toen ik kind was, woonde ik op het platteland.
+Ik herinner me mijn school. ~ Ik herinner mij mijn school.
+Ik heb altijd van reizen gedroomd. ~ Ik heb er altijd van gedroomd om te reizen.
+over vijf jaar
+daarvoor ~ voor ~ eerder
+daarna ~ na ~ later
+Ik woon hier al drie jaar. ~ Ik woon hier sinds drie jaar.
+Mijn doel is vloeiend te spreken. ~ Mijn doel is om vloeiend te spreken.
+-
+Waar ben je opgegroeid?
+In een klein dorp. En jij?
+In de stad. Ik droomde ervan piloot te worden.
+En waar zul je over vijf jaar zijn?
+#50
+Nu komt de aap uit de mouw.|La vérité éclate enfin.|Maintenant le singe sort de la manche.
+Het regent pijpenstelen.|Il pleut des cordes.|Il pleut des tuyaux de pipe.
+met de deur in huis vallen|aller droit au but|tomber avec la porte dans la maison
+Dat is een makkie!|C'est très facile !|C'est un petit facile !
+de kat uit de boom kijken|attendre de voir comment ça tourne|regarder le chat descendre de l'arbre
+Beter laat dan nooit.|Mieux vaut tard que jamais.|Mieux tard que jamais.
+iets onder de knie hebben|bien maîtriser quelque chose|avoir quelque chose sous le genou
+Doe maar gewoon.|Reste simple, ne te vante pas.|Fais donc normalement.
+-
+Heb je het Nederlands al onder de knie?|Tu maîtrises déjà le néerlandais ?
+Nog niet, maar ik leer elke dag.|Pas encore, mais j'apprends chaque jour.
+Is het moeilijk?|C'est difficile ?
+Nee hoor, het is een makkie!|Mais non, c'est très facile !
